@@ -1,0 +1,488 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·晋楚争霸",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "jiang",
+   "properties": {
+    "title": "新田（晋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新田（晋都）"
+     }
+    ],
+    "modern": "今山西侯马",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "晋景公迁新田；侯马晋国遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.37,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（楚都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（楚都）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "楚都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "鲁都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（郑都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（郑都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "郑都，夹在晋楚之间",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "an",
+   "properties": {
+    "title": "鞌",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "鞌"
+     }
+    ],
+    "modern": "今山东济南西北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "鞌之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.95,
+     36.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shu",
+   "properties": {
+    "title": "蜀",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "蜀"
+     }
+    ],
+    "modern": "今山东泰安西（鲁地）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "蜀之盟，畏晋而窃与楚盟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.6,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wu",
+   "properties": {
+    "title": "吴（梅里/苏州）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "吴（梅里/苏州）"
+     }
+    ],
+    "modern": "今江苏苏州、无锡一带",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "吴国都邑，前期地望不确",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zuo",
+   "properties": {
+    "title": "柤",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "柤"
+     }
+    ],
+    "modern": "今江苏邳州北",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "会吴子寿梦",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.8,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bi_yang",
+   "properties": {
+    "title": "偪阳",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "偪阳"
+     }
+    ],
+    "modern": "今山东枣庄峄城南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "晋灭偪阳以与宋",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.6,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yong",
+   "properties": {
+    "title": "雍（秦都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "雍（秦都）"
+     }
+    ],
+    "modern": "今陕西凤翔",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.38,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "masui",
+   "properties": {
+    "title": "麻隧",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "麻隧"
+     }
+    ],
+    "modern": "今陕西泾阳北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "麻隧之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.9,
+     34.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yanling",
+   "properties": {
+    "title": "鄢陵",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "鄢陵"
+     }
+    ],
+    "modern": "今河南鄢陵",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "鄢陵之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.18,
+     34.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xi",
+   "properties": {
+    "title": "戏",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "戏"
+     }
+    ],
+    "modern": "郑地，今河南荥阳、巩义一带",
+    "certainty": "disputed",
+    "uncertainty_km": 25,
+    "basis": "戏之盟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.2,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiaoyu",
+   "properties": {
+    "title": "萧鱼",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "萧鱼"
+     }
+    ],
+    "modern": "郑地，今地不详，约在新郑附近",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "萧鱼之会，郑服晋",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "商丘（宋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "商丘（宋都）"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "弭兵之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  }
+ ]
+}

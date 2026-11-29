@@ -1,0 +1,433 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "xiongyi",
+   "date": {
+    "bce": 1040,
+    "text": "周成王时",
+    "approx": true
+   },
+   "title": "熊绎受封，居丹阳",
+   "places": [
+    "danyang"
+   ],
+   "parties": [],
+   "summary": "周成王封熊绎于楚蛮，以子男之田，居丹阳。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "熊绎当周成王之时，举文、武勤劳之后嗣，而封熊绎於楚蛮，封以子男之田，姓羋氏，居丹阳。"
+    }
+   ],
+   "episodes": [
+    "097"
+   ]
+  },
+  {
+   "id": "xiongqu",
+   "date": {
+    "bce": 880,
+    "text": "周夷王时",
+    "approx": true
+   },
+   "title": "熊渠：我蛮夷也",
+   "places": [
+    "e",
+    "danyang"
+   ],
+   "parties": [],
+   "summary": "熊渠甚得江汉间民和，兴兵伐庸、杨粤至于鄂，立其三子为王。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "熊渠曰：“我蛮夷也，不与中国之号谥。"
+    }
+   ],
+   "episodes": [
+    "097"
+   ]
+  },
+  {
+   "id": "wuwang",
+   "date": {
+    "bce": 704,
+    "text": "楚武王三十五年至三十七年"
+   },
+   "title": "楚武王伐随，自立为王",
+   "places": [
+    "sui",
+    "han_huai"
+   ],
+   "parties": [],
+   "summary": "楚伐随，随请尊楚于周，王室不听；熊通怒曰王不加位我自尊耳，乃自立为武王，与随人盟而去。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "成王举我先公，乃以子男田令居楚，蛮夷皆率服，而王不加位，我自尊耳。"
+    },
+    {
+     "text": "史记·楚世家",
+     "quote": "乃自立为武王，与随人盟而去。"
+    }
+   ],
+   "episodes": [
+    "098"
+   ]
+  },
+  {
+   "id": "wuwangsi",
+   "date": {
+    "bce": 690,
+    "month": 3,
+    "text": "鲁庄公四年春三月"
+   },
+   "title": "楚武王卒于伐随途中",
+   "places": [
+    "han_huai",
+    "sui"
+   ],
+   "parties": [],
+   "summary": "武王荆尸伐随，卒于樠木之下；令尹斗祁、莫敖屈重除道梁溠，营军临随，随人惧而行成。",
+   "sources": [
+    {
+     "text": "左传·庄公四年",
+     "quote": "楚子伐随，军于汉、淮之间。"
+    }
+   ],
+   "episodes": [
+    "098"
+   ]
+  },
+  {
+   "id": "wenwang",
+   "date": {
+    "bce": 688,
+    "text": "鲁庄公六年追叙",
+    "approx": true
+   },
+   "title": "楚文王伐申，始都郢",
+   "places": [
+    "shen",
+    "deng",
+    "ying"
+   ],
+   "parties": [],
+   "summary": "文王伐申过邓，邓侯不听骓甥之谏，后楚灭申、灭邓；文王始都郢。",
+   "sources": [
+    {
+     "text": "左传·庄公六年",
+     "quote": "楚文王伐申，过邓。"
+    }
+   ],
+   "episodes": [
+    "098"
+   ]
+  },
+  {
+   "id": "xian",
+   "date": {
+    "bce": 655,
+    "text": "鲁僖公五年"
+   },
+   "title": "楚灭弦",
+   "places": [
+    "xian"
+   ],
+   "parties": [],
+   "summary": "楚斗谷於菟灭弦，弦子奔黄。",
+   "sources": [
+    {
+     "text": "左传·僖公五年",
+     "quote": "楚斗谷於菟灭弦，弦子奔黄。"
+    }
+   ],
+   "episodes": [
+    "099"
+   ]
+  },
+  {
+   "id": "huang",
+   "date": {
+    "bce": 648,
+    "season": "夏",
+    "text": "鲁僖公十二年夏"
+   },
+   "title": "楚灭黄",
+   "places": [
+    "huang"
+   ],
+   "parties": [],
+   "summary": "黄人恃齐，不共楚职，夏，楚灭黄。",
+   "sources": [
+    {
+     "text": "左传·僖公十二年",
+     "quote": "自郢及我九百里，焉能害我？"
+    }
+   ],
+   "episodes": [
+    "099"
+   ]
+  },
+  {
+   "id": "chengpu",
+   "date": {
+    "bce": 632,
+    "month": 4,
+    "text": "鲁僖公二十八年夏四月"
+   },
+   "title": "城濮之败",
+   "places": [
+    "chengpu"
+   ],
+   "parties": [],
+   "summary": "成王北争，子玉败于城濮；北边屡挫而南方兼并不止。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "晋果败子玉於城濮。"
+    }
+   ],
+   "episodes": [
+    "099"
+   ]
+  },
+  {
+   "id": "xiongfan",
+   "date": {
+    "bce": 626,
+    "month": 10,
+    "text": "鲁文公元年冬十月"
+   },
+   "title": "商臣逼死楚成王",
+   "places": [
+    "ying"
+   ],
+   "parties": [],
+   "summary": "成王欲废太子商臣，商臣以宫甲围王，王请食熊蹯而死，不听，遂缢；商臣立为穆王。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "成王请食熊蹯而死，不听。"
+    }
+   ],
+   "episodes": [
+    "100"
+   ]
+  },
+  {
+   "id": "jiangliu",
+   "date": {
+    "bce": 623,
+    "text": "鲁文公四年至五年"
+   },
+   "title": "楚穆王灭江、六、蓼",
+   "places": [
+    "jiang",
+    "liu",
+    "liao"
+   ],
+   "parties": [],
+   "summary": "穆王三年灭江，四年灭六、蓼。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "穆王三年，灭江。"
+    },
+    {
+     "text": "史记·楚世家",
+     "quote": "四年，灭六、蓼。"
+    }
+   ],
+   "episodes": [
+    "100"
+   ]
+  },
+  {
+   "id": "yong",
+   "date": {
+    "bce": 611,
+    "text": "鲁文公十六年"
+   },
+   "title": "楚庄王灭庸",
+   "places": [
+    "yong_"
+   ],
+   "parties": [],
+   "summary": "楚大饥，庸人帅群蛮以叛；楚人、秦人、巴人灭庸。庄王即位三年不出号令，至此一鸣。",
+   "sources": [
+    {
+     "text": "左传·文公十六年",
+     "quote": "楚人、秦人、巴人灭庸。"
+    },
+    {
+     "text": "史记·楚世家",
+     "quote": "三年不鸣，鸣将惊人。"
+    }
+   ],
+   "episodes": [
+    "101"
+   ]
+  },
+  {
+   "id": "wending",
+   "date": {
+    "bce": 606,
+    "text": "鲁宣公三年"
+   },
+   "title": "观兵周疆，问鼎",
+   "places": [
+    "luhun",
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "楚子伐陆浑之戎，遂至于洛，观兵于周疆；王孙满劳楚子，楚子问鼎之大小轻重。",
+   "sources": [
+    {
+     "text": "左传·宣公三年",
+     "quote": "楚子伐陆浑之戎，遂至于洛，观兵于周疆。"
+    },
+    {
+     "text": "左传·宣公三年",
+     "quote": "楚子问鼎之大小轻重焉。"
+    }
+   ],
+   "episodes": [
+    "101"
+   ],
+   "route": [
+    "ying",
+    "luhun",
+    "luoyi"
+   ]
+  },
+  {
+   "id": "xiaji",
+   "date": {
+    "bce": 599,
+    "month": 5,
+    "text": "鲁宣公十年夏五月"
+   },
+   "title": "夏征舒弑陈灵公",
+   "places": [
+    "zhuli",
+    "chen"
+   ],
+   "parties": [],
+   "summary": "陈灵公与孔宁、仪行父通于夏姬，夏征舒弑灵公；次年楚庄王入陈，杀征舒，县陈而复封之。",
+   "sources": [
+    {
+     "text": "左传·宣公十年",
+     "quote": "陈灵公与孔宁、仪行父饮酒于夏氏。"
+    }
+   ],
+   "episodes": [
+    "102"
+   ]
+  },
+  {
+   "id": "bi",
+   "date": {
+    "bce": 597,
+    "month": 6,
+    "text": "鲁宣公十二年夏六月"
+   },
+   "title": "邲之战",
+   "places": [
+    "xinzheng",
+    "bi"
+   ],
+   "parties": [],
+   "summary": "楚围郑三月克之；晋荀林父救郑，及楚子战于邲，晋师败绩。庄王不筑京观，曰夫武禁暴戢兵。",
+   "sources": [
+    {
+     "text": "左传·宣公十二年",
+     "quote": "夏六月乙卯，晋荀林父帅师及楚子战于邲，晋师败绩。"
+    },
+    {
+     "text": "左传·宣公十二年",
+     "quote": "夫武，禁暴、戢兵、保大、定功、安民、和众、丰财者也。"
+    }
+   ],
+   "episodes": [
+    "103"
+   ]
+  },
+  {
+   "id": "weisong",
+   "date": {
+    "bce": 594,
+    "month": 5,
+    "text": "鲁宣公十五年夏五月"
+   },
+   "title": "楚围宋：易子而食",
+   "places": [
+    "song"
+   ],
+   "parties": [],
+   "summary": "楚围宋九月，华元夜入楚师登子反之床，告以易子而食、析骸以爨，宋楚平。",
+   "sources": [
+    {
+     "text": "左传·宣公十五年",
+     "quote": "敝邑易子而食，析骸以爨。"
+    }
+   ],
+   "episodes": [
+    "103"
+   ]
+  },
+  {
+   "id": "wuchen",
+   "date": {
+    "bce": 589,
+    "text": "鲁成公二年"
+   },
+   "title": "巫臣以夏姬奔晋",
+   "places": [
+    "ying",
+    "jiang_jin"
+   ],
+   "parties": [],
+   "summary": "申公巫臣谏庄王、子反勿取夏姬；后巫臣使齐，及郑使介反币，而以夏姬行，奔晋。",
+   "sources": [
+    {
+     "text": "左传·成公二年",
+     "quote": "及郑，使介反币，而以夏姬行。"
+    }
+   ],
+   "episodes": [
+    "102"
+   ],
+   "route": [
+    "ying",
+    "xinzheng",
+    "jiang_jin"
+   ]
+  },
+  {
+   "id": "zeng",
+   "date": {
+    "bce": 433,
+    "text": "约前433年（考古）",
+    "approx": true
+   },
+   "title": "随即曾：叶家山与曾侯乙",
+   "places": [
+    "sui",
+    "yegu",
+    "zengyi"
+   ],
+   "parties": [],
+   "summary": "文献里的随国不见于出土文字，地下却有绵延西周到战国的曾国；曾侯乙墓出土楚惠王所赠镈钟。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "104"
+   ]
+  }
+ ]
+}

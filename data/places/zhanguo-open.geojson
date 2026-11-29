@@ -1,0 +1,218 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·开场",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "luoyi",
+   "properties": {
+    "title": "雒邑（周都）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雒邑（周都）"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "周威烈王命三家为诸侯",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xintian",
+   "properties": {
+    "title": "新田（晋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新田（晋都）"
+     }
+    ],
+    "modern": "今山西侯马",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "晋公室所在",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.37,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "anyi",
+   "properties": {
+    "title": "安邑（魏）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "安邑（魏）"
+     }
+    ],
+    "modern": "今山西夏县禹王城",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "魏都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.1,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳（韩）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "平阳（韩）"
+     }
+    ],
+    "modern": "今山西临汾",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     36.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhongmou",
+   "properties": {
+    "title": "中牟（赵）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "中牟（赵）"
+     }
+    ],
+    "modern": "今河南鹤壁或汤阴一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "赵献侯所都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3,
+     35.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jinyang",
+   "properties": {
+    "title": "晋阳（赵）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "晋阳（赵）"
+     }
+    ],
+    "modern": "今山西太原",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "赵氏根据地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.5,
+     37.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "田和为齐侯",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  }
+ ]
+}

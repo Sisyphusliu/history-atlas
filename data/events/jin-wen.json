@@ -1,0 +1,509 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "quwo",
+   "date": {
+    "bce": 745,
+    "text": "晋昭侯元年"
+   },
+   "title": "封桓叔于曲沃",
+   "places": [
+    "yi",
+    "quwo"
+   ],
+   "parties": [],
+   "summary": "晋昭侯封叔父成师于曲沃，号桓叔；曲沃邑大于翼。",
+   "sources": [
+    {
+     "text": "史记·晋世家",
+     "quote": "昭侯元年，封文侯弟成师于曲沃。曲沃邑大於翼。"
+    }
+   ],
+   "episodes": [
+    "086"
+   ]
+  },
+  {
+   "id": "daiyi",
+   "date": {
+    "bce": 678,
+    "text": "鲁庄公十六年"
+   },
+   "title": "曲沃代翼",
+   "places": [
+    "quwo",
+    "yi"
+   ],
+   "parties": [],
+   "summary": "曲沃武公灭晋侯缗，以宝器赂周釐王，王命武公为晋君，列为诸侯。",
+   "sources": [
+    {
+     "text": "史记·晋世家",
+     "quote": "曲沃武公伐晋侯缗，灭之，尽以其宝器赂献于周釐王。"
+    }
+   ],
+   "episodes": [
+    "086"
+   ],
+   "route": [
+    "quwo",
+    "yi"
+   ]
+  },
+  {
+   "id": "jinxian",
+   "date": {
+    "bce": 668,
+    "text": "鲁庄公二十五年至二十六年"
+   },
+   "title": "献公尽杀群公子，城绛",
+   "places": [
+    "jiang"
+   ],
+   "parties": [],
+   "summary": "士蒍为献公谋，尽杀桓、庄之族；城聚、城绛。",
+   "sources": [
+    {
+     "text": "左传·庄公二十六年",
+     "quote": "夏，士蒍城绛，以深其宫。"
+    },
+    {
+     "text": "左传·庄公二十五年",
+     "quote": "冬，晋侯围聚，尽杀群公子。"
+    }
+   ],
+   "episodes": [
+    "087"
+   ]
+  },
+  {
+   "id": "shensheng",
+   "date": {
+    "bce": 656,
+    "month": 12,
+    "text": "鲁僖公四年十二月"
+   },
+   "title": "骊姬之乱：申生自缢",
+   "places": [
+    "xinchen",
+    "pu",
+    "qu"
+   ],
+   "parties": [],
+   "summary": "骊姬谮太子申生，申生不辩亦不出奔，缢于新城；重耳奔蒲，夷吾奔屈。",
+   "sources": [
+    {
+     "text": "左传·僖公四年",
+     "quote": "十二月戊申，缢于新城。"
+    }
+   ],
+   "episodes": [
+    "089"
+   ]
+  },
+  {
+   "id": "jiatu",
+   "date": {
+    "bce": 655,
+    "month": 12,
+    "text": "鲁僖公五年冬十二月"
+   },
+   "title": "假途伐虢",
+   "places": [
+    "yu",
+    "guo_s"
+   ],
+   "parties": [],
+   "summary": "晋献公以屈产之乘、垂棘之璧假道于虞以伐虢；宫之奇谏而不听，晋灭虢，还师袭虞。",
+   "sources": [
+    {
+     "text": "左传·僖公五年",
+     "quote": "谚所谓‘辅车相依，唇亡齿寒’者，其虞、虢之谓也。"
+    },
+    {
+     "text": "左传·僖公五年",
+     "quote": "冬十二月丙子朔，晋灭虢。"
+    }
+   ],
+   "episodes": [
+    "088"
+   ],
+   "route": [
+    "jiang",
+    "yu",
+    "guo_s"
+   ]
+  },
+  {
+   "id": "bendi",
+   "date": {
+    "bce": 655,
+    "text": "鲁僖公五年"
+   },
+   "title": "重耳奔狄",
+   "places": [
+    "pu",
+    "di"
+   ],
+   "parties": [],
+   "summary": "献公使寺人披伐蒲，重耳逾垣而走，遂出奔狄，居狄十二年。",
+   "sources": [
+    {
+     "text": "左传·僖公五年",
+     "quote": "遂出奔翟。"
+    }
+   ],
+   "episodes": [
+    "091"
+   ],
+   "route": [
+    "pu",
+    "di"
+   ]
+  },
+  {
+   "id": "hanzhan",
+   "date": {
+    "bce": 645,
+    "month": 11,
+    "text": "鲁僖公十五年"
+   },
+   "title": "韩之战：秦获晋惠公",
+   "places": [
+    "hanyuan",
+    "yong"
+   ],
+   "parties": [],
+   "summary": "夷吾归立为惠公，背秦赂，晋饥而秦输粟，秦饥而晋闭籴；秦伐晋，战于韩原，获晋侯以归。",
+   "sources": [
+    {
+     "text": "左传·僖公十五年",
+     "quote": "壬戌，战于韩原。"
+    }
+   ],
+   "episodes": [
+    "090"
+   ],
+   "route": [
+    "hanyuan",
+    "yong"
+   ]
+  },
+  {
+   "id": "wulu",
+   "date": {
+    "bce": 644,
+    "text": "鲁僖公二十三年追叙（约前644年）",
+    "approx": true
+   },
+   "title": "过卫，五鹿乞食",
+   "places": [
+    "weidu",
+    "wulu"
+   ],
+   "parties": [],
+   "summary": "过卫，卫文公不礼焉；出于五鹿，乞食于野人，野人与之块。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "出于五鹿，乞食于野人，野人与之块。"
+    }
+   ],
+   "episodes": [
+    "091"
+   ],
+   "route": [
+    "di",
+    "weidu",
+    "wulu"
+   ]
+  },
+  {
+   "id": "qi",
+   "date": {
+    "bce": 644,
+    "text": "约前644—前639年",
+    "approx": true
+   },
+   "title": "及齐，齐桓公妻之",
+   "places": [
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "及齐，齐桓公妻之，有马二十乘；公子安之，从者谋于桑下，姜氏与子犯醉而遣之。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "及齐，齐桓公妻之，有马二十乘，公子安之。"
+    }
+   ],
+   "episodes": [
+    "091"
+   ],
+   "route": [
+    "wulu",
+    "linzi"
+   ]
+  },
+  {
+   "id": "cao",
+   "date": {
+    "bce": 637,
+    "text": "约前637年",
+    "approx": true
+   },
+   "title": "曹共公观骈胁",
+   "places": [
+    "cao"
+   ],
+   "parties": [],
+   "summary": "及曹，曹共公闻其骈胁，欲观其裸；僖负羁之妻馈飧寘璧。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "及曹，曹共公闻其骈胁，欲观其裸。"
+    }
+   ],
+   "episodes": [
+    "092"
+   ],
+   "route": [
+    "linzi",
+    "cao"
+   ]
+  },
+  {
+   "id": "song",
+   "date": {
+    "bce": 637,
+    "text": "约前637年",
+    "approx": true
+   },
+   "title": "宋襄公赠马",
+   "places": [
+    "song"
+   ],
+   "parties": [],
+   "summary": "及宋，宋襄公赠之以马二十乘。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "及宋，宋襄公赠之以马二十乘。"
+    }
+   ],
+   "episodes": [
+    "092"
+   ],
+   "route": [
+    "cao",
+    "song"
+   ]
+  },
+  {
+   "id": "zheng",
+   "date": {
+    "bce": 637,
+    "text": "约前637年",
+    "approx": true
+   },
+   "title": "郑文公不礼",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "及郑，郑文公亦不礼焉，叔詹谏而不听。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "及郑，郑文公亦不礼焉。"
+    }
+   ],
+   "episodes": [
+    "092"
+   ],
+   "route": [
+    "song",
+    "xinzheng"
+   ]
+  },
+  {
+   "id": "chu",
+   "date": {
+    "bce": 637,
+    "text": "约前637年",
+    "approx": true
+   },
+   "title": "楚成王享之：退避三舍之约",
+   "places": [
+    "ying"
+   ],
+   "parties": [],
+   "summary": "及楚，楚子飨之，问何以报；对曰若以君之灵得反晋国，晋楚治兵遇于中原，其辟君三舍。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "若以君之灵，得反晋国，晋、楚治兵，遇于中原，其辟君三舍。"
+    }
+   ],
+   "episodes": [
+    "092"
+   ],
+   "route": [
+    "xinzheng",
+    "ying"
+   ]
+  },
+  {
+   "id": "qin",
+   "date": {
+    "bce": 637,
+    "text": "约前637年",
+    "approx": true
+   },
+   "title": "秦穆公纳女五人",
+   "places": [
+    "yong"
+   ],
+   "parties": [],
+   "summary": "乃送诸秦，秦伯纳女五人，怀嬴与焉。",
+   "sources": [
+    {
+     "text": "左传·僖公二十三年",
+     "quote": "秦伯纳女五人，怀嬴与焉。"
+    }
+   ],
+   "episodes": [
+    "092"
+   ],
+   "route": [
+    "ying",
+    "yong"
+   ]
+  },
+  {
+   "id": "guiguo",
+   "date": {
+    "bce": 636,
+    "month": 1,
+    "text": "鲁僖公二十四年春王正月"
+   },
+   "title": "重耳归国",
+   "places": [
+    "yong",
+    "jiang"
+   ],
+   "parties": [],
+   "summary": "秦伯纳之，济河，入于曲沃，朝于武宫，即位为晋文公。",
+   "sources": [
+    {
+     "text": "左传·僖公二十四年",
+     "quote": "二十四年春，王正月，秦伯纳之。"
+    }
+   ],
+   "episodes": [
+    "093"
+   ],
+   "route": [
+    "yong",
+    "jiang"
+   ]
+  },
+  {
+   "id": "jiezitui",
+   "date": {
+    "bce": 636,
+    "text": "鲁僖公二十四年"
+   },
+   "title": "介子推隐",
+   "places": [
+    "mianshang"
+   ],
+   "parties": [],
+   "summary": "晋侯赏从亡者，介之推不言禄，禄亦弗及，遂隐而死；晋侯以绵上为之田。",
+   "sources": [
+    {
+     "text": "左传·僖公二十四年",
+     "quote": "晋侯求之不获，以绵上为之田。"
+    }
+   ],
+   "episodes": [
+    "093"
+   ]
+  },
+  {
+   "id": "chengpu",
+   "date": {
+    "bce": 632,
+    "month": 4,
+    "text": "鲁僖公二十八年夏四月"
+   },
+   "title": "城濮之战",
+   "places": [
+    "chengpu"
+   ],
+   "parties": [],
+   "summary": "晋侵曹伐卫以致楚；楚子玉来战，晋师退三舍，战于城濮，楚师败绩。",
+   "sources": [
+    {
+     "text": "左传·僖公二十八年",
+     "quote": "夏四月戊辰，晋侯、宋公、齐国归父、崔夭、秦小子慭次于城濮。"
+    }
+   ],
+   "episodes": [
+    "094"
+   ]
+  },
+  {
+   "id": "jiantu",
+   "date": {
+    "bce": 632,
+    "month": 5,
+    "text": "鲁僖公二十八年五月"
+   },
+   "title": "践土之盟",
+   "places": [
+    "jiantu",
+    "wenyi"
+   ],
+   "parties": [],
+   "summary": "晋侯献楚俘于王，王策命晋侯为侯伯；冬会于温，天王狩于河阳。",
+   "sources": [
+    {
+     "text": "左传·僖公二十八年",
+     "quote": "癸亥，王子虎盟诸侯于王庭。"
+    },
+    {
+     "text": "左传·僖公二十八年",
+     "quote": "是会也，晋侯召王，以诸侯见，且使王狩。"
+    }
+   ],
+   "episodes": [
+    "095"
+   ]
+  },
+  {
+   "id": "yao",
+   "date": {
+    "bce": 627,
+    "month": 4,
+    "text": "鲁僖公三十三年夏四月"
+   },
+   "title": "崤之战",
+   "places": [
+    "yao"
+   ],
+   "parties": [],
+   "summary": "文公卒，秦师袭郑而还，晋败秦师于崤，获百里孟明视、西乞术、白乙丙以归。",
+   "sources": [
+    {
+     "text": "左传·僖公三十三年",
+     "quote": "夏四月辛巳，败秦师于殽，获百里孟明视、西乞术、白乙丙以归。"
+    }
+   ],
+   "episodes": [
+    "095"
+   ]
+  }
+ ]
+}

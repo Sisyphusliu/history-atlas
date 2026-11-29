@@ -1,0 +1,311 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·楚国与南方",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（纪南城）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（纪南城）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "战国楚郢都遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kuaiji",
+   "properties": {
+    "title": "会稽（越都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "会稽（越都）"
+     }
+    ],
+    "modern": "今浙江绍兴",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "越都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.58,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "langya",
+   "properties": {
+    "title": "琅邪",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "琅邪"
+     }
+    ],
+    "modern": "今山东青岛黄岛区琅琊台",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "越徙都琅邪说（《竹书纪年》《越绝书》）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9,
+     35.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhejiang",
+   "properties": {
+    "title": "浙江（钱塘江）",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "浙江（钱塘江）"
+     }
+    ],
+    "modern": "今钱塘江",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "楚尽取故吴地至浙江",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2,
+     30.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xuzhou_q",
+   "properties": {
+    "title": "徐州",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "徐州"
+     }
+    ],
+    "modern": "今山东滕州东南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "北破齐于徐州",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wei",
+   "properties": {
+    "title": "魏",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "魏"
+     }
+    ],
+    "modern": "大梁",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "吴起去魏",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dianchi",
+   "properties": {
+    "title": "滇池",
+    "types": [
+     "泽"
+    ],
+    "names": [
+     {
+      "toponym": "滇池"
+     }
+    ],
+    "modern": "今云南昆明",
+    "certainty": "good",
+    "uncertainty_km": 15,
+    "basis": "庄蹻王滇",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.7,
+     24.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shizhai",
+   "properties": {
+    "title": "石寨山",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "石寨山"
+     }
+    ],
+    "modern": "今云南晋宁",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "滇王之印出土地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "西汉"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.65,
+     24.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qianzhong",
+   "properties": {
+    "title": "黔中",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "黔中"
+     }
+    ],
+    "modern": "今湘西、黔东一带",
+    "certainty": "approx",
+    "uncertainty_km": 80,
+    "basis": "秦夺楚巴、黔中郡，道塞不通",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4,
+     28.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ba",
+   "properties": {
+    "title": "巴",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "巴"
+     }
+    ],
+    "modern": "今重庆一带",
+    "certainty": "approx",
+    "uncertainty_km": 40,
+    "basis": "庄蹻循江上",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.55,
+     29.55
+    ]
+   }
+  }
+ ]
+}

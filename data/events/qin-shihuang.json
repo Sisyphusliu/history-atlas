@@ -1,0 +1,457 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "born",
+   "date": {
+    "bce": 259,
+    "month": 1,
+    "text": "秦昭王四十八年正月"
+   },
+   "title": "秦始皇生于邯郸",
+   "places": [
+    "handan"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "以秦昭王四十八年正月生於邯郸。"
+    }
+   ],
+   "episodes": [
+    "053"
+   ]
+  },
+  {
+   "id": "laoai",
+   "date": {
+    "bce": 238,
+    "text": "秦王政九年"
+   },
+   "title": "嫪毐之乱",
+   "places": [
+    "yong",
+    "xianyang"
+   ],
+   "parties": [],
+   "summary": "长信侯嫪毐矫玺发兵，欲攻蕲年宫，秦王平之。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "长信侯毐作乱而觉，矫王御玺及太后玺以发县卒及卫卒、官骑、戎翟君公、舍人，将欲攻蕲年宫为乱。"
+    }
+   ],
+   "episodes": [
+    "053"
+   ]
+  },
+  {
+   "id": "han",
+   "date": {
+    "bce": 230,
+    "text": "秦王政十七年"
+   },
+   "title": "灭韩",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "内史腾攻韩，得韩王安，以其地为颍川郡。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "十七年，内史腾攻韩，得韩王安，尽纳其地，以其地为郡，命曰颍川。"
+    }
+   ],
+   "episodes": [
+    "054",
+    "204"
+   ]
+  },
+  {
+   "id": "jingke",
+   "date": {
+    "bce": 227,
+    "text": "秦王政二十年"
+   },
+   "title": "荆轲刺秦王",
+   "places": [
+    "yishui",
+    "xianyang"
+   ],
+   "parties": [],
+   "summary": "燕太子丹使荆轲刺秦王，不中，秦王派王翦攻燕。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "二十年，燕太子丹患秦兵至国，恐，使荆轲刺秦王。"
+    }
+   ],
+   "episodes": [
+    "055"
+   ],
+   "route": [
+    "yishui",
+    "xianyang"
+   ]
+  },
+  {
+   "id": "zhao",
+   "date": {
+    "bce": 228,
+    "text": "秦王政十九年"
+   },
+   "title": "灭赵",
+   "places": [
+    "handan"
+   ],
+   "parties": [],
+   "summary": "王翦、羌瘣定赵地，得赵王迁。公子嘉在代称王六年。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "十九年，王翦、羌瘣尽定取赵地东阳，得赵王。"
+    }
+   ],
+   "episodes": [
+    "054",
+    "200"
+   ]
+  },
+  {
+   "id": "wei",
+   "date": {
+    "bce": 225,
+    "text": "秦王政二十二年"
+   },
+   "title": "灭魏，灌大梁",
+   "places": [
+    "daliang"
+   ],
+   "parties": [],
+   "summary": "王贲引河沟灌大梁，三月城坏，魏王假降。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "二十二年，王贲攻魏，引河沟灌大梁，大梁城坏，其王请降，尽取其地。"
+    }
+   ],
+   "episodes": [
+    "054",
+    "205"
+   ]
+  },
+  {
+   "id": "chu",
+   "date": {
+    "bce": 223,
+    "text": "秦王政二十四年"
+   },
+   "title": "灭楚",
+   "places": [
+    "shouchun"
+   ],
+   "parties": [],
+   "summary": "王翦、蒙武破楚军，项燕自杀；次年平定楚地。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "二十四年，王翦、蒙武攻荆，破荆军，昌平君死，项燕遂自杀。"
+    }
+   ],
+   "episodes": [
+    "054"
+   ]
+  },
+  {
+   "id": "yan",
+   "date": {
+    "bce": 222,
+    "text": "秦王政二十五年"
+   },
+   "title": "灭燕",
+   "places": [
+    "liaodong",
+    "ji"
+   ],
+   "parties": [],
+   "summary": "王贲攻燕辽东，得燕王喜。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "二十五年，大兴兵，使王贲将，攻燕辽东，得燕王喜。"
+    }
+   ],
+   "episodes": [
+    "054"
+   ]
+  },
+  {
+   "id": "qi",
+   "date": {
+    "bce": 221,
+    "text": "秦王政二十六年"
+   },
+   "title": "灭齐，天下一统",
+   "places": [
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "王贲从燕南攻齐，得齐王建；秦王称皇帝，分天下为三十六郡。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "秦使将军王贲从燕南攻齐，得齐王建。"
+    },
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "分天下以为三十六郡，郡置守、尉、监。"
+    }
+   ],
+   "episodes": [
+    "054",
+    "056",
+    "207"
+   ]
+  },
+  {
+   "id": "taishan",
+   "date": {
+    "bce": 219,
+    "text": "始皇二十八年"
+   },
+   "title": "东巡：泰山封禅、琅邪刻石",
+   "places": [
+    "taishan",
+    "langya"
+   ],
+   "parties": [],
+   "summary": "始皇东行郡县，上泰山封禅，南登琅邪，留三月，立石刻。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "乃遂上泰山，立石，封，祠祀。"
+    },
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "南登琅邪，大乐之，留三月。"
+    }
+   ],
+   "episodes": [
+    "057"
+   ],
+   "route": [
+    "xianyang",
+    "taishan",
+    "langya"
+   ]
+  },
+  {
+   "id": "xufu",
+   "date": {
+    "bce": 219,
+    "text": "始皇二十八年"
+   },
+   "title": "遣徐巿入海求仙",
+   "places": [
+    "langya"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "於是遣徐巿发童男女数千人，入海求仙人。"
+    }
+   ],
+   "episodes": [
+    "058"
+   ]
+  },
+  {
+   "id": "bolangsha",
+   "date": {
+    "bce": 218,
+    "text": "始皇二十九年"
+   },
+   "title": "博狼沙遇刺",
+   "places": [
+    "bolangsha"
+   ],
+   "parties": [],
+   "summary": "始皇东游，至阳武博狼沙中，为盗所惊（张良狙击）。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "至阳武博狼沙中，为盗所惊。"
+    }
+   ],
+   "episodes": [
+    "057",
+    "217"
+   ]
+  },
+  {
+   "id": "jieshi",
+   "date": {
+    "bce": 215,
+    "text": "始皇三十二年"
+   },
+   "title": "之碣石，卢生奏\"亡秦者胡也\"",
+   "places": [
+    "jieshi"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "三十二年，始皇之碣石，使燕人卢生求羡门、高誓。"
+    },
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "燕人卢生使入海还，以鬼神事，因奏录图书，曰“亡秦者胡也”。"
+    }
+   ],
+   "episodes": [
+    "057",
+    "058"
+   ]
+  },
+  {
+   "id": "mengtian",
+   "date": {
+    "bce": 215,
+    "text": "始皇三十二年"
+   },
+   "title": "蒙恬北击胡",
+   "places": [
+    "jiuyuan"
+   ],
+   "parties": [],
+   "summary": "始皇使蒙恬发兵三十万北击胡，略取河南地，筑长城。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "始皇乃使将军蒙恬发兵三十万人北击胡，略取河南地。"
+    }
+   ],
+   "episodes": [
+    "058",
+    "060"
+   ]
+  },
+  {
+   "id": "zhidao",
+   "date": {
+    "bce": 212,
+    "text": "始皇三十五年"
+   },
+   "title": "修直道，作阿房",
+   "places": [
+    "jiuyuan",
+    "yunyang",
+    "efang",
+    "lishan"
+   ],
+   "parties": [],
+   "summary": "除道，自九原至云阳；作阿房前殿；刑徒七十余万分作阿房、骊山。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "三十五年，除道，道九原抵云阳，堑山堙谷，直通之。"
+    },
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "先作前殿阿房，东西五百步，南北五十丈，上可以坐万人，下可以建五丈旗。"
+    }
+   ],
+   "episodes": [
+    "060"
+   ],
+   "route": [
+    "jiuyuan",
+    "yunyang"
+   ]
+  },
+  {
+   "id": "kuaiji",
+   "date": {
+    "bce": 210,
+    "text": "始皇三十七年"
+   },
+   "title": "上会稽，刻石",
+   "places": [
+    "kuaiji"
+   ],
+   "parties": [],
+   "summary": "始皇最后一次出巡，上会稽，祭大禹，立石刻。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "上会稽，祭大禹，望于南海，而立石刻颂秦德。"
+    }
+   ],
+   "episodes": [
+    "057"
+   ]
+  },
+  {
+   "id": "shaqiu",
+   "date": {
+    "bce": 210,
+    "month": 7,
+    "day": "丙寅",
+    "text": "始皇三十七年七月丙寅"
+   },
+   "title": "始皇崩于沙丘",
+   "places": [
+    "shaqiu"
+   ],
+   "parties": [],
+   "summary": "始皇北归，崩于沙丘平台。赵高、李斯秘不发丧，改立胡亥。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "七月丙寅，始皇崩於沙丘平台。"
+    }
+   ],
+   "episodes": [
+    "061"
+   ],
+   "route": [
+    "kuaiji",
+    "langya",
+    "shaqiu",
+    "jiuyuan",
+    "xianyang"
+   ]
+  },
+  {
+   "id": "lishan",
+   "date": {
+    "bce": 210,
+    "month": 9,
+    "text": "二世元年九月"
+   },
+   "title": "葬始皇骊山",
+   "places": [
+    "lishan"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "九月，葬始皇郦山。"
+    }
+   ],
+   "episodes": [
+    "060",
+    "062"
+   ]
+  }
+ ]
+}

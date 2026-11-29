@@ -11,73 +11,73 @@
    "id": "shang",
    "title": "商：从亳到殷",
    "range": "016—025",
-   "ready": false
+   "ready": true
   },
   {
    "id": "western-zhou",
    "title": "周：从周原到洛邑，西周与东周",
    "range": "026—040",
-   "ready": false
+   "ready": true
   },
   {
    "id": "qin-benji",
    "title": "秦本纪：从西垂到函谷",
    "range": "041—052",
-   "ready": false
+   "ready": true
   },
   {
    "id": "qin-shihuang",
    "title": "秦始皇：灭六国、郡县、巡游",
    "range": "053—064",
-   "ready": false
+   "ready": true
   },
   {
    "id": "zheng-zhuang",
    "title": "春秋·郑庄公",
    "range": "065—069",
-   "ready": false
+   "ready": true
   },
   {
    "id": "libeng",
    "title": "春秋·礼崩乐坏",
    "range": "070—076",
-   "ready": false
+   "ready": true
   },
   {
    "id": "qi-huan",
    "title": "春秋·齐桓公",
    "range": "077—085",
-   "ready": false
+   "ready": true
   },
   {
    "id": "jin-wen",
    "title": "春秋·晋文公（含重耳流亡路线）",
    "range": "086—096",
-   "ready": false
+   "ready": true
   },
   {
    "id": "chu",
    "title": "春秋·楚国",
    "range": "097—105",
-   "ready": false
+   "ready": true
   },
   {
    "id": "jin-chu",
    "title": "春秋·晋楚争霸",
    "range": "106—114",
-   "ready": false
+   "ready": true
   },
   {
    "id": "zichan-jizha",
    "title": "春秋·子产与季札（含季札出使路线）",
    "range": "115—119",
-   "ready": false
+   "ready": true
   },
   {
    "id": "jin-neidou",
    "title": "春秋·晋国内斗",
    "range": "120—130",
-   "ready": false
+   "ready": true
   },
   {
    "id": "wu-chu-529-506",
@@ -89,73 +89,73 @@
    "id": "goujian-fuchai",
    "title": "春秋·句践与夫差",
    "range": "137—144",
-   "ready": false
+   "ready": true
   },
   {
    "id": "kongzi",
    "title": "孔子（含周游列国路线）",
    "range": "145—154",
-   "ready": false
+   "ready": true
   },
   {
    "id": "tianqi",
    "title": "田氏代齐",
    "range": "155—159",
-   "ready": false
+   "ready": true
   },
   {
    "id": "zhanguo-open",
    "title": "战国·开场",
    "range": "160—161",
-   "ready": false
+   "ready": true
   },
   {
    "id": "wei",
    "title": "战国·魏国",
    "range": "162—167",
-   "ready": false
+   "ready": true
   },
   {
    "id": "chu-south",
    "title": "战国·楚国与南方",
    "range": "168—170",
-   "ready": false
+   "ready": true
   },
   {
    "id": "han",
    "title": "战国·韩国",
    "range": "171—172",
-   "ready": false
+   "ready": true
   },
   {
    "id": "qi-yan",
    "title": "战国·齐与燕",
    "range": "173—183",
-   "ready": false
+   "ready": true
   },
   {
    "id": "qin-chu",
    "title": "战国·秦楚之间",
    "range": "184—191",
-   "ready": false
+   "ready": true
   },
   {
    "id": "zhao",
    "title": "战国·赵国",
    "range": "192—200",
-   "ready": false
+   "ready": true
   },
   {
    "id": "liuguo-molu",
    "title": "战国·六国末路",
    "range": "201—207",
-   "ready": false
+   "ready": true
   },
   {
    "id": "chuhan-1",
    "title": "楚汉·张楚",
    "range": "208—212",
-   "ready": false
+   "ready": true
   }
  ],
  "episodes": {
@@ -171,11 +171,180 @@
   "013": "wudi-xia",
   "014": "wudi-xia",
   "015": "wudi-xia",
+  "016": "shang",
+  "017": "shang",
+  "018": "shang",
+  "019": "shang",
+  "020": "shang",
+  "021": "shang",
+  "023": "shang",
+  "026": "western-zhou",
+  "027": "western-zhou",
+  "028": "western-zhou",
+  "030": "western-zhou",
+  "031": "western-zhou",
+  "033": "western-zhou",
+  "034": "western-zhou",
+  "035": "western-zhou",
+  "036": "western-zhou",
+  "037": "western-zhou",
+  "038": "western-zhou",
+  "041": "qin-benji",
+  "042": "qin-benji",
+  "043": "qin-benji",
+  "044": "qin-benji",
+  "045": "qin-benji",
+  "046": "qin-benji",
+  "047": "qin-benji",
+  "048": "qin-benji",
+  "049": "qin-benji",
+  "050": "qin-benji",
+  "051": "qin-benji",
+  "052": "qin-benji",
+  "053": "qin-shihuang",
+  "054": "qin-shihuang",
+  "055": "qin-shihuang",
+  "056": "qin-shihuang",
+  "057": "qin-shihuang",
+  "058": "qin-shihuang",
+  "060": "qin-shihuang",
+  "061": "qin-shihuang",
+  "062": "qin-shihuang",
+  "065": "zheng-zhuang",
+  "066": "zheng-zhuang",
+  "067": "zheng-zhuang",
+  "068": "zheng-zhuang",
+  "069": "zheng-zhuang",
+  "071": "libeng",
+  "072": "libeng",
+  "073": "libeng",
+  "074": "libeng",
+  "075": "libeng",
+  "077": "qi-huan",
+  "078": "qi-huan",
+  "079": "qi-huan",
+  "080": "qi-huan",
+  "081": "qi-huan",
+  "082": "qi-huan",
+  "083": "qi-huan",
+  "085": "qi-huan",
+  "086": "jin-wen",
+  "087": "jin-wen",
+  "088": "jin-wen",
+  "089": "jin-wen",
+  "090": "jin-wen",
+  "091": "jin-wen",
+  "092": "jin-wen",
+  "093": "jin-wen",
+  "094": "jin-wen",
+  "095": "jin-wen",
+  "097": "chu",
+  "098": "chu",
+  "099": "chu",
+  "100": "chu",
+  "101": "chu",
+  "102": "chu",
+  "103": "chu",
+  "104": "chu",
+  "106": "jin-chu",
+  "107": "jin-chu",
+  "108": "jin-chu",
+  "109": "jin-chu",
+  "110": "jin-chu",
+  "111": "jin-chu",
+  "112": "jin-chu",
+  "115": "zichan-jizha",
+  "116": "zichan-jizha",
+  "117": "zichan-jizha",
+  "118": "zichan-jizha",
+  "120": "jin-neidou",
+  "121": "jin-neidou",
+  "122": "jin-neidou",
+  "123": "jin-neidou",
+  "124": "jin-neidou",
+  "125": "jin-neidou",
+  "126": "jin-neidou",
+  "127": "jin-neidou",
+  "128": "jin-neidou",
+  "129": "jin-neidou",
+  "130": "jin-neidou",
   "131": "wu-chu-529-506",
   "132": "wu-chu-529-506",
   "133": "wu-chu-529-506",
   "134": "wu-chu-529-506",
   "135": "wu-chu-529-506",
-  "136": "wu-chu-529-506"
+  "136": "wu-chu-529-506",
+  "137": "goujian-fuchai",
+  "138": "goujian-fuchai",
+  "139": "goujian-fuchai",
+  "140": "goujian-fuchai",
+  "141": "goujian-fuchai",
+  "142": "goujian-fuchai",
+  "143": "goujian-fuchai",
+  "144": "goujian-fuchai",
+  "145": "kongzi",
+  "146": "kongzi",
+  "147": "kongzi",
+  "148": "kongzi",
+  "149": "kongzi",
+  "150": "kongzi",
+  "151": "kongzi",
+  "152": "kongzi",
+  "153": "kongzi",
+  "154": "kongzi",
+  "155": "tianqi",
+  "156": "tianqi",
+  "157": "tianqi",
+  "158": "tianqi",
+  "159": "tianqi",
+  "160": "zhanguo-open",
+  "162": "wei",
+  "163": "wei",
+  "164": "wei",
+  "165": "wei",
+  "166": "wei",
+  "167": "wei",
+  "168": "chu-south",
+  "169": "chu-south",
+  "170": "chu-south",
+  "171": "han",
+  "172": "han",
+  "173": "qi-yan",
+  "175": "qi-yan",
+  "176": "qi-yan",
+  "177": "qi-yan",
+  "178": "qi-yan",
+  "179": "qi-yan",
+  "180": "qi-yan",
+  "182": "qi-yan",
+  "183": "qi-yan",
+  "184": "qin-chu",
+  "185": "qin-chu",
+  "186": "qin-chu",
+  "187": "qin-chu",
+  "188": "qin-chu",
+  "189": "qin-chu",
+  "190": "qin-chu",
+  "191": "qin-chu",
+  "192": "zhao",
+  "193": "zhao",
+  "194": "zhao",
+  "195": "zhao",
+  "196": "zhao",
+  "197": "zhao",
+  "198": "zhao",
+  "199": "zhao",
+  "200": "zhao",
+  "201": "liuguo-molu",
+  "202": "liuguo-molu",
+  "204": "liuguo-molu",
+  "205": "liuguo-molu",
+  "206": "liuguo-molu",
+  "207": "liuguo-molu",
+  "208": "chuhan-1",
+  "209": "chuhan-1",
+  "210": "chuhan-1",
+  "211": "chuhan-1",
+  "212": "chuhan-1"
  }
 }

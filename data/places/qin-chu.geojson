@@ -1,0 +1,466 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·秦楚之间",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳（秦都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳（秦都）"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（纪南城）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（纪南城）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "楚都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hangu",
+   "properties": {
+    "title": "函谷关",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "函谷关"
+     }
+    ],
+    "modern": "今河南灵宝东北",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "五国伐秦至函谷",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.92,
+     34.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiuyu",
+   "properties": {
+    "title": "修鱼",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "修鱼"
+     }
+    ],
+    "modern": "今河南原阳西南",
+    "certainty": "disputed",
+    "uncertainty_km": 25,
+    "basis": "秦败韩赵于修鱼",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shangyu",
+   "properties": {
+    "title": "商於",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "商於"
+     }
+    ],
+    "modern": "今陕西商洛至河南淅川一带",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "商於之地六百里",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.9,
+     33.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "danyang",
+   "properties": {
+    "title": "丹阳（丹淅之间）",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "丹阳（丹淅之间）"
+     }
+    ],
+    "modern": "今河南淅川、陕西商南一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "丹阳之战，屈匄被俘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.4,
+     33.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hanzhong",
+   "properties": {
+    "title": "汉中",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "汉中"
+     }
+    ],
+    "modern": "今陕西汉中",
+    "certainty": "approx",
+    "uncertainty_km": 60,
+    "basis": "秦取汉中郡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.0,
+     33.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lantian",
+   "properties": {
+    "title": "蓝田",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "蓝田"
+     }
+    ],
+    "modern": "今陕西蓝田",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "蓝田之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.32,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yiyang",
+   "properties": {
+    "title": "宜阳",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "宜阳"
+     }
+    ],
+    "modern": "今河南宜阳韩城镇",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "甘茂拔宜阳；宜阳故城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.1,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xirang",
+   "properties": {
+    "title": "息壤",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "息壤"
+     }
+    ],
+    "modern": "秦地，今地不详",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "甘茂与秦武王盟于息壤",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wuguan",
+   "properties": {
+    "title": "武关",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "武关"
+     }
+    ],
+    "modern": "今陕西丹凤东南",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦闭武关，劫楚怀王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.7,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhaonan",
+   "properties": {
+    "title": "章台",
+    "types": [
+     "宫"
+    ],
+    "names": [
+     {
+      "toponym": "章台"
+     }
+    ],
+    "modern": "咸阳附近",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "朝章台如蕃臣",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.75,
+     34.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "miluo",
+   "properties": {
+    "title": "汨罗",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "汨罗"
+     }
+    ],
+    "modern": "今湖南汨罗",
+    "certainty": "good",
+    "uncertainty_km": 15,
+    "basis": "屈原自沉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.1,
+     28.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "baoshan",
+   "properties": {
+    "title": "包山二号墓",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "包山二号墓"
+     }
+    ],
+    "modern": "今湖北荆门",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "左尹邵𬚱墓，出土司法、卜筮文书",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "前316年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "guodian",
+   "properties": {
+    "title": "郭店一号墓",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "郭店一号墓"
+     }
+    ],
+    "modern": "今湖北荆门",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "郭店楚简",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "战国中期"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.22,
+     30.6
+    ]
+   }
+  }
+ ]
+}

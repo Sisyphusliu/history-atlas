@@ -1,0 +1,41 @@
+{
+ "id": "han",
+ "title": "战国·韩国",
+ "short": "韩国",
+ "description": "聂政刺侠累、韩灭郑都新郑、申不害相韩。按事件先后走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   113.5,
+   34.8
+  ],
+  "zoom": 7.3
+ },
+ "places": "data/places/han.geojson",
+ "events": "data/events/han.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "171",
+   "title": "聂政·刺的是侠累，还是韩哀侯"
+  },
+  {
+   "no": "172",
+   "title": "申不害与韩灭郑·一个\"术\"字"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "韩世家",
+   "刺客列传"
+  ]
+ }
+}

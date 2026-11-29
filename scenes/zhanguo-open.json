@@ -1,0 +1,38 @@
+{
+ "id": "zhanguo-open",
+ "title": "战国·开场",
+ "short": "战国开场",
+ "description": "周天子先后承认三家与田和：战国七雄的起点。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   114.5,
+   35.7
+  ],
+  "zoom": 6.5
+ },
+ "places": "data/places/zhanguo-open.geojson",
+ "events": "data/events/zhanguo-open.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "160",
+   "title": "三家与田和·周天子盖的两个章"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "周本纪",
+   "晋世家",
+   "田敬仲完世家"
+  ]
+ }
+}

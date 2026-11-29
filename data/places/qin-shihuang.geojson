@@ -1,0 +1,628 @@
+{
+ "type": "FeatureCollection",
+ "name": "秦始皇：灭六国、郡县、巡游",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.8,
+     34.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "赵都；秦始皇生于此",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yong",
+   "properties": {
+    "title": "雍（蕲年宫）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雍（蕲年宫）"
+     }
+    ],
+    "modern": "今陕西凤翔",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "嫪毐欲攻蕲年宫为乱",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.4,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "新郑"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "韩都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daliang",
+   "properties": {
+    "title": "大梁",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "大梁"
+     }
+    ],
+    "modern": "今河南开封",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "魏都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shouchun",
+   "properties": {
+    "title": "寿春",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "寿春"
+     }
+    ],
+    "modern": "今安徽寿县",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "楚末都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.78,
+     32.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ji",
+   "properties": {
+    "title": "蓟",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "蓟"
+     }
+    ],
+    "modern": "今北京",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "燕都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.38,
+     39.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "liaodong",
+   "properties": {
+    "title": "辽东",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "辽东"
+     }
+    ],
+    "modern": "今辽宁辽阳一带",
+    "certainty": "approx",
+    "uncertainty_km": 80,
+    "basis": "燕王喜退保辽东",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true,
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.2,
+     41.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "临淄"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yishui",
+   "properties": {
+    "title": "易水",
+    "types": [
+     "水"
+    ],
+    "names": [
+     {
+      "toponym": "易水"
+     }
+    ],
+    "modern": "今河北易县",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "荆轲辞燕太子丹处（《刺客列传》）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     39.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "taishan",
+   "properties": {
+    "title": "泰山",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "泰山"
+     }
+    ],
+    "modern": "今山东泰安",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "始皇封禅",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1,
+     36.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "langya",
+   "properties": {
+    "title": "琅邪",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "琅邪"
+     }
+    ],
+    "modern": "今山东青岛黄岛区琅琊台",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "琅邪刻石",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.85,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bolangsha",
+   "properties": {
+    "title": "博狼沙",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "博狼沙"
+     }
+    ],
+    "modern": "今河南原阳",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "张良狙击始皇处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.95,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jieshi",
+   "properties": {
+    "title": "碣石",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "碣石"
+     }
+    ],
+    "modern": "一说今河北昌黎碣石山",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "碣石刻石；地望另有秦皇岛、绥中等说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2,
+     39.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kuaiji",
+   "properties": {
+    "title": "会稽",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "会稽"
+     }
+    ],
+    "modern": "今浙江绍兴",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "会稽刻石",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.61,
+     29.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shaqiu",
+   "properties": {
+    "title": "沙丘平台",
+    "types": [
+     "宫"
+    ],
+    "names": [
+     {
+      "toponym": "沙丘平台"
+     }
+    ],
+    "modern": "今河北平乡、广宗一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "始皇崩处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiuyuan",
+   "properties": {
+    "title": "九原",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "九原"
+     }
+    ],
+    "modern": "今内蒙古包头",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "直道北端",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.84,
+     40.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yunyang",
+   "properties": {
+    "title": "云阳（甘泉）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "云阳（甘泉）"
+     }
+    ],
+    "modern": "今陕西淳化",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "直道南端",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6,
+     34.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "efang",
+   "properties": {
+    "title": "阿房宫",
+    "types": [
+     "宫"
+    ],
+    "names": [
+     {
+      "toponym": "阿房宫"
+     }
+    ],
+    "modern": "今陕西西安西郊",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "阿房宫遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.85,
+     34.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lishan",
+   "properties": {
+    "title": "骊山陵",
+    "types": [
+     "陵"
+    ],
+    "names": [
+     {
+      "toponym": "骊山陵"
+     }
+    ],
+    "modern": "今陕西西安临潼",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "秦始皇陵与兵马俑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.27,
+     34.38
+    ]
+   }
+  }
+ ]
+}

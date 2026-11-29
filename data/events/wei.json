@@ -1,0 +1,235 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "wenhou",
+   "date": {
+    "bce": 445,
+    "text": "魏文侯时",
+    "approx": true
+   },
+   "title": "魏文侯礼贤",
+   "places": [
+    "anyi"
+   ],
+   "parties": [],
+   "summary": "文侯受子夏经艺，客段干木，过其闾未尝不轼；任李悝、西门豹、吴起、乐羊。",
+   "sources": [
+    {
+     "text": "史记·魏世家",
+     "quote": "文侯受子夏经艺，客段干木，过其闾，未尝不轼也。"
+    }
+   ],
+   "episodes": [
+    "162"
+   ]
+  },
+  {
+   "id": "ximen",
+   "date": {
+    "bce": 420,
+    "text": "魏文侯时",
+    "approx": true
+   },
+   "title": "西门豹治邺",
+   "places": [
+    "ye",
+    "zhang"
+   ],
+   "parties": [],
+   "summary": "西门豹守邺，破河伯娶妇之俗，发民凿十二渠，引河水灌民田。河伯娶妇故事出自褚少孙补《滑稽列传》。",
+   "sources": [
+    {
+     "text": "史记·魏世家",
+     "quote": "任西门豹守邺，而河内称治。"
+    },
+    {
+     "text": "史记·滑稽列传（褚少孙补）",
+     "quote": "西门豹即发民凿十二渠，引河水灌民田，田皆溉。"
+    }
+   ],
+   "episodes": [
+    "163"
+   ]
+  },
+  {
+   "id": "wuqi_lu",
+   "date": {
+    "bce": 412,
+    "text": "约前412年",
+    "approx": true
+   },
+   "title": "吴起杀妻求将",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "齐人攻鲁，鲁欲将吴起，以其妻齐女疑之，吴起杀妻以求将，大破齐。",
+   "sources": [
+    {
+     "text": "史记·孙子吴起列传",
+     "quote": "鲁君疑之，起杀妻以求将。"
+    }
+   ],
+   "episodes": [
+    "164"
+   ]
+  },
+  {
+   "id": "xihe",
+   "date": {
+    "bce": 408,
+    "text": "魏文侯时",
+    "approx": true
+   },
+   "title": "吴起守西河",
+   "places": [
+    "xihe",
+    "shaoliang"
+   ],
+   "parties": [],
+   "summary": "吴起为将，与士卒同衣食，卒有病疽者，起为吮之；为西河守，秦不敢东向。",
+   "sources": [
+    {
+     "text": "史记·孙子吴起列传",
+     "quote": "吴起为西河守，甚有声名。"
+    },
+    {
+     "text": "史记·孙子吴起列传",
+     "quote": "人曰：“子卒也，而将军自吮其疽，何哭为？”母曰：“非然也。"
+    }
+   ],
+   "episodes": [
+    "164"
+   ]
+  },
+  {
+   "id": "daliang",
+   "date": {
+    "bce": 361,
+    "text": "《竹书纪年》惠王九年；《魏世家》系于惠王三十一年（前340）"
+   },
+   "title": "徙都大梁",
+   "places": [
+    "anyi",
+    "daliang"
+   ],
+   "parties": [],
+   "summary": "安邑近秦，魏徙治大梁。迁都年代，《史记》与《竹书纪年》相差二十年左右。",
+   "sources": [
+    {
+     "text": "史记·魏世家",
+     "quote": "秦用商君，东地至河，而齐、赵数破我，安邑近秦，于是徙治大梁。"
+    }
+   ],
+   "episodes": [
+    "165"
+   ],
+   "route": [
+    "anyi",
+    "daliang"
+   ]
+  },
+  {
+   "id": "guiling",
+   "date": {
+    "bce": 353,
+    "text": "魏惠王十八年（《史记》）"
+   },
+   "title": "围邯郸，桂陵之战",
+   "places": [
+    "handan",
+    "guiling"
+   ],
+   "parties": [],
+   "summary": "魏围赵邯郸，齐田忌、孙膑救赵，围魏救赵，败魏于桂陵。",
+   "sources": [
+    {
+     "text": "史记·赵世家",
+     "quote": "二十二年，魏惠王拔我邯郸，齐亦败魏于桂陵。"
+    }
+   ],
+   "episodes": [
+    "166"
+   ],
+   "route": [
+    "daliang",
+    "handan",
+    "guiling"
+   ]
+  },
+  {
+   "id": "fengze",
+   "date": {
+    "bce": 344,
+    "text": "约前344年",
+    "approx": true
+   },
+   "title": "逢泽之会",
+   "places": [
+    "fengze"
+   ],
+   "parties": [],
+   "summary": "魏惠王会诸侯于逢泽，率以朝天子，为称王之始。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "秦使公子少官率师会诸侯逢泽，朝天子。"
+    }
+   ],
+   "episodes": [
+    "167"
+   ]
+  },
+  {
+   "id": "maling",
+   "date": {
+    "bce": 341,
+    "text": "魏惠王三十年（《史记》）"
+   },
+   "title": "马陵之战：庞涓死",
+   "places": [
+    "maling"
+   ],
+   "parties": [],
+   "summary": "魏伐韩，齐救韩；孙膑减灶诱敌，伏万弩于马陵道，庞涓夜至斫木下，钻火读白书，万弩俱发，魏军大乱。",
+   "sources": [
+    {
+     "text": "史记·孙子吴起列传",
+     "quote": "庞涓果夜至斫木下，见白书，乃钻火烛之。"
+    },
+    {
+     "text": "史记·韩世家",
+     "quote": "二十一年，齐败魏马陵。"
+    }
+   ],
+   "episodes": [
+    "166"
+   ]
+  },
+  {
+   "id": "xuzhou",
+   "date": {
+    "bce": 334,
+    "text": "约前334年",
+    "approx": true
+   },
+   "title": "徐州相王",
+   "places": [
+    "xuzhou",
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "魏惠王与齐威王会于徐州，相互承认称王。",
+   "sources": [
+    {
+     "text": "史记·魏世家",
+     "quote": "与诸侯会徐州，相王也。"
+    }
+   ],
+   "episodes": [
+    "167"
+   ]
+  }
+ ]
+}

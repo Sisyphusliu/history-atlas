@@ -1,0 +1,667 @@
+{
+ "type": "FeatureCollection",
+ "name": "楚汉·张楚",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "dazexiang",
+   "properties": {
+    "title": "大泽乡",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "大泽乡"
+     }
+    ],
+    "modern": "今安徽宿州东南刘村集",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "陈胜吴广起事处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yuyang",
+   "properties": {
+    "title": "渔阳",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "渔阳"
+     }
+    ],
+    "modern": "今北京密云西南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "戍卒目的地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.85,
+     40.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "陈",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "陈"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "陈涉称王，号张楚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dongcheng",
+   "properties": {
+    "title": "东城",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "东城"
+     }
+    ],
+    "modern": "今安徽定远东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "葛婴立襄彊为楚王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.95,
+     32.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xi",
+   "properties": {
+    "title": "戏",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "戏"
+     }
+    ],
+    "modern": "今陕西西安临潼东",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "周文至戏",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.3,
+     34.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "武臣自立为赵王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ji",
+   "properties": {
+    "title": "蓟",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "蓟"
+     }
+    ],
+    "modern": "今北京西南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩广为燕王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.35,
+     39.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "di",
+   "properties": {
+    "title": "狄",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "狄"
+     }
+    ],
+    "modern": "今山东高青东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "田儋杀狄令，自立为齐王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.05,
+     37.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linji",
+   "properties": {
+    "title": "临济",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "临济"
+     }
+    ],
+    "modern": "今河南封丘东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "章邯围临济：魏咎自烧，田儋战死",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiachengfu",
+   "properties": {
+    "title": "下城父",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "下城父"
+     }
+    ],
+    "modern": "今安徽涡阳东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "庄贾杀陈涉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     33.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daliang",
+   "properties": {
+    "title": "大梁",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "大梁"
+     }
+    ],
+    "modern": "今河南开封",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "张耳、陈馀为大梁人",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "waihuang",
+   "properties": {
+    "title": "外黄",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "外黄"
+     }
+    ],
+    "modern": "今河南民权西北",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "张耳亡命游外黄",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "julu",
+   "properties": {
+    "title": "钜鹿",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "钜鹿"
+     }
+    ],
+    "modern": "今河北平乡西南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "秦围钜鹿，张耳陈馀交恶",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0,
+     37.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiangguo",
+   "properties": {
+    "title": "襄国",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "襄国"
+     }
+    ],
+    "modern": "今河北邢台",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "常山王张耳都襄国",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jingxing",
+   "properties": {
+    "title": "井陉",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "井陉"
+     }
+    ],
+    "modern": "今河北井陉",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩信、张耳破赵井陉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.15,
+     38.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhishui",
+   "properties": {
+    "title": "泜水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "泜水"
+     }
+    ],
+    "modern": "今河北高邑、柏乡一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "斩陈馀泜水上",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6,
+     37.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "平阳"
+     }
+    ],
+    "modern": "今山西临汾",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "西魏王魏豹都平阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     36.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xingyang",
+   "properties": {
+    "title": "荥阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "荥阳"
+     }
+    ],
+    "modern": "今河南荥阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "魏豹守荥阳被杀",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.4,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "临淄"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chengyang",
+   "properties": {
+    "title": "城阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "城阳"
+     }
+    ],
+    "modern": "今山东莒县一带",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "田横收亡卒反城阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "haidao",
+   "properties": {
+    "title": "田横岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "田横岛"
+     }
+    ],
+    "modern": "今山东即墨东海中（传说）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "田横与徒属入海居岛中",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9,
+     36.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shixiang",
+   "properties": {
+    "title": "尸乡",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "尸乡"
+     }
+    ],
+    "modern": "今河南偃师西",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "田横自刭于尸乡厩置",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.8,
+     34.7
+    ]
+   }
+  }
+ ]
+}

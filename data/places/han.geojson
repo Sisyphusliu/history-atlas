@@ -1,0 +1,158 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·韩国",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "yangdi",
+   "properties": {
+    "title": "阳翟",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "阳翟"
+     }
+    ],
+    "modern": "今河南禹州",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩都（迁郑以前）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.47,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑"
+     }
+    ],
+    "modern": "今河南新郑郑韩故城",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "韩灭郑后徙都于此",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "平阳"
+     }
+    ],
+    "modern": "今山西临汾",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩早期都邑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     36.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhi",
+   "properties": {
+    "title": "轵",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "轵"
+     }
+    ],
+    "modern": "今河南济源东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "聂政轵深井里人",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "puyang",
+   "properties": {
+    "title": "濮阳",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "濮阳"
+     }
+    ],
+    "modern": "今河南濮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "严仲子至濮阳见聂政",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     35.7
+    ]
+   }
+  }
+ ]
+}

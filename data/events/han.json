@@ -1,0 +1,83 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "niezheng",
+   "date": {
+    "bce": 397,
+    "text": "韩烈侯三年（《韩世家》）；《刺客列传》叙作韩哀侯时"
+   },
+   "title": "聂政刺侠累",
+   "places": [
+    "zhi",
+    "puyang",
+    "yangdi"
+   ],
+   "parties": [],
+   "summary": "严仲子与韩相侠累有隙，求聂政；聂政母死后入韩刺侠累，自皮面决眼而死。《刺客列传》并言兼中韩哀侯，与《韩世家》年代不合。",
+   "sources": [
+    {
+     "text": "史记·韩世家",
+     "quote": "列侯三年，聂政杀韩相侠累。"
+    }
+   ],
+   "episodes": [
+    "171"
+   ],
+   "route": [
+    "puyang",
+    "zhi",
+    "yangdi"
+   ]
+  },
+  {
+   "id": "miezheng",
+   "date": {
+    "bce": 375,
+    "text": "韩哀侯二年"
+   },
+   "title": "韩灭郑，徙都新郑",
+   "places": [
+    "yangdi",
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "韩哀侯灭郑，因徙都郑。",
+   "sources": [
+    {
+     "text": "史记·韩世家",
+     "quote": "二年，灭郑，因徙都郑。"
+    }
+   ],
+   "episodes": [
+    "172"
+   ],
+   "route": [
+    "yangdi",
+    "xinzheng"
+   ]
+  },
+  {
+   "id": "shenbuhai",
+   "date": {
+    "bce": 351,
+    "text": "韩昭侯八年"
+   },
+   "title": "申不害相韩",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "申不害相韩，修术行道，国内以治，诸侯不来侵伐。",
+   "sources": [
+    {
+     "text": "史记·韩世家",
+     "quote": "八年，申不害相韩，脩术行道，国内以治，诸侯不来侵伐。"
+    }
+   ],
+   "episodes": [
+    "172"
+   ]
+  }
+ ]
+}

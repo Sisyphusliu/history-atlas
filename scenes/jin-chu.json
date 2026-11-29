@@ -1,0 +1,72 @@
+{
+ "id": "jin-chu",
+ "title": "春秋·晋楚争霸",
+ "short": "晋楚争霸",
+ "description": "城濮之后的六十年：鲁郑小国的贡赋，鞌、麻隧、鄢陵三战，联吴制楚、三驾疲楚，到宋之弭兵。按年走（前589—前546）。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 589
+  },
+  "to": {
+   "bce": 546
+  }
+ },
+ "view": {
+  "center": [
+   114.5,
+   34.5
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/jin-chu.geojson",
+ "events": "data/events/jin-chu.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "106",
+   "title": "霸主的账单·给大国当盟友要花多少钱"
+  },
+  {
+   "no": "107",
+   "title": "鞌之战·帘子后面的一声笑"
+  },
+  {
+   "no": "108",
+   "title": "吴国登场·周太王长子的后代，第一次走进中原"
+  },
+  {
+   "no": "109",
+   "title": "吕相绝秦·一封把七十年重写一遍的信"
+  },
+  {
+   "no": "110",
+   "title": "鄢陵·一只眼睛，一杯酒，四种死法"
+  },
+  {
+   "no": "111",
+   "title": "三驾·不打仗也能拖垮楚国"
+  },
+  {
+   "no": "112",
+   "title": "弭兵·一场和平，谁付的钱"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "晋世家",
+   "楚世家",
+   "吴太伯世家"
+  ],
+  "zuozhuan": [
+   "成公",
+   "襄公"
+  ]
+ }
+}

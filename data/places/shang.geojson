@@ -1,0 +1,621 @@
+{
+ "type": "FeatureCollection",
+ "name": "商：从亳到殷",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "yanshi",
+   "properties": {
+    "title": "偃师商城",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "偃师商城"
+     }
+    ],
+    "modern": "今河南偃师",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；一说即汤都西亳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1600—前1400年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.79,
+     34.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhengzhou",
+   "properties": {
+    "title": "郑州商城",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "郑州商城"
+     }
+    ],
+    "modern": "今河南郑州",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；一说即亳（郑亳说），一说即隞",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1600—前1400年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.67,
+     34.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiaoshuangqiao",
+   "properties": {
+    "title": "小双桥",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "小双桥"
+     }
+    ],
+    "modern": "今河南郑州西北",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；一说即仲丁所迁之隞",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1400年前后"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.53,
+     34.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "huanbei",
+   "properties": {
+    "title": "洹北商城",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "洹北商城"
+     }
+    ],
+    "modern": "今河南安阳",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（1999年发现）；一说河亶甲居相、一说盘庚初迁之地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1400—前1300年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.33,
+     36.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yinxu",
+   "properties": {
+    "title": "殷墟",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "殷墟"
+     }
+    ],
+    "modern": "今河南安阳小屯",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（1928年起）；甲骨文出土地，商代晚期都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1300—前1046年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.31,
+     36.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "panlongcheng",
+   "properties": {
+    "title": "盘龙城",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "盘龙城"
+     }
+    ],
+    "modern": "今湖北武汉黄陂",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；商代前期在长江边的城邑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "约前1500—前1300年"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.27,
+     30.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bo",
+   "properties": {
+    "title": "亳（汤都）",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "亳（汤都）"
+     }
+    ],
+    "modern": "所在有郑州、偃师、商丘、曹县诸说",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "《殷本纪》：汤始居亳。各说见候选",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend",
+    "alternatives": [
+     {
+      "label": "西亳：偃师（今河南）",
+      "coordinates": [
+       112.79,
+       34.72
+      ]
+     },
+     {
+      "label": "南亳：商丘（今河南）",
+      "coordinates": [
+       115.65,
+       34.41
+      ]
+     },
+     {
+      "label": "北亳：曹县（今山东）",
+      "coordinates": [
+       115.55,
+       34.8
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.67,
+     34.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kunwu",
+   "properties": {
+    "title": "昆吾",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "昆吾"
+     }
+    ],
+    "modern": "一说今河南濮阳一带",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《殷本纪》：汤自把钺以伐昆吾",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     35.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mingtiao",
+   "properties": {
+    "title": "鸣条",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "鸣条"
+     }
+    ],
+    "modern": "一说在今山西运城安邑附近",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《殷本纪》：桀奔于鸣条。另一说在今河南封丘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend",
+    "alternatives": [
+     {
+      "label": "河南封丘",
+      "coordinates": [
+       114.42,
+       35.05
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.0,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tonggong",
+   "properties": {
+    "title": "桐宫",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "桐宫"
+     }
+    ],
+    "modern": "一说在今河南偃师西南",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《殷本纪》：伊尹放之于桐宫。另一说在今山西万荣",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend",
+    "alternatives": [
+     {
+      "label": "山西万荣",
+      "coordinates": [
+       110.84,
+       35.4
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ao",
+   "properties": {
+    "title": "隞",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "隞"
+     }
+    ],
+    "modern": "一说今河南郑州西北（小双桥）",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《殷本纪》：帝中丁迁于隞。另一说即郑州商城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.53,
+     34.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiang",
+   "properties": {
+    "title": "相",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "相"
+     }
+    ],
+    "modern": "一说今河南内黄",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《殷本纪》：河亶甲居相。另一说即洹北商城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     35.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xing",
+   "properties": {
+    "title": "邢",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "邢"
+     }
+    ],
+    "modern": "一说今河北邢台",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《殷本纪》：祖乙迁于邢。另一说作耿，在今河南温县或山西河津",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend",
+    "alternatives": [
+     {
+      "label": "耿：河南温县",
+      "coordinates": [
+       113.08,
+       34.94
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     37.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shaqiu",
+   "properties": {
+    "title": "沙丘",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "沙丘"
+     }
+    ],
+    "modern": "今河北平乡、广宗一带",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "《殷本纪》：益广沙丘苑台",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhaoge",
+   "properties": {
+    "title": "朝歌",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "朝歌"
+     }
+    ],
+    "modern": "今河南淇县",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "商末别都；《史记》正文不称朝歌为纣都，注家所定",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "muye",
+   "properties": {
+    "title": "牧野",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "牧野"
+     }
+    ],
+    "modern": "今河南新乡、淇县之间",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "《殷本纪》：纣亦发兵距之牧野",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.95,
+     35.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "li",
+   "properties": {
+    "title": "黎（饥国）",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "黎（饥国）"
+     }
+    ],
+    "modern": "今山西长治黎城",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "《殷本纪》作饥国，《尚书》作黎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.38,
+     36.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mengjin",
+   "properties": {
+    "title": "盟津",
+    "types": [
+     "渡口"
+    ],
+    "names": [
+     {
+      "toponym": "盟津"
+     }
+    ],
+    "modern": "今河南孟津",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "《周本纪》：东观兵，至于盟津",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6,
+     34.83
+    ]
+   }
+  }
+ ]
+}

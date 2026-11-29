@@ -1,0 +1,63 @@
+{
+ "id": "libeng",
+ "title": "春秋·礼崩乐坏",
+ "short": "礼崩乐坏",
+ "description": "夫妇、兄弟、君臣、华夷：春秋前期诸国宫廷里的乱局与戎狄入中原。按年走（前720—前559）。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 720
+  },
+  "to": {
+   "bce": 559
+  }
+ },
+ "view": {
+  "center": [
+   114.6,
+   34.6
+  ],
+  "zoom": 6.5
+ },
+ "places": "data/places/libeng.geojson",
+ "events": "data/events/libeng.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "071",
+   "title": "夫妇·新台和那辆车"
+  },
+  {
+   "no": "072",
+   "title": "兄弟·两次让国"
+  },
+  {
+   "no": "073",
+   "title": "君臣·杀了国君以后"
+  },
+  {
+   "no": "074",
+   "title": "戎狄是谁·卫懿公的鹤和驹支的诗"
+  },
+  {
+   "no": "075",
+   "title": "楚文王与息夫人·一个没写进《史记》的故事"
+  }
+ ],
+ "related": {
+  "zuozhuan": [
+   "隐公",
+   "桓公",
+   "庄公",
+   "闵公",
+   "僖公",
+   "襄公"
+  ]
+ }
+}

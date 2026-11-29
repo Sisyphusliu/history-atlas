@@ -1,0 +1,489 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·六国末路",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳（秦都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳（秦都）"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "陈（郢陈）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陈（郢陈）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "楚东迁后都陈",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shouchun",
+   "properties": {
+    "title": "寿春（郢）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "寿春（郢）"
+     }
+    ],
+    "modern": "今安徽寿县",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "楚末都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.78,
+     32.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wu",
+   "properties": {
+    "title": "吴（春申君封邑）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "吴（春申君封邑）"
+     }
+    ],
+    "modern": "今江苏苏州",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "春申君就封于吴",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lanling",
+   "properties": {
+    "title": "兰陵",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "兰陵"
+     }
+    ],
+    "modern": "今山东兰陵",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "荀卿为兰陵令",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.85,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "楚灭鲁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhengguoqu",
+   "properties": {
+    "title": "郑国渠渠首（瓠口）",
+    "types": [
+     "水利"
+    ],
+    "names": [
+     {
+      "toponym": "郑国渠渠首（瓠口）"
+     }
+    ],
+    "modern": "今陕西泾阳王桥镇",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "郑国渠首遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.8,
+     34.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoshui",
+   "properties": {
+    "title": "洛水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "洛水"
+     }
+    ],
+    "modern": "北洛河下游",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "渠东注洛",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（韩都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（韩都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦得韩王安",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daliang",
+   "properties": {
+    "title": "大梁（魏都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "大梁（魏都）"
+     }
+    ],
+    "modern": "今河南开封",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "秦引河沟灌大梁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐亡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gong",
+   "properties": {
+    "title": "共",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "共"
+     }
+    ],
+    "modern": "今河南辉县",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "迁齐王建于共",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8,
+     35.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "puyang",
+   "properties": {
+    "title": "野王（卫君角）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "野王（卫君角）"
+     }
+    ],
+    "modern": "今河南沁阳",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "卫迁野王，秦二世废君角",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.92,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cao",
+   "properties": {
+    "title": "陶丘（曹都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陶丘（曹都）"
+     }
+    ],
+    "modern": "今山东定陶",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "宋灭曹",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.55,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qi_",
+   "properties": {
+    "title": "杞（淳于）",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "杞（淳于）"
+     }
+    ],
+    "modern": "今山东安丘东北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "楚灭杞",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2,
+     36.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen_old",
+   "properties": {
+    "title": "宛丘（陈国）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "宛丘（陈国）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "楚灭陈",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.7
+    ]
+   }
+  }
+ ]
+}

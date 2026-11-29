@@ -1,0 +1,581 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·晋国内斗",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "jiang_old",
+   "properties": {
+    "title": "绛（故绛）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "绛（故绛）"
+     }
+    ],
+    "modern": "今山西翼城、侯马一带",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "前585年前的晋都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     35.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xintian",
+   "properties": {
+    "title": "新田（新绛）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新田（新绛）"
+     }
+    ],
+    "modern": "今山西侯马",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "晋景公迁都于此；侯马晋国遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.37,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "houma",
+   "properties": {
+    "title": "侯马盟誓遗址",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "侯马盟誓遗址"
+     }
+    ],
+    "modern": "今山西侯马秦村",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "出土侯马盟书五千余件",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "春秋晚期"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.4,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "taoyuan",
+   "properties": {
+    "title": "桃园",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "桃园"
+     }
+    ],
+    "modern": "晋都内",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "赵穿攻灵公于桃园",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     35.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shouyang",
+   "properties": {
+    "title": "首山",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "首山"
+     }
+    ],
+    "modern": "今山西永济东南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "赵盾田于首山，灵辄",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.4,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "quwo",
+   "properties": {
+    "title": "曲沃",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "曲沃"
+     }
+    ],
+    "modern": "今山西曲沃、闻喜一带",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "栾盈据曲沃",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.48,
+     35.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiangli",
+   "properties": {
+    "title": "匠丽氏",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "匠丽氏"
+     }
+    ],
+    "modern": "晋地",
+    "certainty": "disputed",
+    "uncertainty_km": 20,
+    "basis": "栾书、中行偃执厉公",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yulin",
+   "properties": {
+    "title": "棫林",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "棫林"
+     }
+    ],
+    "modern": "秦地，约在今陕西泾阳、兴平一带",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "迁延之役",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.4,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jing",
+   "properties": {
+    "title": "泾水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "泾水"
+     }
+    ],
+    "modern": "泾水下游",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "诸侯之师济泾",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（楚都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（楚都）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "栾盈奔楚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "栾盈自楚适齐，齐庄公纳之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qiyi",
+   "properties": {
+    "title": "祁",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "祁"
+     }
+    ],
+    "modern": "今山西祁县",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "祁氏之田，分为七县",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.33,
+     37.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yangshe",
+   "properties": {
+    "title": "羊舌（杨）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "羊舌（杨）"
+     }
+    ],
+    "modern": "今山西洪洞一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "羊舌氏之田，分为三县",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.7,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jinyang",
+   "properties": {
+    "title": "晋阳",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "晋阳"
+     }
+    ],
+    "modern": "今山西太原晋源区",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "赵氏根据地；晋阳古城遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.5,
+     37.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chaoge",
+   "properties": {
+    "title": "朝歌",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "朝歌"
+     }
+    ],
+    "modern": "今河南淇县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "范、中行氏据朝歌",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tie",
+   "properties": {
+    "title": "铁",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "铁"
+     }
+    ],
+    "modern": "今河南濮阳西北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "铁之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "邯郸午被杀，起范中行之乱",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fen",
+   "properties": {
+    "title": "汾水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "汾水"
+     }
+    ],
+    "modern": "晋阳城外汾水",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "引汾水灌晋阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     37.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chiqiao",
+   "properties": {
+    "title": "赤桥",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "赤桥"
+     }
+    ],
+    "modern": "晋阳城外",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "豫让伏于桥下",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.48,
+     37.75
+    ]
+   }
+  }
+ ]
+}

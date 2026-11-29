@@ -1,0 +1,463 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·赵国",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸（赵都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸（赵都）"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "赵邯郸故城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lingshou",
+   "properties": {
+    "title": "灵寿（中山都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "灵寿（中山都）"
+     }
+    ],
+    "modern": "今河北平山三汲",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "中山王墓与灵寿故城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3,
+     38.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fushi",
+   "properties": {
+    "title": "肤施",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "肤施"
+     }
+    ],
+    "modern": "今陕西榆林东南",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "迁中山王于肤施",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.75,
+     37.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yunzhong",
+   "properties": {
+    "title": "云中",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "云中"
+     }
+    ],
+    "modern": "今内蒙古托克托一带",
+    "certainty": "approx",
+    "uncertainty_km": 40,
+    "basis": "赵北拓云中、雁门、代",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.6,
+     40.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shaqiu",
+   "properties": {
+    "title": "沙丘",
+    "types": [
+     "宫"
+    ],
+    "names": [
+     {
+      "toponym": "沙丘"
+     }
+    ],
+    "modern": "今河北广宗西北",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "主父饿死沙丘宫",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.1,
+     37.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳（秦都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳（秦都）"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "完璧归赵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mianchi",
+   "properties": {
+    "title": "渑池",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "渑池"
+     }
+    ],
+    "modern": "今河南渑池",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "渑池之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.75,
+     34.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "eyu",
+   "properties": {
+    "title": "阏与",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "阏与"
+     }
+    ],
+    "modern": "今山西和顺西北，一说沁县",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "赵奢破秦于阏与",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.0,
+     36.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shangdang",
+   "properties": {
+    "title": "上党",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "上党"
+     }
+    ],
+    "modern": "今山西长治一带",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "冯亭以上党降赵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.1,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "changping",
+   "properties": {
+    "title": "长平",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "长平"
+     }
+    ],
+    "modern": "今山西高平西北",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "长平之战；永录尸骨坑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.9,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ye",
+   "properties": {
+    "title": "邺",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "邺"
+     }
+    ],
+    "modern": "今河北临漳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "晋鄙屯邺",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.33,
+     36.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daliang",
+   "properties": {
+    "title": "大梁（魏都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "大梁（魏都）"
+     }
+    ],
+    "modern": "今河南开封",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "信陵君窃符",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "陈（楚都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陈（楚都）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "毛遂随平原君至楚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yian",
+   "properties": {
+    "title": "宜安",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "宜安"
+     }
+    ],
+    "modern": "今河北藁城西南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "李牧破秦",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7,
+     38.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yanmen",
+   "properties": {
+    "title": "雁门",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "雁门"
+     }
+    ],
+    "modern": "今山西代县以北",
+    "certainty": "approx",
+    "uncertainty_km": 40,
+    "basis": "李牧守雁门、代，破匈奴",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.8,
+     39.4
+    ]
+   }
+  }
+ ]
+}

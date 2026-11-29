@@ -1,0 +1,409 @@
+{
+ "type": "FeatureCollection",
+ "name": "战国·魏国",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "anyi",
+   "properties": {
+    "title": "安邑",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "安邑"
+     }
+    ],
+    "modern": "今山西夏县禹王城",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "魏前期都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.1,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daliang",
+   "properties": {
+    "title": "大梁",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "大梁"
+     }
+    ],
+    "modern": "今河南开封",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "魏后期都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ye",
+   "properties": {
+    "title": "邺",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "邺"
+     }
+    ],
+    "modern": "今河北临漳邺城",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "西门豹治邺",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.33,
+     36.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhang",
+   "properties": {
+    "title": "漳水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "漳水"
+     }
+    ],
+    "modern": "邺城附近漳河",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "引漳水溉邺",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xihe",
+   "properties": {
+    "title": "西河",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "西河"
+     }
+    ],
+    "modern": "今陕西韩城、合阳一带黄河西岸",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "吴起为西河守",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3,
+     35.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shaoliang",
+   "properties": {
+    "title": "少梁",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "少梁"
+     }
+    ],
+    "modern": "今陕西韩城南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "魏筑少梁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.42,
+     35.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "吴起杀妻求将",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸（赵都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸（赵都）"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "魏围邯郸",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "guiling",
+   "properties": {
+    "title": "桂陵",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "桂陵"
+     }
+    ],
+    "modern": "今河南长垣西北或山东菏泽",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "桂陵之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "maling",
+   "properties": {
+    "title": "马陵",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "马陵"
+     }
+    ],
+    "modern": "一说今河北大名东南，一说山东莘县、郯城",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "马陵之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "郯城说",
+      "coordinates": [
+       118.3,
+       34.6
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fengze",
+   "properties": {
+    "title": "逢泽",
+    "types": [
+     "泽"
+    ],
+    "names": [
+     {
+      "toponym": "逢泽"
+     }
+    ],
+    "modern": "今河南开封东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "逢泽之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xuzhou",
+   "properties": {
+    "title": "徐州（薛）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "徐州（薛）"
+     }
+    ],
+    "modern": "今山东滕州东南薛城",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "徐州相王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  }
+ ]
+}

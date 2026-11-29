@@ -1,0 +1,56 @@
+{
+ "id": "chuhan-1",
+ "title": "楚汉·张楚",
+ "short": "张楚",
+ "description": "陈涉起事后半年间六国复起（张楚、赵、燕、齐、魏），以及张耳陈馀、魏咎魏豹、田氏兄弟此后的结局。按事件先后走（前209—前202）；月份为秦历（十月岁首）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   115.5,
+   35.8
+  ],
+  "zoom": 6.0
+ },
+ "places": "data/places/chuhan-1.geojson",
+ "events": "data/events/chuhan-1.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "208",
+   "title": "陈涉（上）·失期当斩吗"
+  },
+  {
+   "no": "209",
+   "title": "陈涉（下）·六个月"
+  },
+  {
+   "no": "210",
+   "title": "张耳与陈馀·刎颈之交"
+  },
+  {
+   "no": "211",
+   "title": "魏咎与魏豹·不肯称王的人与反复的王"
+  },
+  {
+   "no": "212",
+   "title": "田儋、田荣、田横·八年十个齐王"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "陈涉世家",
+   "张耳陈馀列传",
+   "魏豹彭越列传",
+   "田儋列传",
+   "秦楚之际月表"
+  ]
+ }
+}

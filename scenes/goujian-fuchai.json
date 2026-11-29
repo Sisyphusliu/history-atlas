@@ -1,0 +1,71 @@
+{
+ "id": "goujian-fuchai",
+ "title": "春秋·句践与夫差",
+ "short": "句践与夫差",
+ "description": "槜李到姑苏：吴越二十多年的报复，夫差北上艾陵、黄池，越乘虚灭吴；范蠡之陶。附吴越考古。按事件先后走（前496—前472）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   118.5,
+   32.8
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/goujian-fuchai.geojson",
+ "events": "data/events/goujian-fuchai.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "137",
+   "title": "槜李与夫椒·一根脚趾引出的二十年"
+  },
+  {
+   "no": "138",
+   "title": "会稽之耻·只有尝胆，没有卧薪"
+  },
+  {
+   "no": "139",
+   "title": "艾陵与伍子胥之死·那双眼睛挂上去了吗"
+  },
+  {
+   "no": "140",
+   "title": "子贡出使·一个学生搅动五个国家？"
+  },
+  {
+   "no": "141",
+   "title": "黄池·\"于周室，我为长\""
+  },
+  {
+   "no": "142",
+   "title": "姑苏·吴国是怎么没的"
+  },
+  {
+   "no": "143",
+   "title": "范蠡·从五湖到陶朱公"
+  },
+  {
+   "no": "144",
+   "title": "西施、越王剑与吴越的考古·书里没有的美人，地下有的宝剑"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "越王句践世家",
+   "吴太伯世家",
+   "伍子胥列传",
+   "仲尼弟子列传"
+  ],
+  "zuozhuan": [
+   "定公",
+   "哀公"
+  ]
+ }
+}

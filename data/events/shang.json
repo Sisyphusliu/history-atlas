@@ -1,0 +1,298 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "tang-bo",
+   "date": {
+    "bce": 1600,
+    "text": "商初（断代工程约前1600年）",
+    "approx": true
+   },
+   "title": "汤始居亳",
+   "places": [
+    "bo",
+    "zhengzhou",
+    "yanshi"
+   ],
+   "parties": [],
+   "summary": "汤居亳，从先王居。亳在哪里，有郑州、偃师、商丘、曹县诸说；郑州商城、偃师商城都是候选。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "汤始居亳，从先王居，作帝诰。"
+    }
+   ],
+   "episodes": [
+    "016"
+   ]
+  },
+  {
+   "id": "tang-jie",
+   "date": {
+    "bce": 1600,
+    "text": "商初",
+    "approx": true
+   },
+   "title": "汤伐昆吾，桀奔鸣条",
+   "places": [
+    "kunwu",
+    "mingtiao"
+   ],
+   "parties": [],
+   "summary": "汤率诸侯伐昆吾，遂伐桀；桀败于有娀之虚，奔于鸣条，夏师败绩。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "汤自把钺以伐昆吾，遂伐桀。"
+    },
+    {
+     "text": "史记·殷本纪",
+     "quote": "桀败於有娀之虚，桀奔於鸣条，夏师败绩。"
+    }
+   ],
+   "episodes": [
+    "016"
+   ]
+  },
+  {
+   "id": "yiyin-tong",
+   "date": {
+    "bce": 1580,
+    "text": "太甲时",
+    "approx": true
+   },
+   "title": "伊尹放太甲于桐宫",
+   "places": [
+    "tonggong"
+   ],
+   "parties": [],
+   "summary": "太甲即位三年，暴虐乱德，伊尹放之于桐宫，三年后迎回。《竹书纪年》另说伊尹篡位、太甲潜出杀伊尹。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "於是伊尹放之於桐宫。"
+    }
+   ],
+   "episodes": [
+    "017"
+   ]
+  },
+  {
+   "id": "jiushi",
+   "date": {
+    "bce": 1400,
+    "text": "仲丁至阳甲（九世之乱）",
+    "approx": true
+   },
+   "title": "九世之乱与屡次迁都",
+   "places": [
+    "ao",
+    "xiang",
+    "xing",
+    "xiaoshuangqiao",
+    "huanbei"
+   ],
+   "parties": [],
+   "summary": "仲丁迁于隞，河亶甲居相，祖乙迁于邢。诸弟子争立，比九世乱，诸侯莫朝。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "帝中丁迁于隞。"
+    },
+    {
+     "text": "史记·殷本纪",
+     "quote": "河亶甲居相。"
+    },
+    {
+     "text": "史记·殷本纪",
+     "quote": "祖乙迁于邢。"
+    }
+   ],
+   "episodes": [
+    "018"
+   ],
+   "route": [
+    "ao",
+    "xiang",
+    "xing"
+   ]
+  },
+  {
+   "id": "pangeng",
+   "date": {
+    "bce": 1300,
+    "text": "盘庚时（约前1300年）",
+    "approx": true
+   },
+   "title": "盘庚迁殷",
+   "places": [
+    "bo",
+    "yinxu",
+    "huanbei"
+   ],
+   "parties": [],
+   "summary": "《殷本纪》说盘庚渡河南，复居成汤故居；可殷墟在黄河以北。《竹书纪年》说盘庚自奄迁于北蒙，曰殷。两说方向相反。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "帝盘庚之时，殷已都河北，盘庚渡河南，复居成汤之故居，乃五迁，无定处。"
+    }
+   ],
+   "episodes": [
+    "018"
+   ],
+   "route": [
+    "yinxu",
+    "bo"
+   ]
+  },
+  {
+   "id": "wuding",
+   "date": {
+    "bce": 1250,
+    "text": "武丁时（约前1250—前1192年）",
+    "approx": true
+   },
+   "title": "武丁中兴",
+   "places": [
+    "yinxu",
+    "panlongcheng"
+   ],
+   "parties": [],
+   "summary": "武丁修政行德，殷道复兴。甲骨卜辞所见武丁时征伐方国最多，妇好墓即在殷墟；南方盘龙城一类据点此时已衰。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "武丁修政行德，天下咸驩，殷道复兴。"
+    }
+   ],
+   "episodes": [
+    "019",
+    "023"
+   ]
+  },
+  {
+   "id": "zhou-shaqiu",
+   "date": {
+    "bce": 1060,
+    "text": "纣时",
+    "approx": true
+   },
+   "title": "纣广沙丘苑台",
+   "places": [
+    "shaqiu",
+    "zhaoge"
+   ],
+   "parties": [],
+   "summary": "纣厚赋税，益广沙丘苑台，以酒为池，悬肉为林。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "益广沙丘苑台，多取野兽蜚鸟置其中。"
+    }
+   ],
+   "episodes": [
+    "020"
+   ]
+  },
+  {
+   "id": "xibo-li",
+   "date": {
+    "bce": 1050,
+    "text": "纣时",
+    "approx": true
+   },
+   "title": "西伯伐饥国",
+   "places": [
+    "li"
+   ],
+   "parties": [],
+   "summary": "西伯伐饥国，灭之，祖伊奔告纣，纣不听。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "及西伯伐饥国，灭之"
+    }
+   ],
+   "episodes": [
+    "020",
+    "021"
+   ]
+  },
+  {
+   "id": "mengjin",
+   "date": {
+    "bce": 1048,
+    "text": "武王九年（《周本纪》）",
+    "approx": true
+   },
+   "title": "武王观兵盟津",
+   "places": [
+    "mengjin"
+   ],
+   "parties": [],
+   "summary": "武王东观兵至盟津，诸侯不期而会者八百，武王以为未可。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "东观兵，至于盟津。"
+    }
+   ],
+   "episodes": [
+    "021"
+   ]
+  },
+  {
+   "id": "muye",
+   "date": {
+    "bce": 1046,
+    "text": "牧野之战（断代工程定为前1046年）",
+    "approx": true
+   },
+   "title": "牧野之战，纣登鹿台",
+   "places": [
+    "muye",
+    "zhaoge"
+   ],
+   "parties": [],
+   "summary": "武王率诸侯伐纣，纣发兵距之牧野。甲子日纣兵败，走入，登鹿台，衣宝玉衣，赴火而死。",
+   "sources": [
+    {
+     "text": "史记·殷本纪",
+     "quote": "纣亦发兵距之牧野。"
+    },
+    {
+     "text": "史记·殷本纪",
+     "quote": "纣走入，登鹿台，衣其宝玉衣，赴火而死。"
+    }
+   ],
+   "episodes": [
+    "020",
+    "021"
+   ]
+  },
+  {
+   "id": "yinxu-renji",
+   "date": {
+    "bce": 1200,
+    "text": "殷墟时期",
+    "approx": true
+   },
+   "title": "殷墟的人祭",
+   "places": [
+    "yinxu"
+   ],
+   "parties": [],
+   "summary": "殷墟王陵区有大量祭祀坑，甲骨卜辞记载用人牲，以羌人居多。《史记》不记这些。",
+   "sources": [
+    {
+     "text": "考古材料与甲骨卜辞（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "023"
+   ]
+  }
+ ]
+}

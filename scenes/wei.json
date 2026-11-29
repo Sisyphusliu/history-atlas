@@ -1,0 +1,58 @@
+{
+ "id": "wei",
+ "title": "战国·魏国",
+ "short": "魏国",
+ "description": "魏文侯变法到梁惠王称王：西门豹、吴起、迁都大梁、桂陵马陵、逢泽与徐州。按事件先后走（约前445—前334）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   114.0,
+   35.4
+  ],
+  "zoom": 6.6
+ },
+ "places": "data/places/wei.geojson",
+ "events": "data/events/wei.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "162",
+   "title": "魏文侯·老师、朋友和一份名单"
+  },
+  {
+   "no": "163",
+   "title": "西门豹·河伯娶妇是谁写的"
+  },
+  {
+   "no": "164",
+   "title": "吴起在魏·杀妻、吮疽、西河"
+  },
+  {
+   "no": "165",
+   "title": "魏都大梁·哪一年迁的"
+  },
+  {
+   "no": "166",
+   "title": "孙膑与庞涓·庞涓死在哪一仗"
+  },
+  {
+   "no": "167",
+   "title": "梁惠王·从逢泽到徐州"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "魏世家",
+   "孙子吴起列传",
+   "滑稽列传"
+  ]
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "cao",
+   "date": {
+    "bce": 487,
+    "text": "宋景公三十年（鲁哀公八年）"
+   },
+   "title": "宋灭曹",
+   "places": [
+    "cao"
+   ],
+   "parties": [],
+   "summary": "宋灭曹，执曹伯阳以归而杀之。",
+   "sources": [
+    {
+     "text": "史记·管蔡世家",
+     "quote": "十五年，宋灭曹，执曹伯阳及公孙彊以归而杀之。"
+    }
+   ],
+   "episodes": [
+    "206"
+   ]
+  },
+  {
+   "id": "chen",
+   "date": {
+    "bce": 479,
+    "text": "楚惠王十年"
+   },
+   "title": "楚灭陈",
+   "places": [
+    "chen_old"
+   ],
+   "parties": [],
+   "summary": "楚惠王复国后北伐，杀陈湣公，灭陈。",
+   "sources": [
+    {
+     "text": "史记·陈杞世家",
+     "quote": "二十四年，楚惠王复国，以兵北伐，杀陈湣公，遂灭陈而有之。"
+    }
+   ],
+   "episodes": [
+    "206"
+   ]
+  },
+  {
+   "id": "qi",
+   "date": {
+    "bce": 445,
+    "text": "楚惠王四十四年"
+   },
+   "title": "楚灭杞",
+   "places": [
+    "qi_"
+   ],
+   "parties": [],
+   "summary": "杞简公立一年，楚惠王灭杞。",
+   "sources": [
+    {
+     "text": "史记·陈杞世家",
+     "quote": "立一年，楚惠王之四十四年，灭杞。"
+    }
+   ],
+   "episodes": [
+    "206"
+   ]
+  },
+  {
+   "id": "chunshen",
+   "date": {
+    "bce": 272,
+    "text": "秦昭王时（约前272）",
+    "approx": true
+   },
+   "title": "春申君上秦昭王书",
+   "places": [
+    "chen",
+    "xianyang"
+   ],
+   "parties": [],
+   "summary": "秦与韩魏将伐楚，黄歇上书秦昭王，以物至则反、致至则危说秦舍楚而攻韩魏。",
+   "sources": [
+    {
+     "text": "史记·春申君列传",
+     "quote": "臣闻物至则反，冬夏是也；致至则危，累棋是也。"
+    }
+   ],
+   "episodes": [
+    "201"
+   ],
+   "route": [
+    "chen",
+    "xianyang"
+   ]
+  },
+  {
+   "id": "mielu",
+   "date": {
+    "bce": 256,
+    "text": "楚考烈王七年至八年（约前256—前249）",
+    "approx": true
+   },
+   "title": "楚北伐灭鲁，荀卿为兰陵令",
+   "places": [
+    "qufu",
+    "lanling"
+   ],
+   "parties": [],
+   "summary": "春申君相楚八年，为楚北伐灭鲁，以荀卿为兰陵令；鲁顷公迁于下邑为家人。",
+   "sources": [
+    {
+     "text": "史记·春申君列传",
+     "quote": "春申君相楚八年，为楚北伐灭鲁，以荀卿为兰陵令。"
+    },
+    {
+     "text": "史记·鲁周公世家",
+     "quote": "顷公亡，迁於下邑，为家人，鲁绝祀。"
+    }
+   ],
+   "episodes": [
+    "201",
+    "202",
+    "206"
+   ]
+  },
+  {
+   "id": "fengwu",
+   "date": {
+    "bce": 248,
+    "text": "楚考烈王十五年"
+   },
+   "title": "春申君就封于吴",
+   "places": [
+    "wu"
+   ],
+   "parties": [],
+   "summary": "春申君献淮北十二县，请封江东，就封于吴，城故吴墟以为都邑。",
+   "sources": [
+    {
+     "text": "史记·春申君列传",
+     "quote": "春申君由此就封於吴，行相事。"
+    }
+   ],
+   "episodes": [
+    "201"
+   ]
+  },
+  {
+   "id": "zhengguo",
+   "date": {
+    "bce": 246,
+    "text": "秦王政元年（约）",
+    "approx": true
+   },
+   "title": "郑国渠",
+   "places": [
+    "zhengguoqu",
+    "luoshui"
+   ],
+   "parties": [],
+   "summary": "韩使水工郑国间说秦凿渠，以疲秦力；渠成，溉泽卤之地四万余顷，秦以富强。",
+   "sources": [
+    {
+     "text": "史记·河渠书",
+     "quote": "而韩闻秦之好兴事，欲罢之，毋令东伐，乃使水工郑国间说秦，令凿泾水自中山西邸瓠口为渠，并北山东注洛三百馀里，欲以溉田。"
+    }
+   ],
+   "episodes": [
+    "204"
+   ]
+  },
+  {
+   "id": "shouchun",
+   "date": {
+    "bce": 241,
+    "text": "楚考烈王二十二年"
+   },
+   "title": "楚东徙都寿春",
+   "places": [
+    "chen",
+    "shouchun"
+   ],
+   "parties": [],
+   "summary": "五国伐秦不胜，楚东徙都寿春，命曰郢。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "楚东徙都寿春，命曰郢。"
+    }
+   ],
+   "episodes": [
+    "201"
+   ],
+   "route": [
+    "chen",
+    "shouchun"
+   ]
+  },
+  {
+   "id": "jimen",
+   "date": {
+    "bce": 238,
+    "text": "楚考烈王二十五年"
+   },
+   "title": "棘门之变：春申君死",
+   "places": [
+    "shouchun"
+   ],
+   "parties": [],
+   "summary": "考烈王卒，李园先入，伏死士于棘门之内，刺春申君，斩其头，尽灭春申君之家。",
+   "sources": [
+    {
+     "text": "史记·春申君列传",
+     "quote": "后十七日，楚考烈王卒，李园果先入，伏死士於棘门之内。"
+    }
+   ],
+   "episodes": [
+    "201"
+   ]
+  },
+  {
+   "id": "hanfei",
+   "date": {
+    "bce": 233,
+    "text": "秦王政十四年"
+   },
+   "title": "韩非使秦而死",
+   "places": [
+    "xinzheng",
+    "xianyang"
+   ],
+   "parties": [],
+   "summary": "秦王见《孤愤》《五蠹》而思其人，急攻韩，韩王遣非使秦；李斯、姚贾毁之，下吏治非，自杀于狱。",
+   "sources": [
+    {
+     "text": "史记·老子韩非列传",
+     "quote": "”秦王以为然，下吏治非。"
+    }
+   ],
+   "episodes": [
+    "204"
+   ],
+   "route": [
+    "xinzheng",
+    "xianyang"
+   ]
+  },
+  {
+   "id": "hanwang",
+   "date": {
+    "bce": 230,
+    "text": "秦王政十七年"
+   },
+   "title": "秦灭韩",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "内史腾攻韩，得韩王安，以其地为颍川郡。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "十七年，内史腾攻韩，得韩王安，尽纳其地，以其地为郡，命曰颍川。"
+    }
+   ],
+   "episodes": [
+    "204"
+   ]
+  },
+  {
+   "id": "daliang",
+   "date": {
+    "bce": 225,
+    "text": "秦王政二十二年"
+   },
+   "title": "水灌大梁，魏亡",
+   "places": [
+    "daliang"
+   ],
+   "parties": [],
+   "summary": "王贲攻魏，引河沟灌大梁，三月城坏，魏王假请降。",
+   "sources": [
+    {
+     "text": "史记·秦始皇本纪",
+     "quote": "二十二年，王贲攻魏，引河沟灌大梁，大梁城坏，其王请降，尽取其地。"
+    }
+   ],
+   "episodes": [
+    "205"
+   ]
+  },
+  {
+   "id": "chuwang",
+   "date": {
+    "bce": 223,
+    "text": "秦王政二十四年"
+   },
+   "title": "秦灭楚",
+   "places": [
+    "shouchun"
+   ],
+   "parties": [],
+   "summary": "王翦、蒙武破楚，虏楚王负刍。",
+   "sources": [
+    {
+     "text": "史记·楚世家",
+     "quote": "五年，秦将王翦、蒙武遂破楚国，虏楚王负刍，灭楚名为郡云。"
+    }
+   ],
+   "episodes": [
+    "201"
+   ]
+  },
+  {
+   "id": "qiwang",
+   "date": {
+    "bce": 221,
+    "text": "秦王政二十六年"
+   },
+   "title": "齐王建降：松耶柏耶",
+   "places": [
+    "linzi",
+    "gong"
+   ],
+   "parties": [],
+   "summary": "秦兵入临淄，王建遂降，迁于共；齐人歌之曰松耶柏耶，住建共者客耶。",
+   "sources": [
+    {
+     "text": "史记·田敬仲完世家",
+     "quote": "王建遂降，迁於共。"
+    },
+    {
+     "text": "史记·田敬仲完世家",
+     "quote": "松耶柏耶？住建共者客耶？"
+    }
+   ],
+   "episodes": [
+    "207"
+   ],
+   "route": [
+    "linzi",
+    "gong"
+   ]
+  },
+  {
+   "id": "wei",
+   "date": {
+    "bce": 209,
+    "text": "秦二世元年"
+   },
+   "title": "卫绝祀",
+   "places": [
+    "puyang"
+   ],
+   "parties": [],
+   "summary": "卫迁野王后苟存，秦二世废卫君角为庶人，卫绝祀——周初诸侯的最后一个。",
+   "sources": [
+    {
+     "text": "史记·卫康叔世家",
+     "quote": "二十一年，二世废君角为庶人，卫绝祀。"
+    }
+   ],
+   "episodes": [
+    "206"
+   ]
+  }
+ ]
+}

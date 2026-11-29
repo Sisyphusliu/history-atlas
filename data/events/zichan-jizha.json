@@ -1,0 +1,310 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "guanyue",
+   "date": {
+    "bce": 544,
+    "text": "鲁襄公二十九年"
+   },
+   "title": "季札观乐于鲁",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "吴公子札来聘，请观于周乐，乐工为之歌诸国之风，季札一一评其兴衰。",
+   "sources": [
+    {
+     "text": "左传·襄公二十九年",
+     "quote": "请观于周乐。"
+    }
+   ],
+   "episodes": [
+    "115"
+   ],
+   "route": [
+    "wu",
+    "xu",
+    "qufu"
+   ]
+  },
+  {
+   "id": "yanzi",
+   "date": {
+    "bce": 544,
+    "text": "鲁襄公二十九年"
+   },
+   "title": "聘于齐，说晏平仲",
+   "places": [
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "季札劝晏子速纳邑与政，晏子因陈桓子以纳政与邑，是以免于栾、高之难。",
+   "sources": [
+    {
+     "text": "左传·襄公二十九年",
+     "quote": "聘于齐，说晏平仲。"
+    }
+   ],
+   "episodes": [
+    "115"
+   ],
+   "route": [
+    "qufu",
+    "linzi"
+   ]
+  },
+  {
+   "id": "zichan",
+   "date": {
+    "bce": 544,
+    "text": "鲁襄公二十九年"
+   },
+   "title": "聘于郑，见子产如旧相识",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "季札见子产，如旧相识，与之缟带，子产献纻衣，告以郑之执政侈，难将至，政必及子。",
+   "sources": [
+    {
+     "text": "左传·襄公二十九年",
+     "quote": "聘于郑，见子产，如旧相识。"
+    }
+   ],
+   "episodes": [
+    "115",
+    "116"
+   ],
+   "route": [
+    "linzi",
+    "xinzheng"
+   ]
+  },
+  {
+   "id": "qi",
+   "date": {
+    "bce": 544,
+    "text": "鲁襄公二十九年"
+   },
+   "title": "适卫，宿于戚闻钟",
+   "places": [
+    "weidu",
+    "qi_wei"
+   ],
+   "parties": [],
+   "summary": "季札适卫，说蘧瑗等，曰卫多君子；自卫如晋，将宿于戚，闻钟声，讥孙文子。",
+   "sources": [
+    {
+     "text": "左传·襄公二十九年",
+     "quote": "自卫如晋，将宿于戚。"
+    }
+   ],
+   "episodes": [
+    "115"
+   ],
+   "route": [
+    "xinzheng",
+    "weidu",
+    "qi_wei"
+   ]
+  },
+  {
+   "id": "jin",
+   "date": {
+    "bce": 544,
+    "text": "鲁襄公二十九年"
+   },
+   "title": "适晋：晋国其萃于三族",
+   "places": [
+    "jiang"
+   ],
+   "parties": [],
+   "summary": "季札说赵文子、韩宣子、魏献子，曰晋国其萃于三族乎。",
+   "sources": [
+    {
+     "text": "左传·襄公二十九年",
+     "quote": "晋国其萃于三族乎！"
+    }
+   ],
+   "episodes": [
+    "115",
+    "120"
+   ],
+   "route": [
+    "qi_wei",
+    "jiang"
+   ]
+  },
+  {
+   "id": "guajian",
+   "date": {
+    "bce": 544,
+    "text": "使还（约前544年）",
+    "approx": true
+   },
+   "title": "挂剑徐君",
+   "places": [
+    "xu"
+   ],
+   "parties": [],
+   "summary": "季札初使北过徐，徐君好其剑而不言；使还，徐君已死，季札解剑系之徐君冢树而去。",
+   "sources": [
+    {
+     "text": "史记·吴太伯世家",
+     "quote": "徐君好季札剑，口弗敢言。"
+    }
+   ],
+   "episodes": [
+    "115"
+   ],
+   "route": [
+    "jiang",
+    "xu"
+   ]
+  },
+  {
+   "id": "zichanxiang",
+   "date": {
+    "bce": 543,
+    "text": "鲁襄公三十年"
+   },
+   "title": "子产为政",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "子皮授子产政，子产作封洫，使都鄙有章，上下有服。",
+   "sources": [
+    {
+     "text": "左传·襄公三十年",
+     "quote": "子产使都鄙有章，上下有服。"
+    }
+   ],
+   "episodes": [
+    "116"
+   ]
+  },
+  {
+   "id": "xiangxiao",
+   "date": {
+    "bce": 542,
+    "text": "鲁襄公三十一年"
+   },
+   "title": "不毁乡校",
+   "places": [
+    "xiangxiao"
+   ],
+   "parties": [],
+   "summary": "郑人游于乡校以论执政，然明请毁之，子产不许：其所善者吾则行之，其所恶者吾则改之。",
+   "sources": [
+    {
+     "text": "左传·襄公三十一年",
+     "quote": "然明谓子产曰：“毁乡校，何如？”子产曰：“何为？夫人朝夕退而游焉，以议执政之善否。"
+    }
+   ],
+   "episodes": [
+    "116",
+    "118"
+   ]
+  },
+  {
+   "id": "huaiguan",
+   "date": {
+    "bce": 542,
+    "text": "鲁襄公三十一年"
+   },
+   "title": "尽坏晋馆之垣",
+   "places": [
+    "jiang"
+   ],
+   "parties": [],
+   "summary": "子产相郑伯如晋，晋侯以鲁丧未之见；子产使尽坏其馆之垣而纳车马，士文伯让之，子产辞之，晋人谢不敏。",
+   "sources": [
+    {
+     "text": "左传·襄公三十一年",
+     "quote": "子产使尽坏其馆之垣而纳车马焉。"
+    }
+   ],
+   "episodes": [
+    "118"
+   ]
+  },
+  {
+   "id": "xingshu",
+   "date": {
+    "bce": 536,
+    "month": 3,
+    "text": "鲁昭公六年三月"
+   },
+   "title": "铸刑书",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "郑人铸刑书，叔向使诒子产书，以为民知有辟则不忌于上。",
+   "sources": [
+    {
+     "text": "左传·昭公六年",
+     "quote": "三月，郑人铸刑书。"
+    },
+    {
+     "text": "左传·昭公六年",
+     "quote": "叔向使诒子产书，曰：“始吾有虞于子，今则已矣。"
+    }
+   ],
+   "episodes": [
+    "117"
+   ]
+  },
+  {
+   "id": "pingqiu",
+   "date": {
+    "bce": 529,
+    "month": 8,
+    "text": "鲁昭公十三年秋八月"
+   },
+   "title": "平丘之会：子产争承",
+   "places": [
+    "pingqiu"
+   ],
+   "parties": [],
+   "summary": "晋合诸侯于平丘，子产争贡赋之次，自日中以争，至于昏，晋人许之。",
+   "sources": [
+    {
+     "text": "左传·昭公十三年",
+     "quote": "及盟，子产争承，曰：“昔天子班贡，轻重以列，列尊贡重，周之制也。"
+    }
+   ],
+   "episodes": [
+    "118"
+   ]
+  },
+  {
+   "id": "zichanzu",
+   "date": {
+    "bce": 522,
+    "text": "鲁昭公二十年"
+   },
+   "title": "子产卒",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "子产卒，仲尼闻之出涕，曰古之遗爱也。《郑世家》记子产卒于声公五年（前496），与《左传》差二十余年。",
+   "sources": [
+    {
+     "text": "左传·昭公二十年",
+     "quote": "及子产卒，仲尼闻之，出涕曰：“古之遗爱也。"
+    },
+    {
+     "text": "史记·郑世家",
+     "quote": "声公五年，郑相子产卒，郑人皆哭泣，悲之如亡亲戚。"
+    }
+   ],
+   "episodes": [
+    "116"
+   ]
+  }
+ ]
+}

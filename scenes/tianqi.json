@@ -1,0 +1,61 @@
+{
+ "id": "tianqi",
+ "title": "田氏代齐",
+ "short": "田氏代齐",
+ "description": "陈完奔齐到田和为诸侯：二百八十年里一个外来家族怎样接管齐国。按事件先后走（前672—前386）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   117.5,
+   36.0
+  ],
+  "zoom": 6.8
+ },
+ "places": "data/places/tianqi.geojson",
+ "events": "data/events/tianqi.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "155",
+   "title": "陈完奔齐·一个太准的预言"
+  },
+  {
+   "no": "156",
+   "title": "崔杼弑君·太史的三支笔和晏子的一句誓"
+  },
+  {
+   "no": "157",
+   "title": "晏婴与司马穰苴·看清陈氏的人，推荐了一个田氏"
+  },
+  {
+   "no": "158",
+   "title": "齐景公与殉马坑·有马千驷，死之日"
+  },
+  {
+   "no": "159",
+   "title": "大斗出、小斗进·一个家族怎样买下一个国家"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "田敬仲完世家",
+   "齐太公世家",
+   "司马穰苴列传",
+   "管晏列传"
+  ],
+  "zuozhuan": [
+   "庄公",
+   "襄公",
+   "昭公",
+   "哀公"
+  ]
+ }
+}

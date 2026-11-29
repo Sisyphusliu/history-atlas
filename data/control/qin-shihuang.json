@@ -1,0 +1,207 @@
+{
+ "note": "归属断言。background 为场景内的默认归属（背景常识）；stated 由事件引起，出处见事件。",
+ "assertions": [
+  {
+   "place": "xianyang",
+   "polity": "qin",
+   "from": {
+    "bce": 9999
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "yong",
+   "polity": "qin",
+   "from": {
+    "bce": 9999
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "handan",
+   "polity": "zhao",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 228,
+    "text": "秦王政十九年"
+   },
+   "to_event": "zhao",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "handan",
+   "polity": "qin",
+   "from": {
+    "bce": 228,
+    "text": "秦王政十九年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：十九年，王翦、羌瘣尽定取赵地东阳，得赵王。",
+   "certainty": "stated",
+   "from_event": "zhao"
+  },
+  {
+   "place": "xinzheng",
+   "polity": "han",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 230,
+    "text": "秦王政十七年"
+   },
+   "to_event": "han",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "xinzheng",
+   "polity": "qin",
+   "from": {
+    "bce": 230,
+    "text": "秦王政十七年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：十七年，内史腾攻韩，得韩王安，尽纳其地，以其地为郡，命曰颍川。",
+   "certainty": "stated",
+   "from_event": "han"
+  },
+  {
+   "place": "daliang",
+   "polity": "wei",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 225,
+    "text": "秦王政二十二年"
+   },
+   "to_event": "wei",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "daliang",
+   "polity": "qin",
+   "from": {
+    "bce": 225,
+    "text": "秦王政二十二年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：二十二年，王贲攻魏，引河沟灌大梁，大梁城坏，其王请降，尽取其地。",
+   "certainty": "stated",
+   "from_event": "wei"
+  },
+  {
+   "place": "shouchun",
+   "polity": "chu",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 223,
+    "text": "秦王政二十四年"
+   },
+   "to_event": "chu",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "shouchun",
+   "polity": "qin",
+   "from": {
+    "bce": 223,
+    "text": "秦王政二十四年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：二十四年，王翦、蒙武攻荆，破荆军，昌平君死，项燕遂自杀。",
+   "certainty": "stated",
+   "from_event": "chu"
+  },
+  {
+   "place": "ji",
+   "polity": "yan",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 222,
+    "text": "秦王政二十五年"
+   },
+   "to_event": "yan",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "ji",
+   "polity": "qin",
+   "from": {
+    "bce": 222,
+    "text": "秦王政二十五年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：二十五年，大兴兵，使王贲将，攻燕辽东，得燕王喜。",
+   "certainty": "stated",
+   "from_event": "yan"
+  },
+  {
+   "place": "liaodong",
+   "polity": "yan",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 222,
+    "text": "秦王政二十五年"
+   },
+   "to_event": "yan",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "liaodong",
+   "polity": "qin",
+   "from": {
+    "bce": 222,
+    "text": "秦王政二十五年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：二十五年，大兴兵，使王贲将，攻燕辽东，得燕王喜。",
+   "certainty": "stated",
+   "from_event": "yan"
+  },
+  {
+   "place": "linzi",
+   "polity": "qi",
+   "from": {
+    "bce": 9999
+   },
+   "to": {
+    "bce": 221,
+    "text": "秦王政二十六年"
+   },
+   "to_event": "qi",
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "linzi",
+   "polity": "qin",
+   "from": {
+    "bce": 221,
+    "text": "秦王政二十六年"
+   },
+   "to": null,
+   "source": "史记·秦始皇本纪：秦使将军王贲从燕南攻齐，得齐王建。",
+   "certainty": "stated",
+   "from_event": "qi"
+  }
+ ]
+}

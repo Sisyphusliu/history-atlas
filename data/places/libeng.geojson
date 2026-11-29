@@ -1,0 +1,648 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·礼崩乐坏",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "weidu",
+   "properties": {
+    "title": "朝歌（卫都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "朝歌（卫都）"
+     }
+    ],
+    "modern": "今河南淇县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "卫国旧都，前660年为狄所破",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xintai",
+   "properties": {
+    "title": "新台",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "新台"
+     }
+    ],
+    "modern": "旧说在今河南濮阳一带黄河边",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《诗·邶风·新台》序：卫宣公为宣姜筑台",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shen_wei",
+   "properties": {
+    "title": "莘（卫地）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "莘（卫地）"
+     }
+    ],
+    "modern": "今山东莘县",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "卫宣公使盗待急子于莘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     36.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐故城遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "鲁故城遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luo_qi",
+   "properties": {
+    "title": "泺",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "泺"
+     }
+    ],
+    "modern": "今山东济南西北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "鲁桓公与齐襄公会于泺",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.0,
+     36.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "商丘（宋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "商丘（宋都）"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "宋都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（郑都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（郑都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "郑都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "宛丘（陈都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "宛丘（陈都）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "陈都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cai",
+   "properties": {
+    "title": "上蔡（蔡都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "上蔡（蔡都）"
+     }
+    ],
+    "modern": "今河南上蔡",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "蔡都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.26,
+     33.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yingze",
+   "properties": {
+    "title": "荧泽",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "荧泽"
+     }
+    ],
+    "modern": "旧说在今河南浚县、卫辉一带黄河北",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "卫懿公与狄战处，地望有争议",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0,
+     35.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cao",
+   "properties": {
+    "title": "曹（漕）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "曹（漕）"
+     }
+    ],
+    "modern": "今河南滑县西南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "卫遗民庐于曹",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.65,
+     35.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chuqiu",
+   "properties": {
+    "title": "楚丘",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "楚丘"
+     }
+    ],
+    "modern": "今河南滑县东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "诸侯城楚丘而封卫",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.8,
+     35.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xing",
+   "properties": {
+    "title": "邢",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "邢"
+     }
+    ],
+    "modern": "今河北邢台",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "狄伐邢",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yiyi",
+   "properties": {
+    "title": "夷仪",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "夷仪"
+     }
+    ],
+    "modern": "一说今山东聊城西南，一说河北邢台西",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "邢迁于夷仪",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4,
+     36.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yichuan",
+   "properties": {
+    "title": "伊川（陆浑之戎）",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "伊川（陆浑之戎）"
+     }
+    ],
+    "modern": "今河南嵩县、伊川一带",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "秦、晋迁陆浑之戎于伊川",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.4,
+     34.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "guazhou",
+   "properties": {
+    "title": "瓜州",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "瓜州"
+     }
+    ],
+    "modern": "旧说在敦煌，今多以为在秦岭北麓一带",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "姜戎、陆浑戎故地，地望有争议",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "旧说：敦煌",
+      "coordinates": [
+       94.66,
+       40.14
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.3,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiang",
+   "properties": {
+    "title": "绛（晋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "绛（晋都）"
+     }
+    ],
+    "modern": "今山西翼城、侯马一带",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "晋都，范宣子数驹支于朝",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     35.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xi",
+   "properties": {
+    "title": "息",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "息"
+     }
+    ],
+    "modern": "今河南息县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "楚文王灭息",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.73,
+     32.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shen_cai",
+   "properties": {
+    "title": "莘（蔡地）",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "莘（蔡地）"
+     }
+    ],
+    "modern": "今河南汝南一带",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "荆败蔡师于莘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4,
+     32.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（楚都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（楚都）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城一带（文王始都郢）",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "楚都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  }
+ ]
+}

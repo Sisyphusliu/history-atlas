@@ -1,0 +1,71 @@
+{
+ "id": "chu",
+ "title": "春秋·楚国",
+ "short": "楚国",
+ "description": "从丹阳的熊绎到问鼎的楚庄王：楚的自我称王、南方兼并与北上争霸，附随/曾考古。按事件先后走（约前1040—前433，跨度大，不按年）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   113.6,
+   32.3
+  ],
+  "zoom": 6.5
+ },
+ "places": "data/places/chu.geojson",
+ "events": "data/events/chu.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "097",
+   "title": "我蛮夷也·一个自称蛮夷的高贵家族"
+  },
+  {
+   "no": "098",
+   "title": "王不加位，我自尊耳·楚武王和夹在中间的随国"
+  },
+  {
+   "no": "099",
+   "title": "楚成王·北边输了三回，南边赢了四十年"
+  },
+  {
+   "no": "100",
+   "title": "熊掌难熟·一个逼死父亲的王"
+  },
+  {
+   "no": "101",
+   "title": "一鸣惊人·同一只鸟落在两个国王的院子里"
+  },
+  {
+   "no": "102",
+   "title": "夏姬·说她不祥的那个人，带着她跑了"
+  },
+  {
+   "no": "103",
+   "title": "武有七德与易子而食·楚庄王的两场仗"
+  },
+  {
+   "no": "104",
+   "title": "随国在哪里·一个只在书里的国家和一个只在地下的国家"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "楚世家"
+  ],
+  "zuozhuan": [
+   "庄公",
+   "僖公",
+   "文公",
+   "宣公",
+   "成公"
+  ]
+ }
+}

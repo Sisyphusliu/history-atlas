@@ -1,0 +1,698 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·晋文公",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "yi",
+   "properties": {
+    "title": "翼（晋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "翼（晋都）"
+     }
+    ],
+    "modern": "今山西翼城东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "晋大宗所都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.7,
+     35.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "quwo",
+   "properties": {
+    "title": "曲沃",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "曲沃"
+     }
+    ],
+    "modern": "今山西曲沃、闻喜一带",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "桓叔所封，小宗",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.48,
+     35.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiang",
+   "properties": {
+    "title": "绛",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "绛"
+     }
+    ],
+    "modern": "今山西翼城、侯马一带",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "献公城绛为都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     35.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pu",
+   "properties": {
+    "title": "蒲",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "蒲"
+     }
+    ],
+    "modern": "今山西隰县西北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "重耳所居",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.95,
+     36.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qu",
+   "properties": {
+    "title": "屈",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "屈"
+     }
+    ],
+    "modern": "今山西吉县北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "夷吾所居",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.65,
+     36.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinchen",
+   "properties": {
+    "title": "新城（曲沃）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "新城（曲沃）"
+     }
+    ],
+    "modern": "即曲沃",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "申生缢于新城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.48,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "guo_s",
+   "properties": {
+    "title": "上阳（虢都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "上阳（虢都）"
+     }
+    ],
+    "modern": "今河南三门峡市",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "虢国墓地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.2,
+     34.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yu",
+   "properties": {
+    "title": "虞",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "虞"
+     }
+    ],
+    "modern": "今山西平陆东北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "假道于虞",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.05,
+     34.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hanyuan",
+   "properties": {
+    "title": "韩原",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "韩原"
+     }
+    ],
+    "modern": "今山西河津、万荣一带或陕西韩城",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "秦晋韩之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.6,
+     35.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yong",
+   "properties": {
+    "title": "雍（秦都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "雍（秦都）"
+     }
+    ],
+    "modern": "今陕西凤翔",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.38,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "di",
+   "properties": {
+    "title": "狄",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "狄"
+     }
+    ],
+    "modern": "重耳所奔之狄，约在今山西吕梁一带",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "狄地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.3,
+     37.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wulu",
+   "properties": {
+    "title": "五鹿",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "五鹿"
+     }
+    ],
+    "modern": "今河南濮阳东北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "野人与之块",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.2,
+     36.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "weidu",
+   "properties": {
+    "title": "楚丘（卫都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "楚丘（卫都）"
+     }
+    ],
+    "modern": "今河南滑县东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "卫文公不礼",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.8,
+     35.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐桓公妻之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cao",
+   "properties": {
+    "title": "陶丘（曹都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陶丘（曹都）"
+     }
+    ],
+    "modern": "今山东定陶",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "曹共公观其骈胁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.55,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "商丘（宋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "商丘（宋都）"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "宋襄公赠马",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（郑都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（郑都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "郑文公不礼",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢（楚都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郢（楚都）"
+     }
+    ],
+    "modern": "今湖北荆州纪南城一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "楚成王享之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mianshang",
+   "properties": {
+    "title": "绵上",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "绵上"
+     }
+    ],
+    "modern": "今山西介休东南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "以绵上为之田",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.95,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chengpu",
+   "properties": {
+    "title": "城濮",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "城濮"
+     }
+    ],
+    "modern": "今山东鄄城西南或河南范县",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "城濮之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4,
+     35.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiantu",
+   "properties": {
+    "title": "践土",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "践土"
+     }
+    ],
+    "modern": "今河南原阳西南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "践土之盟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7,
+     34.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wenyi",
+   "properties": {
+    "title": "温",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "温"
+     }
+    ],
+    "modern": "今河南温县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "天王狩于河阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.05,
+     34.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yao",
+   "properties": {
+    "title": "崤",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "崤"
+     }
+    ],
+    "modern": "今河南洛宁、陕州间崤山",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "崤之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.2,
+     34.55
+    ]
+   }
+  }
+ ]
+}

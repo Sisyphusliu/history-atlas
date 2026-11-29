@@ -1,0 +1,434 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "houji",
+   "date": {
+    "text": "周人远祖",
+    "approx": true
+   },
+   "title": "后稷封于邰",
+   "places": [
+    "tai"
+   ],
+   "parties": [],
+   "summary": "弃好耕农，尧举为农师，舜封弃于邰，号曰后稷。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "封弃於邰，号曰后稷，别姓姬氏。"
+    }
+   ],
+   "episodes": [
+    "026"
+   ]
+  },
+  {
+   "id": "gongliu",
+   "date": {
+    "text": "周人远祖",
+    "approx": true
+   },
+   "title": "公刘、古公居豳",
+   "places": [
+    "bin"
+   ],
+   "parties": [],
+   "summary": "公刘复修后稷之业，周道之兴自此始；其后居豳。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "鞠卒，子公刘立。"
+    }
+   ],
+   "episodes": [
+    "026"
+   ]
+  },
+  {
+   "id": "gugong",
+   "date": {
+    "text": "商末，古公亶父",
+    "approx": true
+   },
+   "title": "古公迁岐下",
+   "places": [
+    "bin",
+    "zhouyuan"
+   ],
+   "parties": [],
+   "summary": "戎狄攻之，古公去豳，度漆、沮，逾梁山，止于岐下。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "乃与私属遂去豳，度漆、沮，逾梁山，止於岐下。"
+    }
+   ],
+   "episodes": [
+    "026"
+   ],
+   "route": [
+    "bin",
+    "zhouyuan"
+   ]
+  },
+  {
+   "id": "wenwang",
+   "date": {
+    "text": "商末，西伯（文王）",
+    "approx": true
+   },
+   "title": "西伯伐密须、伐崇，作丰邑",
+   "places": [
+    "mixu",
+    "chong",
+    "feng",
+    "zhouyuan"
+   ],
+   "parties": [],
+   "summary": "西伯连年征伐：伐犬戎、密须、耆国、邘、崇侯虎，然后作丰邑，自岐下徙都丰。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "明年，伐密须。"
+    },
+    {
+     "text": "史记·周本纪",
+     "quote": "明年，伐崇侯虎。"
+    },
+    {
+     "text": "史记·周本纪",
+     "quote": "而作丰邑，自岐下而徙都丰。"
+    }
+   ],
+   "episodes": [
+    "027"
+   ],
+   "route": [
+    "zhouyuan",
+    "feng"
+   ]
+  },
+  {
+   "id": "muye",
+   "date": {
+    "bce": 1046,
+    "text": "武王伐纣（断代工程定为前1046年）",
+    "approx": true
+   },
+   "title": "牧野之战",
+   "places": [
+    "muye",
+    "hao"
+   ],
+   "parties": [],
+   "summary": "武王伐纣，牧野一战灭商。武王说要营周居于雒邑。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "营周居于雒邑而后去。"
+    }
+   ],
+   "episodes": [
+    "028"
+   ]
+  },
+  {
+   "id": "fengjian",
+   "date": {
+    "bce": 1046,
+    "text": "武王克商后",
+    "approx": true
+   },
+   "title": "分封诸侯",
+   "places": [
+    "yingqiu",
+    "qufu",
+    "yan",
+    "tang"
+   ],
+   "parties": [],
+   "summary": "封尚父于营丘为齐，封周公于曲阜为鲁，封召公于燕；成王时封叔虞于唐。琉璃河、天马—曲村等遗址印证了燕、晋的始封地。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "封尚父於营丘，曰齐。"
+    },
+    {
+     "text": "史记·周本纪",
+     "quote": "封弟周公旦於曲阜，曰鲁。"
+    },
+    {
+     "text": "史记·周本纪",
+     "quote": "封召公奭於燕。"
+    }
+   ],
+   "episodes": [
+    "028",
+    "031"
+   ]
+  },
+  {
+   "id": "luoyi",
+   "date": {
+    "bce": 1038,
+    "text": "成王时",
+    "approx": true
+   },
+   "title": "营建洛邑",
+   "places": [
+    "luoyi",
+    "feng"
+   ],
+   "parties": [],
+   "summary": "周公东征平乱后，成王使召公复营洛邑，以为天下之中。周公是否称王，各书说法不一。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "成王在丰，使召公复营洛邑，如武王之意。"
+    }
+   ],
+   "episodes": [
+    "030",
+    "031"
+   ]
+  },
+  {
+   "id": "zhaowang",
+   "date": {
+    "bce": 977,
+    "text": "昭王末年（约前977年）",
+    "approx": true
+   },
+   "title": "昭王南征不返",
+   "places": [
+    "hanshui"
+   ],
+   "parties": [],
+   "summary": "昭王南巡狩不返，卒于江上。《史记》讳言其事，古本《竹书纪年》说丧六师于汉。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "昭王南巡狩不返，卒於江上。"
+    }
+   ],
+   "episodes": [
+    "033"
+   ]
+  },
+  {
+   "id": "liwang",
+   "date": {
+    "bce": 841,
+    "text": "共和元年（前841年）"
+   },
+   "title": "厉王奔彘，共和行政",
+   "places": [
+    "zhi",
+    "hao"
+   ],
+   "parties": [],
+   "summary": "国人暴动，厉王出奔于彘；召公、周公二相行政，号曰共和。共和元年是中国历史确切纪年的开始。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "厉王出奔於彘。"
+    },
+    {
+     "text": "史记·周本纪",
+     "quote": "召公、周公二相行政，号曰“共和”。"
+    }
+   ],
+   "episodes": [
+    "034"
+   ]
+  },
+  {
+   "id": "qianmu",
+   "date": {
+    "bce": 789,
+    "text": "宣王三十九年"
+   },
+   "title": "千亩之战",
+   "places": [
+    "qianmu"
+   ],
+   "parties": [],
+   "summary": "宣王伐姜氏之戎，战于千亩，王师败绩。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "三十九年，战于千亩，王师败绩于姜氏之戎。"
+    }
+   ],
+   "episodes": [
+    "034"
+   ]
+  },
+  {
+   "id": "youwang",
+   "date": {
+    "bce": 771,
+    "text": "幽王十一年"
+   },
+   "title": "幽王死于骊山下",
+   "places": [
+    "lishan",
+    "shen",
+    "hao"
+   ],
+   "parties": [],
+   "summary": "申侯与缯、西夷犬戎攻幽王，杀幽王骊山下。烽火戏诸侯之说只见于《史记》，清华简《系年》所记不同。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "遂杀幽王骊山下，虏襃姒，尽取周赂而去。"
+    }
+   ],
+   "episodes": [
+    "035"
+   ]
+  },
+  {
+   "id": "dongqian",
+   "date": {
+    "bce": 770,
+    "text": "平王元年"
+   },
+   "title": "平王东迁雒邑",
+   "places": [
+    "hao",
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "平王立，东迁于雒邑，以避戎寇。东迁的年份与过程，《系年》另有记载。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "平王立，东迁于雒邑，辟戎寇。"
+    }
+   ],
+   "episodes": [
+    "035"
+   ],
+   "route": [
+    "hao",
+    "luoyi"
+   ]
+  },
+  {
+   "id": "xuge",
+   "date": {
+    "bce": 707,
+    "text": "桓王十三年"
+   },
+   "title": "郑射伤桓王",
+   "places": [
+    "xuge"
+   ],
+   "parties": [],
+   "summary": "桓王伐郑，郑射伤桓王（《左传》繻葛之战）。天子权威从此扫地。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "十三年，伐郑，郑射伤桓王，桓王去归。"
+    }
+   ],
+   "episodes": [
+    "036",
+    "067"
+   ]
+  },
+  {
+   "id": "wending",
+   "date": {
+    "bce": 606,
+    "text": "定王元年"
+   },
+   "title": "楚庄王问鼎",
+   "places": [
+    "luhun",
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "楚庄王伐陆浑之戎，次于洛，使人问九鼎之大小轻重。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "定王元年，楚庄王伐陆浑之戎，次洛，使人问九鼎。"
+    }
+   ],
+   "episodes": [
+    "037"
+   ]
+  },
+  {
+   "id": "sanjia",
+   "date": {
+    "bce": 403,
+    "text": "威烈王二十三年"
+   },
+   "title": "命韩、魏、赵为诸侯",
+   "places": [
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "九鼎震，周天子承认韩、魏、赵为诸侯。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "命韩、魏、赵为诸侯。"
+    }
+   ],
+   "episodes": [
+    "037",
+    "160"
+   ]
+  },
+  {
+   "id": "zhouwang",
+   "date": {
+    "bce": 256,
+    "text": "赧王五十九年"
+   },
+   "title": "西周君献邑，周初亡",
+   "places": [
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "西周君奔秦，尽献其邑三十六，口三万；赧王卒。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "西周君奔秦，顿首受罪，尽献其邑三十六，口三万。"
+    }
+   ],
+   "episodes": [
+    "038",
+    "052"
+   ]
+  },
+  {
+   "id": "dongzhou",
+   "date": {
+    "bce": 249,
+    "text": "秦庄襄王元年"
+   },
+   "title": "东周亡",
+   "places": [
+    "gong"
+   ],
+   "parties": [],
+   "summary": "秦灭东周，东西周皆入于秦，周既不祀。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "东西周皆入于秦，周既不祀。"
+    }
+   ],
+   "episodes": [
+    "038"
+   ]
+  }
+ ]
+}

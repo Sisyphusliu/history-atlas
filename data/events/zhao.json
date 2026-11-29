@@ -1,0 +1,298 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "hufu",
+   "date": {
+    "bce": 307,
+    "text": "赵武灵王十九年"
+   },
+   "title": "胡服骑射",
+   "places": [
+    "handan"
+   ],
+   "parties": [],
+   "summary": "武灵王召肥义议胡服，与公子成、赵文、赵造等反复辩论，终下胡服令。",
+   "sources": [
+    {
+     "text": "史记·赵世家",
+     "quote": "今吾将胡服骑射以教百姓，而世必议寡人，柰何？"
+    }
+   ],
+   "episodes": [
+    "192"
+   ]
+  },
+  {
+   "id": "zhongshan",
+   "date": {
+    "bce": 296,
+    "text": "赵惠文王三年"
+   },
+   "title": "赵灭中山",
+   "places": [
+    "lingshou",
+    "fushi",
+    "yunzhong"
+   ],
+   "parties": [],
+   "summary": "赵数伐中山，至惠文王三年灭之，迁其王于肤施；此前武灵王北略胡地，置云中、雁门、代郡。",
+   "sources": [
+    {
+     "text": "史记·赵世家",
+     "quote": "三年，灭中山，迁其王于肤施。"
+    }
+   ],
+   "episodes": [
+    "193"
+   ],
+   "route": [
+    "handan",
+    "lingshou"
+   ]
+  },
+  {
+   "id": "shaqiu",
+   "date": {
+    "bce": 295,
+    "text": "赵惠文王四年"
+   },
+   "title": "沙丘之乱：主父饿死",
+   "places": [
+    "shaqiu"
+   ],
+   "parties": [],
+   "summary": "主父与王游沙丘，公子章作乱败，奔主父；公子成、李兑围主父宫，主父不得出，探雀鷇而食，三月余饿死。",
+   "sources": [
+    {
+     "text": "史记·赵世家",
+     "quote": "主父欲出不得，又不得食，探爵鷇而食之，三月余而饿死沙丘宫。"
+    }
+   ],
+   "episodes": [
+    "194"
+   ]
+  },
+  {
+   "id": "wanbi",
+   "date": {
+    "bce": 283,
+    "text": "赵惠文王十六年（约）",
+    "approx": true
+   },
+   "title": "完璧归赵",
+   "places": [
+    "handan",
+    "xianyang"
+   ],
+   "parties": [],
+   "summary": "秦昭王请以十五城易和氏璧，蔺相如奉璧入秦，见秦王无意偿城，使从者怀璧间行归赵。",
+   "sources": [
+    {
+     "text": "史记·廉颇蔺相如列传",
+     "quote": "城入赵而璧留秦；城不入，臣请完璧归赵。"
+    }
+   ],
+   "episodes": [
+    "195"
+   ],
+   "route": [
+    "handan",
+    "xianyang",
+    "handan"
+   ]
+  },
+  {
+   "id": "mianchi",
+   "date": {
+    "bce": 279,
+    "text": "赵惠文王二十年"
+   },
+   "title": "渑池之会",
+   "places": [
+    "mianchi"
+   ],
+   "parties": [],
+   "summary": "秦王与赵王会于渑池，秦王令赵王鼓瑟，蔺相如迫秦王击缶；归而位在廉颇右，廉颇负荆请罪。",
+   "sources": [
+    {
+     "text": "史记·廉颇蔺相如列传",
+     "quote": "秦王使使者告赵王，欲与王为好会於西河外渑池。"
+    }
+   ],
+   "episodes": [
+    "195"
+   ],
+   "route": [
+    "handan",
+    "mianchi"
+   ]
+  },
+  {
+   "id": "eyu",
+   "date": {
+    "bce": 269,
+    "text": "赵惠文王三十年"
+   },
+   "title": "阏与之战",
+   "places": [
+    "eyu"
+   ],
+   "parties": [],
+   "summary": "秦伐韩，军于阏与；赵奢曰其道远险狭，譬犹两鼠斗于穴中，将勇者胜，大破秦军。",
+   "sources": [
+    {
+     "text": "史记·廉颇蔺相如列传",
+     "quote": "奢对曰：“其道远险狭，譬之犹两鼠斗於穴中，将勇者胜。"
+    }
+   ],
+   "episodes": [
+    "196"
+   ],
+   "route": [
+    "handan",
+    "eyu"
+   ]
+  },
+  {
+   "id": "changping",
+   "date": {
+    "bce": 260,
+    "text": "赵孝成王六年"
+   },
+   "title": "长平之战",
+   "places": [
+    "shangdang",
+    "changping"
+   ],
+   "parties": [],
+   "summary": "秦攻韩上党，上党守冯亭以地降赵；廉颇军长平坚壁，赵王以赵括代之，赵括军败，卒四十余万降，皆坑之。",
+   "sources": [
+    {
+     "text": "史记·赵世家",
+     "quote": "廉颇将军军长平。"
+    },
+    {
+     "text": "史记·平原君虞卿列传",
+     "quote": "平原君贪冯亭邪说，使赵陷长平兵四十馀万众，邯郸几亡。"
+    },
+    {
+     "text": "史记·白起王翦列传",
+     "quote": "括军败，卒四十万人降武安君。"
+    }
+   ],
+   "episodes": [
+    "197"
+   ]
+  },
+  {
+   "id": "weihandan",
+   "date": {
+    "bce": 258,
+    "text": "赵孝成王八年至九年"
+   },
+   "title": "邯郸之围：毛遂、李同、鲁仲连",
+   "places": [
+    "handan",
+    "chen"
+   ],
+   "parties": [],
+   "summary": "秦围邯郸，平原君求救于楚，毛遂自荐定从；李同率死士三千却秦军三十里；鲁仲连义不帝秦。",
+   "sources": [
+    {
+     "text": "史记·平原君虞卿列传",
+     "quote": "门下有毛遂者，前，自赞於平原君曰：“遂闻君将合从於楚，约与食客门下二十人偕，不外索。"
+    },
+    {
+     "text": "史记·鲁仲连邹阳列传",
+     "quote": "鲁仲连者，齐人也。"
+    }
+   ],
+   "episodes": [
+    "198"
+   ],
+   "route": [
+    "handan",
+    "chen",
+    "handan"
+   ]
+  },
+  {
+   "id": "qiefu",
+   "date": {
+    "bce": 257,
+    "text": "魏安釐王二十年"
+   },
+   "title": "信陵君窃符救赵",
+   "places": [
+    "daliang",
+    "ye",
+    "handan"
+   ],
+   "parties": [],
+   "summary": "魏王使晋鄙将十万众救赵而止于邺；信陵君因如姬窃兵符，朱亥椎杀晋鄙，夺其军救赵，秦军解去。",
+   "sources": [
+    {
+     "text": "史记·魏公子列传",
+     "quote": "魏王使将军晋鄙将十万众救赵。"
+    }
+   ],
+   "episodes": [
+    "199"
+   ],
+   "route": [
+    "daliang",
+    "ye",
+    "handan"
+   ]
+  },
+  {
+   "id": "lianpo",
+   "date": {
+    "bce": 245,
+    "text": "赵悼襄王元年（约）",
+    "approx": true
+   },
+   "title": "廉颇老矣，尚能饭否",
+   "places": [
+    "handan",
+    "daliang"
+   ],
+   "parties": [],
+   "summary": "悼襄王以乐乘代廉颇，廉颇奔魏；赵思复用，使者受郭开金，还报一饭三遗矢。廉颇终死于楚。",
+   "sources": [
+    {
+     "text": "史记·廉颇蔺相如列传",
+     "quote": "赵使还报王曰：“廉将军虽老，尚善饭，然与臣坐，顷之三遗矢矣。"
+    }
+   ],
+   "episodes": [
+    "200"
+   ]
+  },
+  {
+   "id": "limu",
+   "date": {
+    "bce": 233,
+    "text": "赵王迁三年（约）",
+    "approx": true
+   },
+   "title": "李牧破秦于宜安",
+   "places": [
+    "yanmen",
+    "yian"
+   ],
+   "parties": [],
+   "summary": "李牧久守雁门、代，大破匈奴；后以大将军击秦于宜安，走秦将桓齮，封武安君；赵王迁听谗杀之，次年赵亡。",
+   "sources": [
+    {
+     "text": "史记·廉颇蔺相如列传",
+     "quote": "赵乃以李牧为大将军，击秦军於宜安，大破秦军，走秦将桓齮。"
+    }
+   ],
+   "episodes": [
+    "200"
+   ]
+  }
+ ]
+}

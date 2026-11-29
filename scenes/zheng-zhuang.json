@@ -1,0 +1,62 @@
+{
+ "id": "zheng-zhuang",
+ "title": "春秋·郑庄公",
+ "short": "郑庄公",
+ "description": "郑从关中东迁到虢、郐之间，庄公克段、交质、繻葛败王，身后诸子争立。按年走（前806—前680）。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 806
+  },
+  "to": {
+   "bce": 680
+  }
+ },
+ "view": {
+  "center": [
+   113.6,
+   34.4
+  ],
+  "zoom": 7.5
+ },
+ "places": "data/places/zheng-zhuang.geojson",
+ "events": "data/events/zheng-zhuang.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "065",
+   "title": "史伯的预言·郑桓公给家族找退路"
+  },
+  {
+   "no": "066",
+   "title": "郑伯克段于鄢·母亲、弟弟和\"黄泉相见\""
+  },
+  {
+   "no": "067",
+   "title": "小霸·郑庄公的二十年"
+  },
+  {
+   "no": "068",
+   "title": "庄公身后·祭仲和他立的四个国君"
+  },
+  {
+   "no": "069",
+   "title": "地下的郑国·一个诸侯的五套九鼎"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "郑世家"
+  ],
+  "zuozhuan": [
+   "隐公",
+   "桓公"
+  ]
+ }
+}

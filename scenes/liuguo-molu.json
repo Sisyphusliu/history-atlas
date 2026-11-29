@@ -1,0 +1,60 @@
+{
+ "id": "liuguo-molu",
+ "title": "战国·六国末路",
+ "short": "六国末路",
+ "description": "春申君与楚东迁、郑国渠与韩亡、水灌大梁、齐王建降，附曹、陈、杞、鲁、卫这些小国怎样消失。按事件先后走（前487—前209）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   114.5,
+   34.5
+  ],
+  "zoom": 6.0
+ },
+ "places": "data/places/liuguo-molu.geojson",
+ "events": "data/events/liuguo-molu.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "201",
+   "title": "春申君·一封写给秦昭王的信"
+  },
+  {
+   "no": "204",
+   "title": "韩非与郑国渠·韩国最后的两招"
+  },
+  {
+   "no": "205",
+   "title": "大梁·信陵君之后"
+  },
+  {
+   "no": "206",
+   "title": "最后的小国·鲁、卫、宋、曹、陈、杞怎么没的"
+  },
+  {
+   "no": "207",
+   "title": "齐王建·松耶柏耶·战国结束"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "春申君列传",
+   "河渠书",
+   "老子韩非列传",
+   "秦始皇本纪",
+   "田敬仲完世家",
+   "鲁周公世家",
+   "卫康叔世家",
+   "陈杞世家",
+   "管蔡世家"
+  ]
+ }
+}

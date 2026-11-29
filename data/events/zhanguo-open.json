@@ -1,0 +1,54 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "sanjia",
+   "date": {
+    "bce": 403,
+    "text": "周威烈王二十三年"
+   },
+   "title": "三家为诸侯",
+   "places": [
+    "luoyi",
+    "anyi",
+    "pingyang",
+    "zhongmou",
+    "xintian"
+   ],
+   "parties": [],
+   "summary": "周威烈王命韩、赵、魏为诸侯；《资治通鉴》以此开篇。",
+   "sources": [
+    {
+     "text": "史记·周本纪",
+     "quote": "威烈王二十三年，九鼎震。命韩、魏、赵为诸侯。"
+    }
+   ],
+   "episodes": [
+    "160"
+   ]
+  },
+  {
+   "id": "tianhe",
+   "date": {
+    "bce": 386,
+    "text": "周安王十六年"
+   },
+   "title": "田和为齐侯",
+   "places": [
+    "luoyi",
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "魏文侯为田和请于周天子，周安王立田和为诸侯，列于周室。",
+   "sources": [
+    {
+     "text": "史记·田敬仲完世家",
+     "quote": "魏文侯乃使使言周天子及诸侯，请立齐相田和为诸侯。"
+    }
+   ],
+   "episodes": [
+    "160"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "shang",
+ "title": "商：从亳到殷",
+ "short": "商",
+ "description": "《殷本纪》记商都屡迁，地名多出传说，注家各有所指；考古所见商代城址位置明确。两类分开标，按叙述顺序走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   114.0,
+   35.2
+  ],
+  "zoom": 6.2
+ },
+ "places": "data/places/shang.geojson",
+ "events": "data/events/shang.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "016",
+   "title": "汤·从玄鸟到鸣条"
+  },
+  {
+   "no": "017",
+   "title": "伊尹·大臣能不能废掉天子"
+  },
+  {
+   "no": "018",
+   "title": "盘庚·九世之乱和五次迁都"
+  },
+  {
+   "no": "019",
+   "title": "武丁·文献里最贤的王，甲骨里杀人最多的王"
+  },
+  {
+   "no": "020",
+   "title": "纣（上）·一个暴君是怎么被写出来的"
+  },
+  {
+   "no": "021",
+   "title": "纣（下）·牧野、微子，和太史公曰"
+  },
+  {
+   "no": "023",
+   "title": "被遗忘的商朝——人祭、酒，和殷周之变"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "殷本纪"
+  ]
+ }
+}

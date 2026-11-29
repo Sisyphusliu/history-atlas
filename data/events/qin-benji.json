@@ -1,0 +1,482 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "feizi",
+   "date": {
+    "bce": 900,
+    "text": "周孝王时（约前900年）",
+    "approx": true
+   },
+   "title": "非子养马，邑之秦",
+   "places": [
+    "xiquanqiu",
+    "qin"
+   ],
+   "parties": [],
+   "summary": "非子居犬丘，好马及畜，周孝王使主马于汧渭之间，马大蕃息，封于秦。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "非子居犬丘，好马及畜，善养息之。"
+    },
+    {
+     "text": "史记·秦本纪",
+     "quote": "邑之秦，使复续嬴氏祀，号曰秦嬴。"
+    }
+   ],
+   "episodes": [
+    "041"
+   ]
+  },
+  {
+   "id": "xianggong",
+   "date": {
+    "bce": 770,
+    "text": "襄公八年（前770年）"
+   },
+   "title": "襄公送平王，始封诸侯",
+   "places": [
+    "xiquanqiu"
+   ],
+   "parties": [],
+   "summary": "襄公以兵送平王东迁，平王封襄公为诸侯，赐之岐以西之地。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "平王封襄公为诸侯，赐之岐以西之地。"
+    }
+   ],
+   "episodes": [
+    "042"
+   ]
+  },
+  {
+   "id": "wengong",
+   "date": {
+    "bce": 762,
+    "text": "文公四年"
+   },
+   "title": "文公至汧渭之会",
+   "places": [
+    "qianwei",
+    "xiquanqiu"
+   ],
+   "parties": [],
+   "summary": "文公以兵东猎，至汧渭之会，卜居之，营邑。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "四年，至汧渭之会。"
+    }
+   ],
+   "episodes": [
+    "043"
+   ],
+   "route": [
+    "xiquanqiu",
+    "qianwei"
+   ]
+  },
+  {
+   "id": "ninggong",
+   "date": {
+    "bce": 714,
+    "text": "宁公二年"
+   },
+   "title": "宁公徙居平阳",
+   "places": [
+    "pingyang"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "宁公二年，公徙居平阳。"
+    }
+   ],
+   "episodes": [
+    "043"
+   ]
+  },
+  {
+   "id": "degong",
+   "date": {
+    "bce": 677,
+    "text": "德公元年"
+   },
+   "title": "德公居雍",
+   "places": [
+    "yong"
+   ],
+   "parties": [],
+   "summary": "德公初居雍城大郑宫，此后近三百年雍为秦都。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "德公元年，初居雍城大郑宫。"
+    }
+   ],
+   "episodes": [
+    "043"
+   ]
+  },
+  {
+   "id": "hanyuan",
+   "date": {
+    "bce": 645,
+    "text": "穆公十五年"
+   },
+   "title": "韩原之战，虏晋惠公",
+   "places": [
+    "hanyuan"
+   ],
+   "parties": [],
+   "summary": "秦晋战于韩地，穆公虏晋惠公以归，后释之。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "九月壬戌，与晋惠公夷吾合战於韩地。"
+    },
+    {
+     "text": "史记·秦本纪",
+     "quote": "於是缪公虏晋君以归，令於国，齐宿，吾将以晋君祠上帝。"
+    }
+   ],
+   "episodes": [
+    "044",
+    "090"
+   ]
+  },
+  {
+   "id": "yao",
+   "date": {
+    "bce": 627,
+    "text": "穆公三十三年"
+   },
+   "title": "崤之战",
+   "places": [
+    "yao"
+   ],
+   "parties": [],
+   "summary": "秦袭郑不成，还至殽，晋襄公墨衰绖遮击，秦军无一人得脱。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "遂墨衰绖，发兵遮秦兵於殽，击之，大破秦军，无一人得脱者。"
+    }
+   ],
+   "episodes": [
+    "045",
+    "095"
+   ]
+  },
+  {
+   "id": "baxirong",
+   "date": {
+    "bce": 623,
+    "text": "穆公三十七年"
+   },
+   "title": "霸西戎",
+   "places": [
+    "yong"
+   ],
+   "parties": [],
+   "summary": "穆公用由余谋伐戎王，益国十二，开地千里。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "三十七年，秦用由余谋伐戎王，益国十二，开地千里，遂霸西戎。"
+    }
+   ],
+   "episodes": [
+    "045"
+   ]
+  },
+  {
+   "id": "sanliang",
+   "date": {
+    "bce": 621,
+    "text": "穆公三十九年"
+   },
+   "title": "穆公卒，从死者百七十七人",
+   "places": [
+    "yong"
+   ],
+   "parties": [],
+   "summary": "穆公卒，葬雍，从死者一百七十七人，三良在其中，秦人作《黄鸟》。雍城秦公一号大墓发现大量殉人。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "从死者百七十七人，秦之良臣子舆氏三人名曰奄息、仲行、针虎，亦在从死之中。"
+    }
+   ],
+   "episodes": [
+    "045",
+    "046"
+   ]
+  },
+  {
+   "id": "chuzi",
+   "date": {
+    "bce": 385,
+    "text": "出子二年"
+   },
+   "title": "杀出子，迎立献公；河西之失",
+   "places": [
+    "yong",
+    "hexi"
+   ],
+   "parties": [],
+   "summary": "厉共公以后，躁公、怀公、简公、出子之世君臣乖乱，晋（魏）夺秦河西地；庶长改迎献公于河西而立之，杀出子及其母，沈之渊旁。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "秦以往者数易君，君臣乖乱，故晋复彊，夺秦河西地。"
+    },
+    {
+     "text": "史记·秦本纪",
+     "quote": "杀出子及其母，沈之渊旁。"
+    }
+   ],
+   "episodes": [
+    "047"
+   ]
+  },
+  {
+   "id": "yueyang",
+   "date": {
+    "bce": 383,
+    "text": "献公二年"
+   },
+   "title": "献公城栎阳",
+   "places": [
+    "yueyang",
+    "yong"
+   ],
+   "parties": [],
+   "summary": "献公东徙，城栎阳。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "二年，城栎阳。"
+    }
+   ],
+   "episodes": [
+    "048"
+   ],
+   "route": [
+    "yong",
+    "yueyang"
+   ]
+  },
+  {
+   "id": "xianyang",
+   "date": {
+    "bce": 350,
+    "text": "孝公十二年"
+   },
+   "title": "孝公徙都咸阳",
+   "places": [
+    "xianyang",
+    "yueyang"
+   ],
+   "parties": [],
+   "summary": "商鞅变法，作为咸阳，筑冀阙，秦徙都之。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "十二年，作为咸阳，筑冀阙，秦徙都之。"
+    }
+   ],
+   "episodes": [
+    "048"
+   ],
+   "route": [
+    "yueyang",
+    "xianyang"
+   ]
+  },
+  {
+   "id": "shuihudi",
+   "date": {
+    "bce": 217,
+    "text": "秦始皇三十年前后（墓主喜卒年）",
+    "approx": true
+   },
+   "title": "睡虎地秦简",
+   "places": [
+    "shuihudi"
+   ],
+   "parties": [],
+   "summary": "墓主喜是秦南郡的小吏，随葬秦律、《编年记》等竹简，可见商鞅以后秦人怎样被法律管理。",
+   "sources": [
+    {
+     "text": "睡虎地秦简（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "049"
+   ]
+  },
+  {
+   "id": "shu",
+   "date": {
+    "bce": 316,
+    "text": "惠文王更元九年"
+   },
+   "title": "司马错灭蜀",
+   "places": [
+    "shu"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "九年，司马错伐蜀，灭之。"
+    }
+   ],
+   "episodes": [
+    "050"
+   ]
+  },
+  {
+   "id": "wuwang",
+   "date": {
+    "bce": 307,
+    "text": "武王四年"
+   },
+   "title": "武王举鼎绝膑",
+   "places": [
+    "luoyang"
+   ],
+   "parties": [],
+   "summary": "武王入周，与力士孟说举鼎，绝膑而死。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "王与孟说举鼎，绝膑。"
+    }
+   ],
+   "episodes": [
+    "050"
+   ]
+  },
+  {
+   "id": "yique",
+   "date": {
+    "bce": 293,
+    "text": "昭襄王十四年"
+   },
+   "title": "伊阙之战",
+   "places": [
+    "yique"
+   ],
+   "parties": [],
+   "summary": "白起攻韩、魏于伊阙，斩首二十四万。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "十四年，左更白起攻韩、魏於伊阙，斩首二十四万，虏公孙喜，拔五城。"
+    }
+   ],
+   "episodes": [
+    "051"
+   ]
+  },
+  {
+   "id": "ying",
+   "date": {
+    "bce": 278,
+    "text": "昭襄王二十九年"
+   },
+   "title": "白起拔郢",
+   "places": [
+    "ying"
+   ],
+   "parties": [],
+   "summary": "白起攻楚，取郢为南郡，楚王走。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "二十九年，大良造白起攻楚，取郢为南郡，楚王走。"
+    }
+   ],
+   "episodes": [
+    "051",
+    "190"
+   ]
+  },
+  {
+   "id": "huayang",
+   "date": {
+    "bce": 273,
+    "text": "昭襄王三十四年"
+   },
+   "title": "华阳之战",
+   "places": [
+    "huayang"
+   ],
+   "parties": [],
+   "summary": "击芒卯华阳，破之，斩首十五万（年份与斩首数各篇不一）。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "击芒卯华阳，破之，斩首十五万。"
+    }
+   ],
+   "episodes": [
+    "051"
+   ]
+  },
+  {
+   "id": "changping",
+   "date": {
+    "bce": 260,
+    "text": "昭襄王四十七年"
+   },
+   "title": "长平之战",
+   "places": [
+    "changping",
+    "handan"
+   ],
+   "parties": [],
+   "summary": "白起大破赵于长平，坑杀降卒，《秦本纪》说四十余万尽杀之。",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "秦使武安君白起击，大破赵於长平，四十馀万尽杀之。"
+    }
+   ],
+   "episodes": [
+    "052",
+    "197"
+   ]
+  },
+  {
+   "id": "sanchuan",
+   "date": {
+    "bce": 249,
+    "text": "庄襄王元年"
+   },
+   "title": "灭东周，置三川郡",
+   "places": [
+    "luoyang"
+   ],
+   "parties": [],
+   "summary": "",
+   "sources": [
+    {
+     "text": "史记·秦本纪",
+     "quote": "秦界至大梁，初置三川郡。"
+    }
+   ],
+   "episodes": [
+    "052"
+   ]
+  }
+ ]
+}

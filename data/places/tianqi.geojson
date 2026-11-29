@@ -1,0 +1,283 @@
+{
+ "type": "FeatureCollection",
+ "name": "田氏代齐",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "宛丘（陈都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "宛丘（陈都）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "陈完出奔之地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐故城遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xunma",
+   "properties": {
+    "title": "河崖头殉马坑",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "河崖头殉马坑"
+     }
+    ],
+    "modern": "今山东淄博临淄河崖头",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "东周殉马坑，已清理马骨二百余匹，一说齐景公墓",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "春秋晚期"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.36,
+     36.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tianqi_m",
+   "properties": {
+    "title": "田齐王陵（四王冢）",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "田齐王陵（四王冢）"
+     }
+    ],
+    "modern": "今山东淄博临淄南",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "田齐王陵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "战国"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.3,
+     36.78
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rangju",
+   "properties": {
+    "title": "阿、甄",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "阿、甄"
+     }
+    ],
+    "modern": "今山东东阿、鄄城一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "晋伐阿甄，燕侵河上，景公用穰苴",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.25,
+     36.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "anping",
+   "properties": {
+    "title": "安平",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "安平"
+     }
+    ],
+    "modern": "今山东淄博临淄东",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "田常割齐自安平以东为封邑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "langya",
+   "properties": {
+    "title": "琅邪",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "琅邪"
+     }
+    ],
+    "modern": "今山东青岛黄岛区琅琊台",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "至琅邪",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9,
+     35.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shuzhou",
+   "properties": {
+    "title": "舒州",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "舒州"
+     }
+    ],
+    "modern": "齐地，今地不详",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "齐简公出奔舒州被执",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.6,
+     37.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "haibin",
+   "properties": {
+    "title": "海滨",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "海滨"
+     }
+    ],
+    "modern": "今山东半岛东部海滨",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "田和迁齐康公于海上",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4,
+     36.7
+    ]
+   }
+  }
+ ]
+}

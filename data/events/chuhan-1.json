@@ -1,0 +1,433 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "qishi",
+   "date": {
+    "bce": 209,
+    "month": 7,
+    "text": "秦二世元年七月"
+   },
+   "title": "大泽乡起事",
+   "places": [
+    "dazexiang",
+    "yuyang"
+   ],
+   "parties": [],
+   "summary": "发闾左適戍渔阳九百人，屯大泽乡，会天大雨道不通，度已失期，陈胜、吴广杀将尉起事。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "二世元年七月，发闾左适戍渔阳，九百人屯大泽乡。"
+    }
+   ],
+   "episodes": [
+    "208"
+   ]
+  },
+  {
+   "id": "zhangchu",
+   "date": {
+    "bce": 209,
+    "month": 7,
+    "text": "秦二世元年七月至八月"
+   },
+   "title": "入陈，号张楚",
+   "places": [
+    "chen"
+   ],
+   "parties": [],
+   "summary": "攻陈，守令皆不在，独守丞与战谯门中，入据陈；陈涉乃立为王，号为张楚。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "攻陈，陈守令皆不在，独守丞与战谯门中。"
+    },
+    {
+     "text": "史记·陈涉世家",
+     "quote": "陈涉乃立为王，号为张楚。"
+    }
+   ],
+   "episodes": [
+    "208",
+    "209"
+   ],
+   "route": [
+    "dazexiang",
+    "chen"
+   ]
+  },
+  {
+   "id": "geying",
+   "date": {
+    "bce": 209,
+    "month": 8,
+    "text": "秦二世元年八月"
+   },
+   "title": "葛婴立襄彊",
+   "places": [
+    "dongcheng"
+   ],
+   "parties": [],
+   "summary": "葛婴至东城立襄彊为楚王，后闻陈王已立，杀襄彊还报，陈王诛葛婴。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "葛婴至东城，立襄彊为楚王。"
+    }
+   ],
+   "episodes": [
+    "209"
+   ],
+   "route": [
+    "chen",
+    "dongcheng"
+   ]
+  },
+  {
+   "id": "zhouwen",
+   "date": {
+    "bce": 209,
+    "month": 9,
+    "text": "秦二世元年九月"
+   },
+   "title": "周文至戏",
+   "places": [
+    "xi"
+   ],
+   "parties": [],
+   "summary": "周文西击秦，行收兵至关，车千乘，卒数十万，至戏；章邯免骊山徒击之，周文败走自刭。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "行收兵至关，车千乘，卒数十万，至戏，军焉。"
+    }
+   ],
+   "episodes": [
+    "209"
+   ],
+   "route": [
+    "chen",
+    "xi"
+   ]
+  },
+  {
+   "id": "wuchen",
+   "date": {
+    "bce": 209,
+    "month": 8,
+    "text": "秦二世元年八月"
+   },
+   "title": "武臣自立为赵王",
+   "places": [
+    "handan"
+   ],
+   "parties": [],
+   "summary": "陈王遣武臣、张耳、陈馀北略赵地，武臣到邯郸自立为赵王，陈馀为大将军，张耳为右丞相。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "武臣到邯郸，自立为赵王，陈余为大将军，张耳、召骚为左右丞相。"
+    },
+    {
+     "text": "史记·张耳陈馀列传",
+     "quote": "馀年少，父事张耳，两人相与为刎颈交。"
+    }
+   ],
+   "episodes": [
+    "209",
+    "210"
+   ],
+   "route": [
+    "chen",
+    "handan"
+   ]
+  },
+  {
+   "id": "hanguang",
+   "date": {
+    "bce": 209,
+    "month": 9,
+    "text": "秦二世元年九月"
+   },
+   "title": "韩广为燕王",
+   "places": [
+    "ji"
+   ],
+   "parties": [],
+   "summary": "赵王使韩广略燕地，燕人因立广为燕王。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "韩广至燕，燕人因立广为燕王。"
+    }
+   ],
+   "episodes": [
+    "209"
+   ],
+   "route": [
+    "handan",
+    "ji"
+   ]
+  },
+  {
+   "id": "tiandan",
+   "date": {
+    "bce": 209,
+    "month": 9,
+    "text": "秦二世元年九月"
+   },
+   "title": "田儋自立为齐王",
+   "places": [
+    "di"
+   ],
+   "parties": [],
+   "summary": "周市北徇地至狄，田儋杀狄令，自立为齐王，以齐反击周市。",
+   "sources": [
+    {
+     "text": "史记·田儋列传",
+     "quote": "田儋者，狄人也，故齐王田氏族也。"
+    },
+    {
+     "text": "史记·陈涉世家",
+     "quote": "周市北徇地至狄，狄人田儋杀狄令，自立为齐王，以齐反击周市。"
+    }
+   ],
+   "episodes": [
+    "212"
+   ]
+  },
+  {
+   "id": "weijiu",
+   "date": {
+    "bce": 209,
+    "month": 9,
+    "text": "秦二世元年九月"
+   },
+   "title": "立魏咎为魏王",
+   "places": [
+    "linji"
+   ],
+   "parties": [],
+   "summary": "陈涉使周市略定魏地，立魏咎为魏王，与秦军相攻于临济。",
+   "sources": [
+    {
+     "text": "史记·魏豹彭越列传",
+     "quote": "陈涉起而王陈，使周市略定魏地，立魏咎为魏王，与秦军相攻於临济。"
+    }
+   ],
+   "episodes": [
+    "211"
+   ]
+  },
+  {
+   "id": "chenshesi",
+   "date": {
+    "bce": 208,
+    "month": 12,
+    "text": "秦二世二年腊月"
+   },
+   "title": "陈涉死于下城父",
+   "places": [
+    "xiachengfu"
+   ],
+   "parties": [],
+   "summary": "章邯破张楚，陈王之汝阴，还至下城父，其御庄贾杀之以降秦。称王凡六月。",
+   "sources": [
+    {
+     "text": "史记·陈涉世家",
+     "quote": "腊月，陈王之汝阴，还至下城父，其御庄贾杀以降秦。"
+    }
+   ],
+   "episodes": [
+    "209"
+   ],
+   "route": [
+    "chen",
+    "xiachengfu"
+   ]
+  },
+  {
+   "id": "linji",
+   "date": {
+    "bce": 208,
+    "month": 6,
+    "text": "秦二世二年六月"
+   },
+   "title": "临济之战：魏咎自烧，田儋战死",
+   "places": [
+    "linji"
+   ],
+   "parties": [],
+   "summary": "章邯围临济，田儋将兵救魏，章邯夜衔枚击，大破齐魏军，杀田儋于临济下；魏咎为其民约降，约定自烧杀。魏豹亡走楚。",
+   "sources": [
+    {
+     "text": "史记·田儋列传",
+     "quote": "章邯夜衔枚击，大破齐、魏军，杀田儋於临济下。"
+    },
+    {
+     "text": "史记·魏豹彭越列传",
+     "quote": "约定，咎自烧杀。"
+    },
+    {
+     "text": "史记·魏豹彭越列传",
+     "quote": "魏豹亡走楚。"
+    }
+   ],
+   "episodes": [
+    "211",
+    "212"
+   ]
+  },
+  {
+   "id": "julu",
+   "date": {
+    "bce": 207,
+    "text": "秦二世三年"
+   },
+   "title": "钜鹿之围：张耳陈馀交恶",
+   "places": [
+    "julu"
+   ],
+   "parties": [],
+   "summary": "秦将王离围赵王歇、张耳于钜鹿，陈馀军钜鹿北不敢救；围解后张耳责陈馀，陈馀解印绶去。",
+   "sources": [
+    {
+     "text": "史记·项羽本纪",
+     "quote": "当是之时，赵歇为王，秦将王离围之钜鹿城，此所谓河北之军也。"
+    }
+   ],
+   "episodes": [
+    "210"
+   ]
+  },
+  {
+   "id": "sanqi",
+   "date": {
+    "bce": 206,
+    "text": "汉元年"
+   },
+   "title": "田荣并王三齐",
+   "places": [
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "项羽分齐为三，田荣怒，自立为齐王，击杀济北王田安，并王三齐。",
+   "sources": [
+    {
+     "text": "史记·田儋列传",
+     "quote": "荣因自立为齐王，而西杀击济北王田安，并王三齐。"
+    }
+   ],
+   "episodes": [
+    "212"
+   ]
+  },
+  {
+   "id": "changshan",
+   "date": {
+    "bce": 206,
+    "text": "汉元年"
+   },
+   "title": "张耳为常山王",
+   "places": [
+    "xiangguo"
+   ],
+   "parties": [],
+   "summary": "项羽立张耳为常山王，都襄国；陈馀得三县，怨，借齐兵袭张耳，张耳奔汉。",
+   "sources": [
+    {
+     "text": "史记·项羽本纪",
+     "quote": "赵相张耳为常山王，都襄国。"
+    }
+   ],
+   "episodes": [
+    "210"
+   ]
+  },
+  {
+   "id": "weibao",
+   "date": {
+    "bce": 205,
+    "text": "汉二年至三年"
+   },
+   "title": "韩信虏魏豹",
+   "places": [
+    "pingyang",
+    "xingyang"
+   ],
+   "parties": [],
+   "summary": "魏豹为西魏王，都平阳，叛汉；汉王遣韩信击虏豹于河东，以豹国为郡，后周苛杀豹于荥阳。",
+   "sources": [
+    {
+     "text": "史记·魏豹彭越列传",
+     "quote": "”於是汉王遣韩信击虏豹於河东，传诣荥阳，以豹国为郡。"
+    }
+   ],
+   "episodes": [
+    "211"
+   ],
+   "route": [
+    "pingyang",
+    "xingyang"
+   ]
+  },
+  {
+   "id": "zhishui",
+   "date": {
+    "bce": 204,
+    "month": 10,
+    "text": "汉三年十月"
+   },
+   "title": "斩陈馀泜水上",
+   "places": [
+    "jingxing",
+    "zhishui",
+    "xiangguo"
+   ],
+   "parties": [],
+   "summary": "韩信、张耳破赵井陉，斩陈馀泜水上，追杀赵王歇襄国。",
+   "sources": [
+    {
+     "text": "史记·张耳陈馀列传",
+     "quote": "汉三年，韩信已定魏地，遣张耳与韩信击破赵井陉，斩陈馀泜水上，追杀赵王歇襄国。"
+    }
+   ],
+   "episodes": [
+    "210"
+   ]
+  },
+  {
+   "id": "tianheng",
+   "date": {
+    "bce": 202,
+    "text": "汉五年"
+   },
+   "title": "田横五百士",
+   "places": [
+    "chengyang",
+    "haidao",
+    "shixiang"
+   ],
+   "parties": [],
+   "summary": "汉灭项籍，田横惧诛，与徒属五百余人入海居岛中；高帝召之，至尸乡厩置自刭，岛中五百人闻之亦皆自杀。",
+   "sources": [
+    {
+     "text": "史记·田儋列传",
+     "quote": "田横惧诛，而与其徒属五百馀人入海，居岛中。"
+    },
+    {
+     "text": "史记·田儋列传",
+     "quote": "未至三十里，至尸乡厩置，横谢使者曰：“人臣见天子当洗沐。"
+    }
+   ],
+   "episodes": [
+    "212"
+   ],
+   "route": [
+    "haidao",
+    "shixiang"
+   ]
+  }
+ ]
+}

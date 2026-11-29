@@ -1,0 +1,60 @@
+{
+ "id": "qin-chu",
+ "title": "战国·秦楚之间",
+ "short": "秦楚之间",
+ "description": "前318年五国伐秦到楚怀王客死于秦：商於、丹阳、蓝田、宜阳、武关。附包山楚简。按事件先后走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   110.8,
+   32.8
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/qin-chu.geojson",
+ "events": "data/events/qin-chu.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "184",
+   "title": "公孙衍·前318年的合纵为什么没打起来"
+  },
+  {
+   "no": "185",
+   "title": "张仪欺楚·商於六百里"
+  },
+  {
+   "no": "186",
+   "title": "丹阳与蓝田·诅楚文里的楚怀王"
+  },
+  {
+   "no": "187",
+   "title": "甘茂与宜阳·外国人为什么更拼命"
+  },
+  {
+   "no": "188",
+   "title": "楚怀王入秦·谁劝他别去"
+  },
+  {
+   "no": "191",
+   "title": "楚简里的战国楚国·一位左尹的最后三年"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "楚世家",
+   "张仪列传",
+   "樗里子甘茂列传",
+   "屈原贾生列传",
+   "秦本纪"
+  ]
+ }
+}

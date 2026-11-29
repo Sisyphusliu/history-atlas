@@ -1,0 +1,701 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·齐桓公",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐故城遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ju",
+   "properties": {
+    "title": "莒",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "莒"
+     }
+    ],
+    "modern": "今山东莒县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "小白出奔处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.83,
+     35.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "公子纠出奔处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ganshi",
+   "properties": {
+    "title": "乾时",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "乾时"
+     }
+    ],
+    "modern": "今山东淄博西",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "鲁师败绩于乾时",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.1,
+     36.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shengdou",
+   "properties": {
+    "title": "生窦",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "生窦"
+     }
+    ],
+    "modern": "鲁地，今地不详",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "管仲请囚、召忽死之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.2,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "changshao",
+   "properties": {
+    "title": "长勺",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "长勺"
+     }
+    ],
+    "modern": "今山东莱芜东北",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "曹刿论战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.4,
+     36.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ke",
+   "properties": {
+    "title": "柯",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "柯"
+     }
+    ],
+    "modern": "今山东阳谷东北（东阿）",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "曹沫劫桓公",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.3,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "beixing",
+   "properties": {
+    "title": "北杏",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "北杏"
+     }
+    ],
+    "modern": "今山东东阿一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "齐桓公首次会诸侯",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.1,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xing",
+   "properties": {
+    "title": "邢",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "邢"
+     }
+    ],
+    "modern": "今河北邢台",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "救邢",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yiyi",
+   "properties": {
+    "title": "夷仪",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "夷仪"
+     }
+    ],
+    "modern": "一说今山东聊城西南",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "邢迁于夷仪",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4,
+     36.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chuqiu",
+   "properties": {
+    "title": "楚丘",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "楚丘"
+     }
+    ],
+    "modern": "今河南滑县东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "城楚丘封卫",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.8,
+     35.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yan",
+   "properties": {
+    "title": "燕",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "燕"
+     }
+    ],
+    "modern": "今北京房山琉璃河",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "山戎病燕，齐伐山戎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     39.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "guzhu",
+   "properties": {
+    "title": "孤竹",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "孤竹"
+     }
+    ],
+    "modern": "今河北卢龙一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "伐山戎至孤竹",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.9,
+     39.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cai",
+   "properties": {
+    "title": "上蔡（蔡都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "上蔡（蔡都）"
+     }
+    ],
+    "modern": "今河南上蔡",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "齐侯以诸侯之师侵蔡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.26,
+     33.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shaoling",
+   "properties": {
+    "title": "召陵",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "召陵"
+     }
+    ],
+    "modern": "今河南漯河市召陵区",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "屈完及诸侯盟于召陵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xing_chu",
+   "properties": {
+    "title": "陉",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "陉"
+     }
+    ],
+    "modern": "今河南郾城东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "次于陉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8,
+     33.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kuiqiu",
+   "properties": {
+    "title": "葵丘",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "葵丘"
+     }
+    ],
+    "modern": "今河南兰考、民权一带",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "葵丘之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoyi",
+   "properties": {
+    "title": "雒邑（周都）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雒邑（周都）"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "周王都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "商丘（宋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "商丘（宋都）"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "宋都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lu_song",
+   "properties": {
+    "title": "鹿上",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "鹿上"
+     }
+    ],
+    "modern": "宋地，今地不详",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "鹿上之盟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yu_song",
+   "properties": {
+    "title": "盂",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "盂"
+     }
+    ],
+    "modern": "今河南睢县一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "楚执宋公于盂",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     34.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hong",
+   "properties": {
+    "title": "泓水",
+    "types": [
+     "河"
+    ],
+    "names": [
+     {
+      "toponym": "泓水"
+     }
+    ],
+    "modern": "今河南柘城北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "泓之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.6,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tianma",
+   "properties": {
+    "title": "天马—曲村（晋侯墓地）",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "天马—曲村（晋侯墓地）"
+     }
+    ],
+    "modern": "今山西曲沃、翼城间",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "北赵晋侯墓地，九组十九座晋侯及夫人墓",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "西周至春秋初"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.58,
+     35.68
+    ]
+   }
+  }
+ ]
+}

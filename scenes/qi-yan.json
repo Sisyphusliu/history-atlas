@@ -1,0 +1,73 @@
+{
+ "id": "qi-yan",
+ "title": "战国·齐与燕",
+ "short": "齐与燕",
+ "description": "齐威王整顿吏治、燕王哙让国、齐伐燕、燕昭王招贤、孟尝君、齐灭宋、乐毅破齐、田单复国。按事件先后走（约前356—前279）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   117.5,
+   37.0
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/qi-yan.geojson",
+ "events": "data/events/qi-yan.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "173",
+   "title": "齐威王·烹阿大夫，骂周天子"
+  },
+  {
+   "no": "175",
+   "title": "燕王哙·真把王位让出去的人"
+  },
+  {
+   "no": "176",
+   "title": "齐伐燕·孟子到底劝没劝"
+  },
+  {
+   "no": "177",
+   "title": "燕昭王·千金买马骨"
+  },
+  {
+   "no": "178",
+   "title": "孟尝君（上）·三千食客和鸡鸣狗盗"
+  },
+  {
+   "no": "179",
+   "title": "孟尝君（下）·薛与狡兔三窟"
+  },
+  {
+   "no": "180",
+   "title": "宋王偃·最后一个想称霸的小国"
+  },
+  {
+   "no": "182",
+   "title": "乐毅·下齐七十余城与《报燕惠王书》"
+  },
+  {
+   "no": "183",
+   "title": "田单·即墨的火牛"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "田敬仲完世家",
+   "燕召公世家",
+   "孟尝君列传",
+   "乐毅列传",
+   "田单列传",
+   "宋微子世家"
+  ]
+ }
+}

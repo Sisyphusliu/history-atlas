@@ -1,0 +1,340 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "zuili",
+   "date": {
+    "bce": 496,
+    "month": 5,
+    "text": "鲁定公十四年夏五月"
+   },
+   "title": "槜李之战：阖庐伤将指",
+   "places": [
+    "zuili",
+    "xing"
+   ],
+   "parties": [],
+   "summary": "吴伐越，越以罪人三行自刭于阵前，吴师败于槜李；灵姑浮以戈击阖庐，伤将指，阖庐卒于陉。",
+   "sources": [
+    {
+     "text": "左传·定公十四年",
+     "quote": "灵姑浮以戈击阖庐，阖庐伤将指，取其一屦。"
+    }
+   ],
+   "episodes": [
+    "137"
+   ],
+   "route": [
+    "gusu",
+    "zuili"
+   ]
+  },
+  {
+   "id": "fujiao",
+   "date": {
+    "bce": 494,
+    "text": "鲁哀公元年"
+   },
+   "title": "夫椒之战，句践保会稽",
+   "places": [
+    "fujiao",
+    "kuaiji_s"
+   ],
+   "parties": [],
+   "summary": "夫差败越于夫椒，报槜李也；越子以甲楯五千保于会稽，使大夫种因吴太宰嚭以行成。",
+   "sources": [
+    {
+     "text": "左传·哀公元年",
+     "quote": "吴王夫差败越于夫椒，报槜李也。"
+    },
+    {
+     "text": "左传·哀公元年",
+     "quote": "越子以甲楯五千，保于会稽。"
+    }
+   ],
+   "episodes": [
+    "137",
+    "138"
+   ],
+   "route": [
+    "gusu",
+    "fujiao",
+    "kuaiji_s"
+   ]
+  },
+  {
+   "id": "changdan",
+   "date": {
+    "bce": 490,
+    "text": "句践返国后",
+    "approx": true
+   },
+   "title": "句践尝胆",
+   "places": [
+    "kuaiji"
+   ],
+   "parties": [],
+   "summary": "吴既赦越，句践反国，苦身焦思，置胆于坐，饮食亦尝胆。《史记》只说尝胆，卧薪是后起的说法。",
+   "sources": [
+    {
+     "text": "史记·越王句践世家",
+     "quote": "乃苦身焦思，置胆於坐，坐卧即仰胆，饮食亦尝胆也。"
+    }
+   ],
+   "episodes": [
+    "138"
+   ]
+  },
+  {
+   "id": "hangou",
+   "date": {
+    "bce": 486,
+    "text": "鲁哀公九年"
+   },
+   "title": "吴城邗，沟通江淮",
+   "places": [
+    "hanguo"
+   ],
+   "parties": [],
+   "summary": "吴城邗，沟通江淮，为北上争霸开路。",
+   "sources": [
+    {
+     "text": "左传·哀公九年",
+     "quote": "秋，吴城邗，沟通江、淮。"
+    }
+   ],
+   "episodes": [
+    "139"
+   ],
+   "route": [
+    "gusu",
+    "hanguo"
+   ]
+  },
+  {
+   "id": "ailing",
+   "date": {
+    "bce": 484,
+    "month": 5,
+    "text": "鲁哀公十一年夏五月"
+   },
+   "title": "艾陵之战",
+   "places": [
+    "ailing"
+   ],
+   "parties": [],
+   "summary": "吴会鲁伐齐，大败齐师于艾陵。",
+   "sources": [
+    {
+     "text": "左传·哀公十一年",
+     "quote": "齐人与战于艾陵，齐师败绩，吴人有功。"
+    }
+   ],
+   "episodes": [
+    "139"
+   ],
+   "route": [
+    "hanguo",
+    "ailing"
+   ]
+  },
+  {
+   "id": "zixu",
+   "date": {
+    "bce": 484,
+    "text": "鲁哀公十一年"
+   },
+   "title": "伍子胥之死",
+   "places": [
+    "gusu"
+   ],
+   "parties": [],
+   "summary": "夫差赐伍子胥属镂之剑；子胥令其舍人树梓于墓，抉其眼县吴东门以观越寇入。",
+   "sources": [
+    {
+     "text": "史记·伍子胥列传",
+     "quote": "而抉吾眼县吴东门之上，以观越寇之入灭吴也。"
+    }
+   ],
+   "episodes": [
+    "139"
+   ]
+  },
+  {
+   "id": "zigong",
+   "date": {
+    "bce": 484,
+    "text": "约前484年（《仲尼弟子列传》）",
+    "approx": true
+   },
+   "title": "子贡出使",
+   "places": [
+    "qufu",
+    "linzi",
+    "gusu",
+    "kuaiji",
+    "jiang"
+   ],
+   "parties": [],
+   "summary": "齐将伐鲁，子贡游说田常、夫差、句践、晋君。司马迁总结：子贡一出，存鲁，乱齐，破吴，强晋而霸越。",
+   "sources": [
+    {
+     "text": "史记·仲尼弟子列传",
+     "quote": "故子贡一出，存鲁，乱齐，破吴，彊晋而霸越。"
+    }
+   ],
+   "episodes": [
+    "140"
+   ],
+   "route": [
+    "qufu",
+    "linzi",
+    "gusu",
+    "kuaiji",
+    "gusu",
+    "jiang"
+   ]
+  },
+  {
+   "id": "huangchi",
+   "date": {
+    "bce": 482,
+    "month": 7,
+    "text": "鲁哀公十三年秋七月"
+   },
+   "title": "黄池之会",
+   "places": [
+    "huangchi",
+    "gusu"
+   ],
+   "parties": [],
+   "summary": "夫差与晋定公会于黄池争长，吴人曰于周室我为长；越乘虚入吴，获太子友。",
+   "sources": [
+    {
+     "text": "左传·哀公十三年",
+     "quote": "吴人曰：“于周室，我为长。"
+    },
+    {
+     "text": "左传·哀公十三年",
+     "quote": "于越入吴。"
+    }
+   ],
+   "episodes": [
+    "141"
+   ],
+   "route": [
+    "gusu",
+    "hanguo",
+    "huangchi"
+   ]
+  },
+  {
+   "id": "lize",
+   "date": {
+    "bce": 478,
+    "month": 3,
+    "text": "鲁哀公十七年三月"
+   },
+   "title": "笠泽之战",
+   "places": [
+    "lize"
+   ],
+   "parties": [],
+   "summary": "越伐吴，吴御之笠泽，夹水而陈，越以左右句卒夜袭，吴师大败。",
+   "sources": [
+    {
+     "text": "左传·哀公十七年",
+     "quote": "三月，越子伐吴，吴子御之笠泽，夹水而陈。"
+    }
+   ],
+   "episodes": [
+    "142"
+   ]
+  },
+  {
+   "id": "miewu",
+   "date": {
+    "bce": 473,
+    "month": 11,
+    "text": "鲁哀公二十二年冬十一月"
+   },
+   "title": "越灭吴，夫差自杀",
+   "places": [
+    "gusu",
+    "yongdong"
+   ],
+   "parties": [],
+   "summary": "越围吴三年，吴城破，越欲使夫差居甬东，夫差辞，遂自杀。",
+   "sources": [
+    {
+     "text": "史记·越王句践世家",
+     "quote": "二十一年，遂围吴。"
+    },
+    {
+     "text": "史记·吴太伯世家",
+     "quote": "遂自杀。"
+    }
+   ],
+   "episodes": [
+    "142"
+   ],
+   "route": [
+    "kuaiji",
+    "gusu"
+   ]
+  },
+  {
+   "id": "fanli",
+   "date": {
+    "bce": 472,
+    "text": "灭吴之后",
+    "approx": true
+   },
+   "title": "范蠡浮海，之陶为朱公",
+   "places": [
+    "tao"
+   ],
+   "parties": [],
+   "summary": "范蠡以为句践可与同患难，难与处安，乘扁舟浮于江湖，适齐为鸱夷子皮，之陶为朱公。",
+   "sources": [
+    {
+     "text": "史记·越王句践世家",
+     "quote": "乃乘扁舟浮於江湖，变名易姓，適齐为鸱夷子皮，之陶为朱公。"
+    }
+   ],
+   "episodes": [
+    "143"
+   ],
+   "route": [
+    "gusu",
+    "linzi",
+    "tao"
+   ]
+  },
+  {
+   "id": "jian",
+   "date": {
+    "bce": 330,
+    "text": "战国中期楚墓（考古）",
+    "approx": true
+   },
+   "title": "越王句践剑出土",
+   "places": [
+    "wangshan",
+    "yinshan",
+    "gusu"
+   ],
+   "parties": [],
+   "summary": "1965年江陵望山一号楚墓出土越王句践剑；绍兴印山有越国王陵，苏州木渎发现春秋大城。西施不见于先秦史书。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "144"
+   ]
+  }
+ ]
+}

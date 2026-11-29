@@ -1,0 +1,337 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋·子产与季札",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "wu",
+   "properties": {
+    "title": "吴",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "吴"
+     }
+    ],
+    "modern": "今江苏苏州、无锡一带",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "季札出发地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yanling",
+   "properties": {
+    "title": "延陵",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "延陵"
+     }
+    ],
+    "modern": "今江苏常州",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "季札所封",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.95,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xu",
+   "properties": {
+    "title": "徐",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "徐"
+     }
+    ],
+    "modern": "今江苏泗洪南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "季札过徐，后挂剑徐君墓树",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.4,
+     33.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "请观于周乐",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "说晏平仲",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（郑都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（郑都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "见子产如旧相识",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "weidu",
+   "properties": {
+    "title": "帝丘（卫都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "帝丘（卫都）"
+     }
+    ],
+    "modern": "今河南濮阳西南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "适卫，说蘧瑗、史狗等",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     35.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qi_wei",
+   "properties": {
+    "title": "戚",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "戚"
+     }
+    ],
+    "modern": "今河南濮阳北",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "将宿于戚，闻钟声",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.1,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiang",
+   "properties": {
+    "title": "新田（晋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新田（晋都）"
+     }
+    ],
+    "modern": "今山西侯马",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "适晋，说赵文子、韩宣子、魏献子",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.37,
+     35.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingqiu",
+   "properties": {
+    "title": "平丘",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "平丘"
+     }
+    ],
+    "modern": "今河南封丘东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "平丘之会，子产争承",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiangxiao",
+   "properties": {
+    "title": "乡校",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "乡校"
+     }
+    ],
+    "modern": "郑都内",
+    "certainty": "approx",
+    "uncertainty_km": 3,
+    "basis": "不毁乡校",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.4
+    ]
+   }
+  }
+ ]
+}

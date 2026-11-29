@@ -1,0 +1,685 @@
+{
+ "type": "FeatureCollection",
+ "name": "孔子",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "zou",
+   "properties": {
+    "title": "陬邑（尼山）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "陬邑（尼山）"
+     }
+    ],
+    "modern": "今山东曲阜东南尼山",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "孔子生地，祷于尼丘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.15,
+     35.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fangshan",
+   "properties": {
+    "title": "防山",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "防山"
+     }
+    ],
+    "modern": "今山东曲阜东",
+    "certainty": "approx",
+    "uncertainty_km": 8,
+    "basis": "叔梁纥葬处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1,
+     35.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁都）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "鲁都；孔子居处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoyi",
+   "properties": {
+    "title": "雒邑（周都）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雒邑（周都）"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "适周问礼",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄（齐都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "临淄（齐都）"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "昭公奔齐；孔子适齐",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qianhou",
+   "properties": {
+    "title": "乾侯",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "乾侯"
+     }
+    ],
+    "modern": "今河北成安东南（晋地）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "齐处昭公乾侯",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiagu",
+   "properties": {
+    "title": "夹谷",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "夹谷"
+     }
+    ],
+    "modern": "一说今山东莱芜南，一说江苏赣榆",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "夹谷之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.8,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hou",
+   "properties": {
+    "title": "郈",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "郈"
+     }
+    ],
+    "modern": "今山东东平东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "叔孙氏之都，堕郈",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.4,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bi",
+   "properties": {
+    "title": "费",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "费"
+     }
+    ],
+    "modern": "今山东费县西北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "季氏之都，堕费",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.95,
+     35.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cheng",
+   "properties": {
+    "title": "成",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "成"
+     }
+    ],
+    "modern": "今山东宁阳东北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "孟氏之都，堕成未克",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.9,
+     35.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "diqiu",
+   "properties": {
+    "title": "帝丘（卫都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "帝丘（卫都）"
+     }
+    ],
+    "modern": "今河南濮阳西南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "孔子数度居卫",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.03,
+     35.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kuang",
+   "properties": {
+    "title": "匡",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "匡"
+     }
+    ],
+    "modern": "今河南长垣西南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "匡人拘孔子",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pu",
+   "properties": {
+    "title": "蒲",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "蒲"
+     }
+    ],
+    "modern": "今河南长垣",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "过蒲",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cao",
+   "properties": {
+    "title": "陶丘（曹都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陶丘（曹都）"
+     }
+    ],
+    "modern": "今山东定陶",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "过曹",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.55,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "商丘（宋都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "商丘（宋都）"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "桓魋拔树",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzheng",
+   "properties": {
+    "title": "新郑（郑都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "新郑（郑都）"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "累累若丧家之狗",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "宛丘（陈都）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "宛丘（陈都）"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "主于司城贞子家",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cai",
+   "properties": {
+    "title": "州来（蔡）",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "州来（蔡）"
+     }
+    ],
+    "modern": "今安徽凤台（蔡昭侯迁州来，称下蔡）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "孔子迁于蔡；此时蔡已迁州来，所指何处有争议",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "上蔡说",
+      "coordinates": [
+       114.26,
+       33.26
+      ]
+     },
+     {
+      "label": "新蔡说",
+      "coordinates": [
+       114.98,
+       32.75
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.8,
+     32.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ye",
+   "properties": {
+    "title": "叶",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "叶"
+     }
+    ],
+    "modern": "今河南叶县南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "叶公问政",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.35,
+     33.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chencai",
+   "properties": {
+    "title": "陈蔡之间",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "陈蔡之间"
+     }
+    ],
+    "modern": "陈、蔡两国之间的旷野",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "围孔子于野",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3,
+     33.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chengfu",
+   "properties": {
+    "title": "城父",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "城父"
+     }
+    ],
+    "modern": "今安徽亳州东南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "楚救陈，军于城父",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "daye",
+   "properties": {
+    "title": "大野",
+    "types": [
+     "泽"
+    ],
+    "names": [
+     {
+      "toponym": "大野"
+     }
+    ],
+    "modern": "今山东巨野北",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "西狩获麟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.1,
+     35.4
+    ]
+   }
+  }
+ ]
+}

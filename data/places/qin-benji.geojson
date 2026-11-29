@@ -1,0 +1,567 @@
+{
+ "type": "FeatureCollection",
+ "name": "秦本纪：从西垂到函谷",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "xiquanqiu",
+   "properties": {
+    "title": "西垂（西犬丘）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "西垂（西犬丘）"
+     }
+    ],
+    "modern": "今甘肃礼县",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "《秦本纪》：保西垂；礼县大堡子山秦公墓地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.17,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qin",
+   "properties": {
+    "title": "秦邑",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "秦邑"
+     }
+    ],
+    "modern": "一说今甘肃清水、张家川一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《秦本纪》：邑之秦，号曰秦嬴",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.15,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qianwei",
+   "properties": {
+    "title": "汧渭之会",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "汧渭之会"
+     }
+    ],
+    "modern": "今陕西宝鸡",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《秦本纪》：文公四年，至汧渭之会",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.1,
+     34.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "平阳"
+     }
+    ],
+    "modern": "今陕西宝鸡陈仓区",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "《秦本纪》：宁公二年，公徙居平阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.05,
+     34.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yong",
+   "properties": {
+    "title": "雍城",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雍城"
+     }
+    ],
+    "modern": "今陕西凤翔",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "《秦本纪》：德公元年，初居雍城大郑宫；秦公一号大墓在此",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "前677—前383年为秦都"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.4,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hanyuan",
+   "properties": {
+    "title": "韩原",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "韩原"
+     }
+    ],
+    "modern": "一说在今陕西韩城、山西河津之间",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《秦本纪》：与晋惠公夷吾合战于韩地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.45,
+     35.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yao",
+   "properties": {
+    "title": "殽（崤）",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "殽（崤）"
+     }
+    ],
+    "modern": "今河南三门峡、渑池间崤山",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "《秦本纪》：发兵遮秦兵于殽",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.45,
+     34.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hexi",
+   "properties": {
+    "title": "河西",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "河西"
+     }
+    ],
+    "modern": "今陕西黄河西岸韩城、大荔一带",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "晋（魏）夺秦河西地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.2,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yueyang",
+   "properties": {
+    "title": "栎阳",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "栎阳"
+     }
+    ],
+    "modern": "今陕西西安阎良",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "《秦本纪》：献公二年，城栎阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.22,
+     34.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "《秦本纪》：孝公十二年，作为咸阳，筑冀阙，秦徙都之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.8,
+     34.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shuihudi",
+   "properties": {
+    "title": "睡虎地",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "睡虎地"
+     }
+    ],
+    "modern": "今湖北云梦",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "1975年出土秦简（《秦律十八种》等）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "秦昭王至秦始皇时"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6,
+     31.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shu",
+   "properties": {
+    "title": "蜀（成都）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "蜀（成都）"
+     }
+    ],
+    "modern": "今四川成都",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "《秦本纪》：司马错伐蜀，灭之",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.06,
+     30.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoyang",
+   "properties": {
+    "title": "周都（洛阳）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "周都（洛阳）"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "秦武王入周举鼎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yique",
+   "properties": {
+    "title": "伊阙",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "伊阙"
+     }
+    ],
+    "modern": "今河南洛阳龙门",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "《秦本纪》：白起攻韩、魏于伊阙",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.47,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "郢"
+     }
+    ],
+    "modern": "今湖北荆州纪南城",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《秦本纪》：白起攻楚，取郢为南郡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.19,
+     30.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "huayang",
+   "properties": {
+    "title": "华阳",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "华阳"
+     }
+    ],
+    "modern": "今河南新郑北",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《秦本纪》：击芒卯华阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "changping",
+   "properties": {
+    "title": "长平",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "长平"
+     }
+    ],
+    "modern": "今山西高平",
+    "certainty": "good",
+    "uncertainty_km": 15,
+    "basis": "《秦本纪》：大破赵于长平",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.92,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "handan",
+   "properties": {
+    "title": "邯郸",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "邯郸"
+     }
+    ],
+    "modern": "今河北邯郸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦围邯郸",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.48,
+     36.6
+    ]
+   }
+  }
+ ]
+}

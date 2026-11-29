@@ -1,0 +1,76 @@
+{
+ "id": "western-zhou",
+ "title": "周：从周原到洛邑",
+ "short": "周",
+ "description": "从周人远祖到东周灭亡。前841年以前的年份是推算的，按叙述顺序走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   111.5,
+   35.0
+  ],
+  "zoom": 5.6
+ },
+ "places": "data/places/western-zhou.geojson",
+ "events": "data/events/western-zhou.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "026",
+   "title": "后稷、公刘、古公·周人从哪儿来"
+  },
+  {
+   "no": "027",
+   "title": "季历、文王·给商王当臣子的人，怎么成了受命之君"
+  },
+  {
+   "no": "028",
+   "title": "武王·打赢了，为什么睡不着"
+  },
+  {
+   "no": "030",
+   "title": "周公·他到底有没有称王"
+  },
+  {
+   "no": "031",
+   "title": "成康·四十年不用刑，是真的吗"
+  },
+  {
+   "no": "033",
+   "title": "昭王、穆王·死在汉水里的天子，和活到一百多岁的天子"
+  },
+  {
+   "no": "034",
+   "title": "共王到宣王·赶走一个天子，迎来一个中兴"
+  },
+  {
+   "no": "035",
+   "title": "幽王、平王·烽火戏诸侯是真的吗"
+  },
+  {
+   "no": "036",
+   "title": "东周上·天子肩上中了一箭"
+  },
+  {
+   "no": "037",
+   "title": "东周下·从问鼎到三家分晋"
+  },
+  {
+   "no": "038",
+   "title": "赧王·周怎么亡了两次"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "周本纪"
+  ]
+ }
+}

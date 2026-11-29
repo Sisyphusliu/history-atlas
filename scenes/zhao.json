@@ -1,0 +1,73 @@
+{
+ "id": "zhao",
+ "title": "战国·赵国",
+ "short": "赵国",
+ "description": "胡服骑射到李牧之死：灭中山、沙丘之乱、蔺相如、阏与、长平、邯郸之围、信陵君。按事件先后走（前307—前229）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   113.5,
+   37.0
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/zhao.geojson",
+ "events": "data/events/zhao.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "192",
+   "title": "胡服·赵国朝堂上最长的一场辩论"
+  },
+  {
+   "no": "193",
+   "title": "灭中山·一个白狄国家的最后几年"
+  },
+  {
+   "no": "194",
+   "title": "沙丘宫·主父饿死的一百天"
+  },
+  {
+   "no": "195",
+   "title": "蔺相如·一块璧和一次击缻"
+  },
+  {
+   "no": "196",
+   "title": "将相和与赵奢·阏与是谁的城"
+  },
+  {
+   "no": "197",
+   "title": "长平·赵国那一面·冯亭与赵括"
+  },
+  {
+   "no": "198",
+   "title": "邯郸之围·毛遂、李同与鲁仲连"
+  },
+  {
+   "no": "199",
+   "title": "信陵君·窃符救赵"
+  },
+  {
+   "no": "200",
+   "title": "廉颇与李牧·尚能饭否和最后一员名将"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "赵世家",
+   "廉颇蔺相如列传",
+   "平原君虞卿列传",
+   "魏公子列传",
+   "白起王翦列传",
+   "鲁仲连邹阳列传"
+  ]
+ }
+}

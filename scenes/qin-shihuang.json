@@ -1,0 +1,75 @@
+{
+ "id": "qin-shihuang",
+ "title": "秦始皇：灭六国、郡县、巡游",
+ "short": "秦始皇",
+ "description": "从秦始皇出生到下葬骊山。前230—前221年间六国都城依次归秦；之后是巡游、刻石、长城与直道。按年走。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 260
+  },
+  "to": {
+   "bce": 207
+  }
+ },
+ "view": {
+  "center": [
+   114.0,
+   35.5
+  ],
+  "zoom": 5.3
+ },
+ "places": "data/places/qin-shihuang.geojson",
+ "events": "data/events/qin-shihuang.json",
+ "polities": "data/polities/qin-shihuang.json",
+ "control": "data/control/qin-shihuang.json",
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "053",
+   "title": "出生到亲政·秦始皇的父亲是谁"
+  },
+  {
+   "no": "054",
+   "title": "十年灭六国·一年一行字"
+  },
+  {
+   "no": "055",
+   "title": "荆轲刺秦王·一个有目击证人的故事"
+  },
+  {
+   "no": "056",
+   "title": "皇帝·一个新名字和三十六郡"
+  },
+  {
+   "no": "057",
+   "title": "巡游与刻石·刻石说天下太平，路上却一直遇刺"
+  },
+  {
+   "no": "058",
+   "title": "求仙·徐福和\"亡秦者胡也\""
+  },
+  {
+   "no": "060",
+   "title": "七十万人在干什么·长城、直道、阿房、骊山"
+  },
+  {
+   "no": "061",
+   "title": "沙丘·遗诏是真的吗"
+  },
+  {
+   "no": "062",
+   "title": "二世·指鹿为马"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "秦始皇本纪",
+   "刺客列传"
+  ]
+ }
+}

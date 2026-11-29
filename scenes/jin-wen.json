@@ -1,0 +1,82 @@
+{
+ "id": "jin-wen",
+ "title": "春秋·晋文公",
+ "short": "晋文公",
+ "description": "曲沃代翼、献公兼并、骊姬之乱、重耳十九年流亡（狄—卫—齐—曹—宋—郑—楚—秦）、城濮与践土。按年走（前745—前627）。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 745
+  },
+  "to": {
+   "bce": 627
+  }
+ },
+ "view": {
+  "center": [
+   113.5,
+   35.3
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/jin-wen.geojson",
+ "events": "data/events/jin-wen.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "086",
+   "title": "曲沃代翼·小宗吃掉大宗的六十七年"
+  },
+  {
+   "no": "087",
+   "title": "晋献公·一个杀光了同族的国君"
+  },
+  {
+   "no": "088",
+   "title": "假途伐虢·唇亡齿寒之外"
+  },
+  {
+   "no": "089",
+   "title": "骊姬之乱·申生为什么不跑"
+  },
+  {
+   "no": "090",
+   "title": "夷吾·一个被骂了两千年的国君"
+  },
+  {
+   "no": "091",
+   "title": "重耳流亡（上）·狄、卫、齐"
+  },
+  {
+   "no": "092",
+   "title": "重耳流亡（下）·曹、宋、郑、楚、秦"
+  },
+  {
+   "no": "093",
+   "title": "回国·介子推没有被烧死"
+  },
+  {
+   "no": "094",
+   "title": "城濮·退避三舍是报恩还是计策"
+  },
+  {
+   "no": "095",
+   "title": "践土到崤山·霸主是怎么当上的"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "晋世家"
+  ],
+  "zuozhuan": [
+   "庄公",
+   "僖公"
+  ]
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "type": "FeatureCollection",
+ "name": "周：从周原到洛邑",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tai",
+   "properties": {
+    "title": "邰",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "邰"
+     }
+    ],
+    "modern": "今陕西武功一带",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《周本纪》：封弃于邰",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.2,
+     34.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bin",
+   "properties": {
+    "title": "豳",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "豳"
+     }
+    ],
+    "modern": "今陕西旬邑、彬州一带",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《周本纪》：公刘、古公居豳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.08,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhouyuan",
+   "properties": {
+    "title": "周原（岐下）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "周原（岐下）"
+     }
+    ],
+    "modern": "今陕西岐山、扶风之间",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "《周本纪》：止于岐下；周原遗址考古发掘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city",
+    "period": "商末至西周"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.9,
+     34.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "feng",
+   "properties": {
+    "title": "丰",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "丰"
+     }
+    ],
+    "modern": "今陕西西安长安区沣河西岸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "《周本纪》：作丰邑；丰镐遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city",
+    "period": "文王以后"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.72,
+     34.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hao",
+   "properties": {
+    "title": "镐",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "镐"
+     }
+    ],
+    "modern": "今陕西西安长安区沣河东岸",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "武王都镐（《诗》《书》）；丰镐遗址",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city",
+    "period": "武王以后"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.78,
+     34.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chong",
+   "properties": {
+    "title": "崇",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "崇"
+     }
+    ],
+    "modern": "一说今陕西西安鄠邑区一带",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《周本纪》：伐崇侯虎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6,
+     34.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mixu",
+   "properties": {
+    "title": "密须",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "密须"
+     }
+    ],
+    "modern": "今甘肃灵台",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "《周本纪》：伐密须",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6,
+     35.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "muye",
+   "properties": {
+    "title": "牧野",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "牧野"
+     }
+    ],
+    "modern": "今河南新乡、淇县之间",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.95,
+     35.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoyi",
+   "properties": {
+    "title": "雒邑（成周、王城）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "雒邑（成周、王城）"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "《周本纪》：营周居于雒邑；成王使召公复营洛邑",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yingqiu",
+   "properties": {
+    "title": "营丘（齐）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "营丘（齐）"
+     }
+    ],
+    "modern": "一说今山东淄博临淄",
+    "certainty": "disputed",
+    "uncertainty_km": 25,
+    "basis": "《周本纪》：封尚父于营丘，曰齐。营丘所在另有昌乐说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qufu",
+   "properties": {
+    "title": "曲阜（鲁）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "曲阜（鲁）"
+     }
+    ],
+    "modern": "今山东曲阜",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "《周本纪》：封弟周公旦于曲阜，曰鲁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.99,
+     35.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yan",
+   "properties": {
+    "title": "燕",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "燕"
+     }
+    ],
+    "modern": "今北京房山琉璃河",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "《周本纪》：封召公奭于燕；琉璃河遗址为西周燕都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "西周"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.98,
+     39.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tang",
+   "properties": {
+    "title": "唐（晋）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "唐（晋）"
+     }
+    ],
+    "modern": "今山西曲沃、翼城间（天马—曲村遗址）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "成王封叔虞于唐（《晋世家》）；晋侯墓地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "archaeology",
+    "period": "西周"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     35.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hanshui",
+   "properties": {
+    "title": "汉水（昭王溺处）",
+    "types": [
+     "水"
+    ],
+    "names": [
+     {
+      "toponym": "汉水（昭王溺处）"
+     }
+    ],
+    "modern": "汉水中游，一说今湖北襄阳一带",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "《周本纪》：昭王南巡狩不返，卒于江上",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhi",
+   "properties": {
+    "title": "彘",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "彘"
+     }
+    ],
+    "modern": "今山西霍州",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "《周本纪》：厉王出奔于彘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.72,
+     36.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qianmu",
+   "properties": {
+    "title": "千亩",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "千亩"
+     }
+    ],
+    "modern": "一说今山西介休南",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《周本纪》：战于千亩，王师败绩于姜氏之戎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.9,
+     37.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lishan",
+   "properties": {
+    "title": "骊山",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "骊山"
+     }
+    ],
+    "modern": "今陕西西安临潼",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "《周本纪》：遂杀幽王骊山下",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.22,
+     34.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shen",
+   "properties": {
+    "title": "申",
+    "types": [
+     "国"
+    ],
+    "names": [
+     {
+      "toponym": "申"
+     }
+    ],
+    "modern": "今河南南阳",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "申侯与犬戎攻幽王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.53,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xuge",
+   "properties": {
+    "title": "繻葛",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "繻葛"
+     }
+    ],
+    "modern": "今河南长葛",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "周桓王伐郑，郑射伤王（《左传》作繻葛之战）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.77,
+     34.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luhun",
+   "properties": {
+    "title": "陆浑",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "陆浑"
+     }
+    ],
+    "modern": "今河南嵩县、伊川一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《周本纪》：楚庄王伐陆浑之戎，次洛",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "legend"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.4,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gong",
+   "properties": {
+    "title": "巩（东周君）",
+    "types": [
+     "都邑"
+    ],
+    "names": [
+     {
+      "toponym": "巩（东周君）"
+     }
+    ],
+    "modern": "今河南巩义",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "东周君所居",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.0,
+     34.75
+    ]
+   }
+  }
+ ]
+}

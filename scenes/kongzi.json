@@ -1,0 +1,70 @@
+{
+ "id": "kongzi",
+ "title": "孔子",
+ "short": "孔子",
+ "description": "尼山出生，三桓与鲁昭公，夹谷与堕三都，十四年周游（鲁—卫—匡—蒲—卫—曹—宋—郑—陈—蔡—叶—陈蔡之间—卫—鲁），归鲁获麟。按事件先后走（前551—前479）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   115.6,
+   34.6
+  ],
+  "zoom": 6.8
+ },
+ "places": "data/places/kongzi.geojson",
+ "events": "data/events/kongzi.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "145",
+   "title": "出身·\"野合\"和找父亲的墓"
+  },
+  {
+   "no": "146",
+   "title": "三桓与鲁昭公出奔·孔子生在什么样的鲁国"
+  },
+  {
+   "no": "147",
+   "title": "问礼于老子·孔子见到的到底是谁"
+  },
+  {
+   "no": "148",
+   "title": "阳虎·一只蒸小猪和一张很像的脸"
+  },
+  {
+   "no": "149",
+   "title": "夹谷之会与堕三都·离成功最近的几年"
+  },
+  {
+   "no": "150",
+   "title": "离鲁与子见南子·一句没头没尾的誓言"
+  },
+  {
+   "no": "151",
+   "title": "周游与陈蔡之厄·是谁围住了孔子"
+  },
+  {
+   "no": "152",
+   "title": "子路之死·系好帽带，为谁而死"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "孔子世家",
+   "仲尼弟子列传"
+  ],
+  "zuozhuan": [
+   "昭公",
+   "定公",
+   "哀公"
+  ]
+ }
+}

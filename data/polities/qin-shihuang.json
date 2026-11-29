@@ -1,0 +1,40 @@
+{
+ "note": "颜色只用于显示。",
+ "polities": [
+  {
+   "id": "qin",
+   "name": "秦",
+   "color": "#3c3c3c"
+  },
+  {
+   "id": "han",
+   "name": "韩",
+   "color": "#7b8b3a"
+  },
+  {
+   "id": "zhao",
+   "name": "赵",
+   "color": "#8a6bb0"
+  },
+  {
+   "id": "wei",
+   "name": "魏",
+   "color": "#c98b2b"
+  },
+  {
+   "id": "chu",
+   "name": "楚",
+   "color": "#b5403a"
+  },
+  {
+   "id": "yan",
+   "name": "燕",
+   "color": "#2e8b6e"
+  },
+  {
+   "id": "qi",
+   "name": "齐",
+   "color": "#2f6f9f"
+  }
+ ]
+}

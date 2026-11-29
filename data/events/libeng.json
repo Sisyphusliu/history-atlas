@@ -1,0 +1,375 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "songrang",
+   "date": {
+    "bce": 720,
+    "month": 8,
+    "text": "鲁隐公三年八月"
+   },
+   "title": "宋穆公传位殇公",
+   "places": [
+    "song",
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "宋宣公舍子与夷而立弟穆公；穆公临终还位于与夷（殇公），使己子冯出居于郑。",
+   "sources": [
+    {
+     "text": "左传·隐公三年",
+     "quote": "宋穆公疾，召大司马孔父而属殇公焉，曰：“先君舍与夷而立寡人，寡人弗敢忘。"
+    }
+   ],
+   "episodes": [
+    "072"
+   ]
+  },
+  {
+   "id": "zhouxu",
+   "date": {
+    "bce": 719,
+    "month": 2,
+    "text": "鲁隐公四年春二月"
+   },
+   "title": "州吁弑卫桓公",
+   "places": [
+    "weidu"
+   ],
+   "parties": [],
+   "summary": "卫州吁弑其君完而自立，石碏使陈人执之。",
+   "sources": [
+    {
+     "text": "左传·隐公四年",
+     "quote": "戊申，卫州吁弑其君完。"
+    }
+   ],
+   "episodes": [
+    "073"
+   ]
+  },
+  {
+   "id": "yingong",
+   "date": {
+    "bce": 712,
+    "month": 11,
+    "text": "鲁隐公十一年冬十一月"
+   },
+   "title": "羽父弑鲁隐公",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "隐公摄位而欲还政于桓公；羽父请杀桓公不成，反谮于桓公，使贼弑隐公于寪氏。",
+   "sources": [
+    {
+     "text": "左传·隐公十一年",
+     "quote": "壬辰，羽父使贼弑公于寪氏，立桓公而讨寪氏，有死者。"
+    }
+   ],
+   "episodes": [
+    "072",
+    "073"
+   ]
+  },
+  {
+   "id": "shanggong",
+   "date": {
+    "bce": 710,
+    "month": 1,
+    "text": "鲁桓公二年春"
+   },
+   "title": "华督弑宋殇公",
+   "places": [
+    "song"
+   ],
+   "parties": [],
+   "summary": "华督攻孔父而取其妻，殇公怒，督惧，遂弑殇公，召庄公冯于郑而立之。",
+   "sources": [
+    {
+     "text": "左传·桓公二年",
+     "quote": "公怒，督惧，遂弑殇公。"
+    }
+   ],
+   "episodes": [
+    "072",
+    "073"
+   ]
+  },
+  {
+   "id": "chentuo",
+   "date": {
+    "bce": 706,
+    "text": "鲁桓公六年"
+   },
+   "title": "蔡人杀陈佗",
+   "places": [
+    "chen",
+    "cai"
+   ],
+   "parties": [],
+   "summary": "陈佗杀太子免而自立；蔡人杀陈佗。",
+   "sources": [
+    {
+     "text": "左传·桓公六年",
+     "quote": "蔡人杀陈佗。"
+    }
+   ],
+   "episodes": [
+    "073"
+   ]
+  },
+  {
+   "id": "jizi",
+   "date": {
+    "bce": 701,
+    "text": "鲁桓公十六年追叙（约前701年）",
+    "approx": true
+   },
+   "title": "卫宣公杀急子与寿",
+   "places": [
+    "weidu",
+    "xintai",
+    "shen_wei"
+   ],
+   "parties": [],
+   "summary": "卫宣公为其子急子娶齐女，见其美而自取，是为宣姜；宣姜与公子朔构陷急子，宣公使盗待诸莘，寿子代死，急子亦死。",
+   "sources": [
+    {
+     "text": "左传·桓公十六年",
+     "quote": "宣姜与公子朔构急子。"
+    },
+    {
+     "text": "左传·桓公十六年",
+     "quote": "公使诸齐，使盗待诸莘，将杀之。"
+    }
+   ],
+   "episodes": [
+    "071"
+   ]
+  },
+  {
+   "id": "huangong",
+   "date": {
+    "bce": 694,
+    "month": 4,
+    "text": "鲁桓公十八年夏四月"
+   },
+   "title": "鲁桓公薨于齐",
+   "places": [
+    "qufu",
+    "luo_qi",
+    "qi"
+   ],
+   "parties": [],
+   "summary": "鲁桓公携夫人文姜如齐，齐襄公通于文姜；桓公谪之，襄公享公，使公子彭生乘公，薨于车。",
+   "sources": [
+    {
+     "text": "左传·桓公十八年",
+     "quote": "使公子彭生乘公，公薨于车。"
+    }
+   ],
+   "episodes": [
+    "071"
+   ]
+  },
+  {
+   "id": "shenzhan",
+   "date": {
+    "bce": 684,
+    "month": 9,
+    "text": "鲁庄公十年秋九月"
+   },
+   "title": "莘之战：楚俘蔡哀侯",
+   "places": [
+    "shen_cai",
+    "cai",
+    "xi"
+   ],
+   "parties": [],
+   "summary": "息妫过蔡，蔡侯不宾；息侯怨，使楚伐己而求救于蔡；楚败蔡师于莘，以蔡侯献舞归。",
+   "sources": [
+    {
+     "text": "左传·庄公十年",
+     "quote": "秋九月，荆败蔡师于莘，以蔡侯献舞归。"
+    }
+   ],
+   "episodes": [
+    "075"
+   ]
+  },
+  {
+   "id": "miexi",
+   "date": {
+    "bce": 680,
+    "text": "鲁庄公十四年"
+   },
+   "title": "楚文王灭息",
+   "places": [
+    "xi",
+    "ying"
+   ],
+   "parties": [],
+   "summary": "蔡哀侯为莘故，称息妫之美于楚子；楚子如息，以食入享，遂灭息，以息妫归。",
+   "sources": [
+    {
+     "text": "左传·庄公十四年",
+     "quote": "楚子如息，以食入享，遂灭息。"
+    }
+   ],
+   "episodes": [
+    "075"
+   ],
+   "route": [
+    "xi",
+    "ying"
+   ]
+  },
+  {
+   "id": "mieyi",
+   "date": {
+    "bce": 660,
+    "month": 12,
+    "text": "鲁闵公二年冬十二月"
+   },
+   "title": "狄灭卫：荧泽之战",
+   "places": [
+    "weidu",
+    "yingze",
+    "cao"
+   ],
+   "parties": [],
+   "summary": "卫懿公好鹤，鹤有乘轩者；狄人伐卫，国人不肯战，及狄人战于荧泽，卫师败绩，遂灭卫。遗民立戴公，庐于曹。",
+   "sources": [
+    {
+     "text": "左传·闵公二年",
+     "quote": "卫懿公好鹤，鹤有乘轩者。"
+    },
+    {
+     "text": "左传·闵公二年",
+     "quote": "及狄人战于荧泽，卫师败绩，遂灭卫。"
+    },
+    {
+     "text": "左传·闵公二年",
+     "quote": "卫之遗民男女七百有三十人，益之以共、滕之民为五千人，立戴公以庐于曹。"
+    }
+   ],
+   "episodes": [
+    "074"
+   ],
+   "route": [
+    "weidu",
+    "cao"
+   ]
+  },
+  {
+   "id": "xingqian",
+   "date": {
+    "bce": 659,
+    "month": 6,
+    "text": "鲁僖公元年夏六月"
+   },
+   "title": "邢迁于夷仪",
+   "places": [
+    "xing",
+    "yiyi"
+   ],
+   "parties": [],
+   "summary": "狄伐邢，齐、宋、曹之师救邢，邢迁于夷仪。",
+   "sources": [
+    {
+     "text": "左传·僖公元年",
+     "quote": "夏六月，邢迁于夷仪。"
+    }
+   ],
+   "episodes": [
+    "074",
+    "078"
+   ],
+   "route": [
+    "xing",
+    "yiyi"
+   ]
+  },
+  {
+   "id": "chuqiu",
+   "date": {
+    "bce": 658,
+    "month": 1,
+    "text": "鲁僖公二年春"
+   },
+   "title": "诸侯城楚丘而封卫",
+   "places": [
+    "chuqiu"
+   ],
+   "parties": [],
+   "summary": "齐桓公率诸侯筑楚丘，封卫于此。",
+   "sources": [
+    {
+     "text": "左传·僖公二年",
+     "quote": "诸侯城楚丘而封卫焉。"
+    }
+   ],
+   "episodes": [
+    "074",
+    "078"
+   ],
+   "route": [
+    "cao",
+    "chuqiu"
+   ]
+  },
+  {
+   "id": "luhun",
+   "date": {
+    "bce": 638,
+    "season": "秋",
+    "text": "鲁僖公二十二年秋"
+   },
+   "title": "秦、晋迁陆浑之戎于伊川",
+   "places": [
+    "guazhou",
+    "yichuan"
+   ],
+   "parties": [],
+   "summary": "秦、晋将陆浑之戎自瓜州迁到伊川，戎狄由此居于周之郊甸。",
+   "sources": [
+    {
+     "text": "左传·僖公二十二年",
+     "quote": "秋，秦、晋迁陆浑之戎于伊川。"
+    }
+   ],
+   "episodes": [
+    "074"
+   ],
+   "route": [
+    "guazhou",
+    "yichuan"
+   ]
+  },
+  {
+   "id": "juzhi",
+   "date": {
+    "bce": 559,
+    "month": 1,
+    "text": "鲁襄公十四年春"
+   },
+   "title": "范宣子数驹支，驹支赋《青蝇》",
+   "places": [
+    "jiang",
+    "guazhou"
+   ],
+   "parties": [],
+   "summary": "晋会诸侯于向，范宣子欲执姜戎子驹支，数其祖吾离自瓜州来归；驹支对以戎人之功，赋《青蝇》而退。",
+   "sources": [
+    {
+     "text": "左传·襄公十四年",
+     "quote": "昔秦人迫逐乃祖吾离于瓜州，乃祖吾离被苫盖，蒙荆棘，以来归我先君。"
+    }
+   ],
+   "episodes": [
+    "074"
+   ]
+  }
+ ]
+}

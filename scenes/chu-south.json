@@ -1,0 +1,47 @@
+{
+ "id": "chu-south",
+ "title": "战国·楚国与南方",
+ "short": "楚与南方",
+ "description": "吴起变法、楚灭越、庄蹻入滇：楚国在战国向东向南的扩张。按事件先后走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   111.5,
+   29.5
+  ],
+  "zoom": 5.3
+ },
+ "places": "data/places/chu-south.geojson",
+ "events": "data/events/chu-south.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "168",
+   "title": "吴起相楚·扑在王尸上的人"
+  },
+  {
+   "no": "169",
+   "title": "越国去哪了·越王无彊死在哪一年"
+  },
+  {
+   "no": "170",
+   "title": "庄蹻·打到滇池，回不去了"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "楚世家",
+   "孙子吴起列传",
+   "越王句践世家",
+   "西南夷列传"
+  ]
+ }
+}

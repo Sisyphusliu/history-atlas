@@ -1,0 +1,75 @@
+{
+ "id": "qi-huan",
+ "title": "春秋·齐桓公",
+ "short": "齐桓公",
+ "description": "小白入临淄、管仲相齐、北伐山戎、南至召陵、葵丘大会，到桓公身后五子争立与宋襄公图霸。按年走（前800—前638，前800为晋侯墓地背景）。",
+ "time": {
+  "mode": "year",
+  "from": {
+   "bce": 800
+  },
+  "to": {
+   "bce": 638
+  }
+ },
+ "view": {
+  "center": [
+   116.5,
+   35.5
+  ],
+  "zoom": 6.5
+ },
+ "places": "data/places/qi-huan.geojson",
+ "events": "data/events/qi-huan.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "077",
+   "title": "那一箭·小白和公子纠谁该回临淄"
+  },
+  {
+   "no": "078",
+   "title": "管仲·知我者鲍子，器小者管仲"
+  },
+  {
+   "no": "079",
+   "title": "曹沫与曹刿·一个人还是两个人"
+  },
+  {
+   "no": "080",
+   "title": "尊王攘夷·霸主这份工作"
+  },
+  {
+   "no": "081",
+   "title": "召陵·一场没有开打的战争"
+  },
+  {
+   "no": "082",
+   "title": "葵丘到六十七天·霸主是怎么死的"
+  },
+  {
+   "no": "083",
+   "title": "宋襄公·最后一个讲规矩的人？"
+  },
+  {
+   "no": "085",
+   "title": "地下的晋侯·一套编钟和九组大墓"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "齐太公世家",
+   "宋微子世家"
+  ],
+  "zuozhuan": [
+   "庄公",
+   "僖公"
+  ]
+ }
+}

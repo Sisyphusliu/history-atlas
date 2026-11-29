@@ -1,0 +1,53 @@
+{
+ "id": "zichan-jizha",
+ "title": "春秋·子产与季札",
+ "short": "子产与季札",
+ "description": "季札前544年的北方之行（吴—徐—鲁—齐—郑—卫—晋，归途挂剑），子产在郑执政二十年的几件事。按事件先后走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   116.0,
+   34.5
+  ],
+  "zoom": 6.3
+ },
+ "places": "data/places/zichan-jizha.geojson",
+ "events": "data/events/zichan-jizha.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "115",
+   "title": "季札观乐·一个吴国人听出了每个国家的结局"
+  },
+  {
+   "no": "116",
+   "title": "子产是谁·《史记》把他的父亲和死年都写错了"
+  },
+  {
+   "no": "117",
+   "title": "铸刑书·法律能不能让老百姓知道"
+  },
+  {
+   "no": "118",
+   "title": "小国的活法·子产怎么跟大国说话"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "吴太伯世家",
+   "郑世家"
+  ],
+  "zuozhuan": [
+   "襄公",
+   "昭公"
+  ]
+ }
+}

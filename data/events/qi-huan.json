@@ -1,0 +1,340 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "jinhou",
+   "date": {
+    "bce": 800,
+    "text": "西周晚期至春秋初（考古）",
+    "approx": true
+   },
+   "title": "地下的晋侯：北赵晋侯墓地",
+   "places": [
+    "tianma"
+   ],
+   "parties": [],
+   "summary": "天马—曲村北赵发现九组晋侯及夫人墓，晋侯苏编钟记载周王亲征东夷事。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "085"
+   ]
+  },
+  {
+   "id": "xiaobai",
+   "date": {
+    "bce": 685,
+    "text": "鲁庄公九年"
+   },
+   "title": "小白与公子纠争立",
+   "places": [
+    "ju",
+    "qufu",
+    "linzi",
+    "ganshi"
+   ],
+   "parties": [],
+   "summary": "齐襄公、公孙无知相继被杀，小白自莒、纠自鲁争归；管仲射小白中带钩，小白先入，立为桓公。鲁送纠，战于乾时，鲁师败绩。",
+   "sources": [
+    {
+     "text": "史记·齐太公世家",
+     "quote": "管仲别将兵遮莒道，射中小白带钩。"
+    },
+    {
+     "text": "左传·庄公九年",
+     "quote": "秋，师及齐师战于乾时，我师败绩。"
+    }
+   ],
+   "episodes": [
+    "077"
+   ],
+   "route": [
+    "ju",
+    "linzi"
+   ]
+  },
+  {
+   "id": "guanzhong",
+   "date": {
+    "bce": 685,
+    "text": "鲁庄公九年"
+   },
+   "title": "鲍叔牙荐管仲",
+   "places": [
+    "shengdou",
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "鲁杀公子纠，召忽死之；管仲请囚，鲍叔受之，及堂阜而税之，荐为相。",
+   "sources": [
+    {
+     "text": "左传·庄公九年",
+     "quote": "管仲请囚，鲍叔受之，及堂阜而税之。"
+    }
+   ],
+   "episodes": [
+    "078"
+   ],
+   "route": [
+    "qufu",
+    "linzi"
+   ]
+  },
+  {
+   "id": "changshao",
+   "date": {
+    "bce": 684,
+    "month": 1,
+    "text": "鲁庄公十年春"
+   },
+   "title": "长勺之战：曹刿论战",
+   "places": [
+    "changshao"
+   ],
+   "parties": [],
+   "summary": "齐师伐鲁，曹刿请见，一鼓作气，再而衰，三而竭，鲁胜齐。",
+   "sources": [
+    {
+     "text": "左传·庄公十年",
+     "quote": "夫战，勇气也。一鼓作气，再而衰，三而竭。"
+    }
+   ],
+   "episodes": [
+    "079"
+   ]
+  },
+  {
+   "id": "ke",
+   "date": {
+    "bce": 681,
+    "text": "鲁庄公十三年"
+   },
+   "title": "柯之盟：曹沫劫齐桓公",
+   "places": [
+    "ke"
+   ],
+   "parties": [],
+   "summary": "齐鲁会于柯，曹沫执匕首劫桓公，求返侵地；桓公许之，管仲劝其守信。",
+   "sources": [
+    {
+     "text": "史记·刺客列传",
+     "quote": "曹沫执匕首劫齐桓公"
+    }
+   ],
+   "episodes": [
+    "079"
+   ]
+  },
+  {
+   "id": "beixing",
+   "date": {
+    "bce": 681,
+    "text": "鲁庄公十三年春"
+   },
+   "title": "北杏之会",
+   "places": [
+    "beixing"
+   ],
+   "parties": [],
+   "summary": "齐桓公会宋、陈、蔡、邾于北杏，以平宋乱，是为会诸侯之始。",
+   "sources": [
+    {
+     "text": "左传·庄公十三年",
+     "quote": "十三年春，会于北杏，以平宋乱。"
+    }
+   ],
+   "episodes": [
+    "080"
+   ]
+  },
+  {
+   "id": "shanrong",
+   "date": {
+    "bce": 663,
+    "text": "鲁庄公三十年至三十一年"
+   },
+   "title": "伐山戎救燕",
+   "places": [
+    "yan",
+    "guzhu"
+   ],
+   "parties": [],
+   "summary": "山戎病燕，齐桓公北伐山戎，至孤竹而还。",
+   "sources": [
+    {
+     "text": "史记·齐太公世家",
+     "quote": "二十三年，山戎伐燕，燕告急於齐。齐桓公救燕，遂伐山戎，至于孤竹而还。"
+    }
+   ],
+   "episodes": [
+    "080"
+   ],
+   "route": [
+    "linzi",
+    "yan",
+    "guzhu"
+   ]
+  },
+  {
+   "id": "jiuxing",
+   "date": {
+    "bce": 659,
+    "month": 6,
+    "text": "鲁僖公元年夏六月"
+   },
+   "title": "救邢存卫",
+   "places": [
+    "xing",
+    "yiyi",
+    "chuqiu"
+   ],
+   "parties": [],
+   "summary": "狄伐邢，齐率诸侯救之，迁邢于夷仪；次年城楚丘以封卫。",
+   "sources": [
+    {
+     "text": "左传·僖公元年",
+     "quote": "夏六月，邢迁于夷仪。"
+    },
+    {
+     "text": "左传·僖公二年",
+     "quote": "诸侯城楚丘而封卫焉。"
+    }
+   ],
+   "episodes": [
+    "080"
+   ]
+  },
+  {
+   "id": "shaoling",
+   "date": {
+    "bce": 656,
+    "text": "鲁僖公四年春至夏"
+   },
+   "title": "召陵之盟",
+   "places": [
+    "cai",
+    "xing_chu",
+    "shaoling"
+   ],
+   "parties": [],
+   "summary": "齐侯以诸侯之师侵蔡，蔡溃，遂伐楚，责包茅不入；楚使屈完如师，次于陉，盟于召陵。",
+   "sources": [
+    {
+     "text": "左传·僖公四年",
+     "quote": "四年春，齐侯以诸侯之师侵蔡。蔡溃，遂伐楚。"
+    },
+    {
+     "text": "左传·僖公四年",
+     "quote": "尔贡包茅不入，王祭不共，无以缩酒，寡人是征。"
+    }
+   ],
+   "episodes": [
+    "081"
+   ],
+   "route": [
+    "linzi",
+    "cai",
+    "xing_chu",
+    "shaoling"
+   ]
+  },
+  {
+   "id": "kuiqiu",
+   "date": {
+    "bce": 651,
+    "season": "夏",
+    "text": "鲁僖公九年夏"
+   },
+   "title": "葵丘之会",
+   "places": [
+    "kuiqiu",
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "齐桓公会诸侯于葵丘，周襄王使宰孔赐胙，桓公下拜受之。",
+   "sources": [
+    {
+     "text": "左传·僖公九年",
+     "quote": "夏，会于葵丘，寻盟，且修好，礼也。"
+    }
+   ],
+   "episodes": [
+    "082"
+   ]
+  },
+  {
+   "id": "huansi",
+   "date": {
+    "bce": 643,
+    "month": 10,
+    "text": "鲁僖公十七年冬十月"
+   },
+   "title": "齐桓公卒，五公子争立",
+   "places": [
+    "linzi"
+   ],
+   "parties": [],
+   "summary": "桓公卒，易牙、竖刁立公子无亏，诸公子相攻，桓公尸在床上六十七日，尸虫出于户。",
+   "sources": [
+    {
+     "text": "史记·齐太公世家",
+     "quote": "桓公尸在床上六十七日，尸虫出于户。"
+    }
+   ],
+   "episodes": [
+    "082"
+   ]
+  },
+  {
+   "id": "lushang",
+   "date": {
+    "bce": 639,
+    "text": "鲁僖公二十一年春"
+   },
+   "title": "鹿上之盟、盂之会",
+   "places": [
+    "lu_song",
+    "yu_song"
+   ],
+   "parties": [],
+   "summary": "宋襄公欲合诸侯，为鹿上之盟；秋会于盂，楚执宋公以伐宋。",
+   "sources": [
+    {
+     "text": "左传·僖公二十一年",
+     "quote": "楚执宋公以伐宋。"
+    }
+   ],
+   "episodes": [
+    "083"
+   ]
+  },
+  {
+   "id": "hong",
+   "date": {
+    "bce": 638,
+    "month": 11,
+    "text": "鲁僖公二十二年冬十一月"
+   },
+   "title": "泓之战",
+   "places": [
+    "hong",
+    "song"
+   ],
+   "parties": [],
+   "summary": "宋公及楚人战于泓，宋襄公不鼓不成列，宋师败绩，公伤股。",
+   "sources": [
+    {
+     "text": "左传·僖公二十二年",
+     "quote": "君子不重伤，不禽二毛。"
+    }
+   ],
+   "episodes": [
+    "083"
+   ]
+  }
+ ]
+}

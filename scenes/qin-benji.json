@@ -1,0 +1,80 @@
+{
+ "id": "qin-benji",
+ "title": "秦本纪：从西垂到函谷",
+ "short": "秦本纪",
+ "description": "秦人从陇山以西的西垂起家，一路东迁：秦邑、汧渭之会、平阳、雍、栎阳、咸阳。按叙述顺序走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   109.0,
+   34.5
+  ],
+  "zoom": 6
+ },
+ "places": "data/places/qin-benji.geojson",
+ "events": "data/events/qin-benji.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "041",
+   "title": "女脩到非子·吞了鸟蛋的家族，怎么成了周王的马夫"
+  },
+  {
+   "no": "042",
+   "title": "秦仲、庄公、襄公·用命换来的诸侯"
+  },
+  {
+   "no": "043",
+   "title": "文公到德公·从陇山下来，第一件事是修史"
+  },
+  {
+   "no": "044",
+   "title": "穆公（上）·五张羊皮和三个晋君"
+  },
+  {
+   "no": "045",
+   "title": "穆公（下）·崤山的白骨和霸西戎"
+  },
+  {
+   "no": "046",
+   "title": "《黄鸟》与秦公一号大墓·人殉为什么在秦停不下来"
+  },
+  {
+   "no": "047",
+   "title": "康公到出子·失去的两百年"
+  },
+  {
+   "no": "048",
+   "title": "献公、孝公·商鞅之前的变法"
+  },
+  {
+   "no": "049",
+   "title": "地下的秦律·商鞅以后，一个秦人怎么过日子"
+  },
+  {
+   "no": "050",
+   "title": "惠文王、武王·从\"君\"到\"王\""
+  },
+  {
+   "no": "051",
+   "title": "昭襄王（上）·宣太后、魏冉和白起"
+  },
+  {
+   "no": "052",
+   "title": "昭襄王（下）到庄襄王·长平和周亡"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "秦本纪"
+  ]
+ }
+}

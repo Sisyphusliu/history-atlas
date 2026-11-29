@@ -1,0 +1,506 @@
+{
+ "note": "事件。日期为原书纪年折算的公元前年份，月份不换算。",
+ "events": [
+  {
+   "id": "sheng",
+   "date": {
+    "bce": 551,
+    "text": "鲁襄公二十二年（《孔子世家》）；《公羊》《穀梁》作二十一年"
+   },
+   "title": "孔子生",
+   "places": [
+    "zou",
+    "fangshan"
+   ],
+   "parties": [],
+   "summary": "叔梁纥与颜氏女野合而生孔子，祷于尼丘；孔子生而父死，葬于防山。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "纥与颜氏女野合而生孔子，祷於尼丘得孔子。"
+    },
+    {
+     "text": "史记·孔子世家",
+     "quote": "丘生而叔梁纥死，葬於防山。"
+    }
+   ],
+   "episodes": [
+    "145"
+   ]
+  },
+  {
+   "id": "wenli",
+   "date": {
+    "bce": 518,
+    "text": "年代不确（《孔子世家》系于南宫敬叔请适周之后）",
+    "approx": true
+   },
+   "title": "适周问礼于老子",
+   "places": [
+    "luoyi"
+   ],
+   "parties": [],
+   "summary": "鲁君与之一乘车、两马、一竖子，适周问礼，盖见老子云。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "鲁君与之一乘车，两马，一竖子俱，適周问礼，盖见老子云。"
+    }
+   ],
+   "episodes": [
+    "147"
+   ],
+   "route": [
+    "qufu",
+    "luoyi"
+   ]
+  },
+  {
+   "id": "zhaogong",
+   "date": {
+    "bce": 517,
+    "text": "鲁昭公二十五年"
+   },
+   "title": "三桓攻昭公，昭公奔齐",
+   "places": [
+    "qufu",
+    "linzi",
+    "qianhou"
+   ],
+   "parties": [],
+   "summary": "季平子与郈昭伯以斗鸡得罪昭公，三家共攻昭公，昭公师败奔齐，后居乾侯，客死。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "昭公师败，奔於齐，齐处昭公乾侯。"
+    }
+   ],
+   "episodes": [
+    "146"
+   ],
+   "route": [
+    "qufu",
+    "linzi",
+    "qianhou"
+   ]
+  },
+  {
+   "id": "yanghu",
+   "date": {
+    "bce": 502,
+    "text": "鲁定公八年"
+   },
+   "title": "阳虎之乱",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "阳虎以家臣执季氏之政，欲去三桓，事败奔齐、奔晋。孔子少时尝为阳虎所绌。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "阳虎绌曰：“季氏飨士，非敢飨子也。"
+    },
+    {
+     "text": "左传·定公八年",
+     "quote": "阳虎入于讙、阳关以叛。"
+    }
+   ],
+   "episodes": [
+    "148"
+   ]
+  },
+  {
+   "id": "jiagu",
+   "date": {
+    "bce": 500,
+    "season": "夏",
+    "text": "鲁定公十年夏"
+   },
+   "title": "夹谷之会",
+   "places": [
+    "jiagu"
+   ],
+   "parties": [],
+   "summary": "孔子相定公会齐景公于夹谷，以礼斥莱人之兵，齐归郓、讙、龟阴之田。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "乃使使告鲁为好会，会於夹谷。"
+    }
+   ],
+   "episodes": [
+    "149"
+   ]
+  },
+  {
+   "id": "duo",
+   "date": {
+    "bce": 498,
+    "text": "鲁定公十二年"
+   },
+   "title": "堕三都",
+   "places": [
+    "hou",
+    "bi",
+    "cheng"
+   ],
+   "parties": [],
+   "summary": "仲由为季氏宰，将堕三都；叔孙氏堕郈，季氏将堕费，公山不狃以费人袭鲁；孟氏不肯堕成，围之弗克。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "仲由为季氏宰，将堕三都，于是叔孙氏堕郈。"
+    }
+   ],
+   "episodes": [
+    "149"
+   ]
+  },
+  {
+   "id": "qulu",
+   "date": {
+    "bce": 497,
+    "text": "鲁定公十三年（约）",
+    "approx": true
+   },
+   "title": "去鲁适卫",
+   "places": [
+    "qufu",
+    "diqiu"
+   ],
+   "parties": [],
+   "summary": "齐人归女乐，季桓子受之，三日不听政，孔子遂行，适卫。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "月馀，反乎卫，主蘧伯玉家。"
+    }
+   ],
+   "episodes": [
+    "150"
+   ],
+   "route": [
+    "qufu",
+    "diqiu"
+   ]
+  },
+  {
+   "id": "kuang",
+   "date": {
+    "bce": 496,
+    "text": "约前496年",
+    "approx": true
+   },
+   "title": "匡人围孔子",
+   "places": [
+    "kuang",
+    "pu"
+   ],
+   "parties": [],
+   "summary": "将适陈，过匡，匡人以为阳虎，拘焉五日；去即过蒲。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "”匡人闻之，以为鲁之阳虎。"
+    },
+    {
+     "text": "史记·孔子世家",
+     "quote": "去即过蒲。"
+    }
+   ],
+   "episodes": [
+    "150",
+    "151"
+   ],
+   "route": [
+    "diqiu",
+    "kuang",
+    "pu"
+   ]
+  },
+  {
+   "id": "nanzi",
+   "date": {
+    "bce": 495,
+    "text": "约前495年",
+    "approx": true
+   },
+   "title": "子见南子",
+   "places": [
+    "diqiu"
+   ],
+   "parties": [],
+   "summary": "卫灵公夫人南子使人请见，孔子不得已而见之；子路不说，孔子矢之曰天厌之。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "灵公夫人有南子者，使人谓孔子曰：“四方之君子不辱欲与寡君为兄弟者，必见寡小君。"
+    }
+   ],
+   "episodes": [
+    "150"
+   ],
+   "route": [
+    "pu",
+    "diqiu"
+   ]
+  },
+  {
+   "id": "song",
+   "date": {
+    "bce": 492,
+    "text": "约前492年",
+    "approx": true
+   },
+   "title": "过曹适宋：桓魋拔树",
+   "places": [
+    "cao",
+    "song"
+   ],
+   "parties": [],
+   "summary": "去卫过曹，适宋，与弟子习礼大树下，宋司马桓魋欲杀孔子，拔其树。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "孔子去曹適宋，与弟子习礼大树下。"
+    },
+    {
+     "text": "史记·孔子世家",
+     "quote": "宋司马桓魋欲杀孔子，拔其树。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "diqiu",
+    "cao",
+    "song"
+   ]
+  },
+  {
+   "id": "zheng",
+   "date": {
+    "bce": 492,
+    "text": "约前492年",
+    "approx": true
+   },
+   "title": "适郑：丧家之狗",
+   "places": [
+    "xinzheng"
+   ],
+   "parties": [],
+   "summary": "孔子适郑，与弟子相失，独立郭东门，郑人谓子贡累累若丧家之狗。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "孔子適郑，与弟子相失，孔子独立郭东门。"
+    },
+    {
+     "text": "史记·孔子世家",
+     "quote": "累累若丧家之狗。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "song",
+    "xinzheng"
+   ]
+  },
+  {
+   "id": "chen",
+   "date": {
+    "bce": 492,
+    "text": "约前492年",
+    "approx": true
+   },
+   "title": "至陈",
+   "places": [
+    "chen"
+   ],
+   "parties": [],
+   "summary": "孔子遂至陈，主于司城贞子家，居陈三岁。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "孔子遂至陈，主於司城贞子家。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "xinzheng",
+    "chen"
+   ]
+  },
+  {
+   "id": "caiye",
+   "date": {
+    "bce": 490,
+    "text": "约前490—前489年",
+    "approx": true
+   },
+   "title": "迁蔡，如叶",
+   "places": [
+    "cai",
+    "ye"
+   ],
+   "parties": [],
+   "summary": "孔子自陈迁于蔡；明年，自蔡如叶，叶公问政。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "冉求既去，明年，孔子自陈迁于蔡。"
+    },
+    {
+     "text": "史记·孔子世家",
+     "quote": "明年，孔子自蔡如叶。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "chen",
+    "cai",
+    "ye"
+   ]
+  },
+  {
+   "id": "e",
+   "date": {
+    "bce": 489,
+    "text": "鲁哀公六年（约）",
+    "approx": true
+   },
+   "title": "陈蔡之厄",
+   "places": [
+    "chencai",
+    "chengfu"
+   ],
+   "parties": [],
+   "summary": "楚使人聘孔子，陈蔡大夫恐其用于楚，相与发徒役围孔子于野，绝粮；楚昭王兴师迎之。时楚救陈，军于城父。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "於是乃相与发徒役围孔子於野。"
+    },
+    {
+     "text": "左传·哀公六年",
+     "quote": "楚救陈，军于城父。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "ye",
+    "chencai",
+    "chen"
+   ]
+  },
+  {
+   "id": "guilu",
+   "date": {
+    "bce": 484,
+    "text": "鲁哀公十一年"
+   },
+   "title": "归鲁",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "季康子以币迎孔子，孔子归鲁，周游凡十四年。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "会季康子逐公华、公宾、公林，以币迎孔子，孔子归鲁。"
+    }
+   ],
+   "episodes": [
+    "151"
+   ],
+   "route": [
+    "chen",
+    "diqiu",
+    "qufu"
+   ]
+  },
+  {
+   "id": "huolin",
+   "date": {
+    "bce": 481,
+    "text": "鲁哀公十四年春"
+   },
+   "title": "西狩获麟",
+   "places": [
+    "daye"
+   ],
+   "parties": [],
+   "summary": "鲁西狩于大野，叔孙氏之车子鉏商获麟；《春秋》绝笔于此。",
+   "sources": [
+    {
+     "text": "左传·哀公十四年",
+     "quote": "十四年春，西狩于大野，叔孙氏之车子鉏商获麟，以为不祥，以赐虞人。"
+    }
+   ],
+   "episodes": [
+    "153"
+   ]
+  },
+  {
+   "id": "zilu",
+   "date": {
+    "bce": 480,
+    "text": "鲁哀公十五年"
+   },
+   "title": "子路死于卫",
+   "places": [
+    "diqiu"
+   ],
+   "parties": [],
+   "summary": "卫蒯聩入国，子路为孔悝邑宰，入救，被击断缨，曰君子死冠不免，结缨而死。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "明岁，子路死於卫。"
+    },
+    {
+     "text": "左传·哀公十五年",
+     "quote": "结缨而死。"
+    }
+   ],
+   "episodes": [
+    "152"
+   ]
+  },
+  {
+   "id": "zu",
+   "date": {
+    "bce": 479,
+    "month": 4,
+    "text": "鲁哀公十六年四月己丑"
+   },
+   "title": "孔子卒",
+   "places": [
+    "qufu"
+   ],
+   "parties": [],
+   "summary": "孔子年七十三，卒，葬鲁城北泗上。",
+   "sources": [
+    {
+     "text": "史记·孔子世家",
+     "quote": "孔子年七十三，以鲁哀公十六年四月己丑卒。"
+    }
+   ],
+   "episodes": [
+    "152",
+    "154"
+   ]
+  }
+ ]
+}
