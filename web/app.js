@@ -204,7 +204,17 @@
   const epTitles = Object.fromEntries((scene.episodes || []).map((e) => [e.no, e.title]));
   const eps = [...new Set(evs.flatMap((e) => e.episodes || []))].sort();
   epSel.innerHTML = `<option value="">按节目跳转…</option>` + eps.map((n) => `<option value="${n}">第${+n}期　${epTitles[n] || ""}</option>`).join("");
-  const gotoEp = (n) => { const k = evs.findIndex((e) => (e.episodes || []).includes(n)); if (k >= 0) { setI(MODE === "sequence" ? k : iAt(evs[k].t), k); fly(evs[k]); } };
+  // 按期跳转：时间轴停在本期第一个事件，视野框住本期所有事件涉及的地点（不只第一个事件）
+  const gotoEp = (n, initial) => {
+    const k = evs.findIndex((e) => (e.episodes || []).includes(n));
+    if (k < 0) return;
+    setI(MODE === "sequence" ? k : iAt(evs[k].t), k);
+    const ids = [...new Set(evs.filter((e) => (e.episodes || []).includes(n)).flatMap((e) => e.places))];
+    const pts = ids.filter((id) => placeById[id]).map((id) => { const c = placeById[id].geometry.coordinates; return [c[1], c[0]]; });
+    if (!pts.length) return fly(evs[k]);
+    const b = L.latLngBounds(pts).pad(pts.length > 1 ? 0.15 : 0.4);
+    if (initial) map.fitBounds(b, { maxZoom: 8 }); else map.flyToBounds(b, { maxZoom: 8, duration: 0.8 });
+  };
   epSel.onchange = () => { if (epSel.value) gotoEp(epSel.value); };
 
   // ---------- 事件列表 ----------
@@ -303,7 +313,7 @@
     info.querySelector(".x").onclick = () => (info.hidden = true);
   }
 
-  if (epParam && eps.includes(epParam)) gotoEp(epParam);
+  if (epParam && eps.includes(epParam)) gotoEp(epParam, true);
   else setI(params.has("t") ? +params.get("t") : 0);
 })().catch((err) => {
   document.body.insertAdjacentHTML("beforeend", `<pre style="position:fixed;top:8px;left:8px;background:#fff;padding:8px">加载失败：${err.message}</pre>`);
