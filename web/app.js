@@ -1,4 +1,4 @@
-/* 史记地图：场景播放器（无构建步骤，直接在浏览器运行）
+/* 历史地图（history-atlas）：场景播放器（无构建步骤，直接在浏览器运行）
  * 读取 scenes/<id>.json → 地名、政权、归属、事件、底图，
  * 按时间轴计算每个地点的归属，并显示当前事件。
  */
@@ -68,7 +68,7 @@
 
   const map = L.map("map", { zoomSnap: 0.25, attributionControl: true })
     .setView([scene.view.center[1], scene.view.center[0]], scene.view.zoom);
-  map.attributionControl.setPrefix("").addAttribution("Natural Earth · 史记地图");
+  map.attributionControl.setPrefix("").addAttribution("Natural Earth · history-atlas");
   const [coast, rivers, lakes] = await Promise.all(scene.basemap.map(getJSON));
   L.geoJSON(lakes, { style: { color: "#9db8c6", weight: 0.8, fillColor: "#cfe0e8", fillOpacity: 1 }, interactive: false }).addTo(map);
   L.geoJSON(rivers, { style: { color: "#8fb3c9", weight: 1.6 }, interactive: false }).addTo(map);
@@ -94,8 +94,8 @@
     // 浅黑普通字体；古地名用黑粗体（见 style.css .lbl），两者一眼可分。
     const lbl = probe.labelRules.filter((r) => r.dataLayer === "water"); // 底图只留水体名；城市名用 modern-cities.geojson 自己画
     return [
-      protomapsL.leafletLayer({ url: PM_URL, paintRules: paint, labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: 9, attribution: "今地对照：" + PM_ATTR }),
-      protomapsL.leafletLayer({ url: PM_URL, paintRules: [], labelRules: lbl, maxDataZoom: 9, pane: "modernLabels", attribution: "" }),
+      protomapsL.leafletLayer({ url: PM_URL, paintRules: paint, labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: 8, attribution: "今地对照：" + PM_ATTR }),
+      protomapsL.leafletLayer({ url: PM_URL, paintRules: [], labelRules: lbl, maxDataZoom: 8, pane: "modernLabels", attribution: "" }),
     ];
   };
   // 现代城市：地级以上市（basemap/modern-cities.geojson，ODbL），浅黑普通字体，任何缩放都显示

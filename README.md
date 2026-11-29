@@ -1,6 +1,8 @@
-# 史记地图（shiji-atlas）
+# 历史地图（history-atlas）
 
-为《史记》各篇配动态历史地图。**地名和事件分开存**：地名库变化慢，城邑归属随事件变化快；讲一篇，只需补事件、写一个场景。
+为中国历史读物配动态历史地图，从《史记》开始，以后不限于《史记》。在线版：<https://sisyphusliu.github.io/history-atlas/>
+
+**地名和事件分开存**：地名库变化慢，城邑归属随事件变化快；讲一篇，只需补事件、写一个场景。
 
 当前样例：**吴楚之争，前529年吴灭州来至前506年吴入郢**（《左传》昭公十三年至定公四年）。
 
@@ -9,7 +11,6 @@
 纯静态网页，不需要构建：
 
 ```bash
-tools/build_modern.sh        # 第一次运行：生成今地底图 basemap/modern.pmtiles（约 41 MB，需 pmtiles 工具）
 python3 tools/serve.py       # 本地预览（支持按字节范围读取；python -m http.server 不支持，今地底图会加载失败）
 ```
 
@@ -49,7 +50,7 @@ index.html, web/ 前端（Leaflet）
 - **本项目自制数据**（`data/`、`scenes/`）：CC BY-SA 4.0，见 [LICENSE-DATA](LICENSE-DATA)。
 - **底图**：[Natural Earth](https://www.naturalearthdata.com/) v5.1.2，公有领域。
 - **今地对照层**（右上角切换，只作显示，不从中提取任何数据进入本项目）：
-  - 简洁（默认推荐）：自托管 Protomaps 底图 `basemap/modern.pmtiles`，由 `tools/build_modern.sh` 从 Protomaps 每日构建中截取，只画陆地和水体，地名只留居民点和水体名，不画国界省界和道路。数据 © OpenStreetMap 贡献者（ODbL）。文件较大，不进 git，部署时随网站一起上传。
+  - 简洁（默认推荐）：自托管 Protomaps 底图 `basemap/modern.pmtiles`，由 `tools/build_modern.sh` 从 Protomaps 每日构建中截取，只画陆地和水体，地名只留居民点和水体名，不画国界省界和道路。数据 © OpenStreetMap 贡献者（ODbL）。仓库里放的是 8 级版本（约 14 MB），GitHub Pages 可直接使用；要更细可用 `tools/build_modern.sh` 生成 9 级（约 41 MB）自行部署。
   - 城市名：只显示地级以上的市，不显示省名，浅黑普通字体（古地名为黑粗体）。点位存在 `basemap/modern-cities.geojson`（152 个城市，从 modern.pmtiles 第8级取出），因为 Protomaps 小比例尺会抽稀地名（如第6级没有合肥）。此文件为 ODbL，只作显示。
   - 详细：OpenStreetMap 标准图转灰度，第三方瓦片，只适合少量访问。
   - OSM 数据为 ODbL，与本项目 CC BY-SA 不兼容，所以只显示不抄。网址参数 `&modern=clean|detail`。
@@ -59,6 +60,6 @@ index.html, web/ 前端（Leaflet）
 ## 路线
 
 1. 地名库与 Linked Places Format 对齐，以后可提交 World Historical Gazetteer。
-2. 补《史记》各篇场景（下一个：秦楚之际，用《秦楚之际月表》按月驱动）。
+2. 补各篇场景（下一个：秦楚之际，用《秦楚之际月表》按月驱动）。
 3. 古河道、古湖泊层；人物行迹层。
 4. 由归属点推算大致疆域。
