@@ -1,0 +1,1325 @@
+{
+ "type": "FeatureCollection",
+ "name": "春秋江淮汉水地名（吴楚战争样例）",
+ "note": "坐标为今地近似，经纬度为 WGS84。certainty: good=今地明确；approx=大致位置；disputed=有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "ying",
+   "properties": {
+    "title": "郢",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "郢"
+     }
+    ],
+    "modern": "今湖北荆州纪南城（春秋郢都所在有争议）",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "通行说法以纪南城为楚郢都；春秋晚期郢都一说在今宜城楚皇城、一说在当阳季家湖古城，待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "楚皇城（今湖北宜城）",
+      "coordinates": [
+       112.31,
+       31.62
+      ]
+     },
+     {
+      "label": "季家湖古城（今湖北当阳）",
+      "coordinates": [
+       111.95,
+       30.62
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.19,
+     30.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sui",
+   "properties": {
+    "title": "随",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "随"
+     }
+    ],
+    "modern": "今湖北随州",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "杜预注；曾随一国说（随州曾侯墓群）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.37,
+     31.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yun",
+   "properties": {
+    "title": "郧",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "郧"
+     }
+    ],
+    "modern": "今湖北安陆一带",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "杜预注（郧，今江夏云杜县东南有郧城）；具体地望待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.69,
+     31.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tang",
+   "properties": {
+    "title": "唐",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "唐"
+     }
+    ],
+    "modern": "今湖北随州西北（唐县镇）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "通行说法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.05,
+     31.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cai",
+   "properties": {
+    "title": "蔡",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "蔡"
+     }
+    ],
+    "modern": "今河南新蔡",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "蔡平侯迁新蔡（前529年以后）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.98,
+     32.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ju_cai",
+   "properties": {
+    "title": "郹",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "郹"
+     }
+    ],
+    "modern": "今河南新蔡附近",
+    "certainty": "approx",
+    "uncertainty_km": 40,
+    "basis": "《左传》昭公十九年、二十三年；太子建之母所居；地望待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     32.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shen_state",
+   "properties": {
+    "title": "沈",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "沈"
+     }
+    ],
+    "modern": "今安徽临泉",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "通行说法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.26,
+     33.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hu",
+   "properties": {
+    "title": "胡",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "胡"
+     }
+    ],
+    "modern": "今安徽阜阳",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "通行说法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.82,
+     32.89
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dun",
+   "properties": {
+    "title": "顿",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "顿"
+     }
+    ],
+    "modern": "今河南项城、商水一带",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "通行说法，待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.75,
+     33.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen",
+   "properties": {
+    "title": "陈",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "陈"
+     }
+    ],
+    "modern": "今河南淮阳",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhaoling",
+   "properties": {
+    "title": "召陵",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "召陵"
+     }
+    ],
+    "modern": "今河南漯河东",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.15,
+     33.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shen_chu",
+   "properties": {
+    "title": "申",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "申"
+     }
+    ],
+    "modern": "今河南南阳",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "楚之申县",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.53,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xi",
+   "properties": {
+    "title": "息",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "息"
+     }
+    ],
+    "modern": "今河南息县",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "楚之息县",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.73,
+     32.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yang",
+   "properties": {
+    "title": "养",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "养"
+     }
+    ],
+    "modern": "今河南沈丘东",
+    "certainty": "approx",
+    "uncertainty_km": 40,
+    "basis": "《左传》昭公三十年：楚使吴公子掩余、烛庸居养；地望待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.15,
+     33.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhoulai",
+   "properties": {
+    "title": "州来",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "州来"
+     }
+    ],
+    "modern": "今安徽凤台",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "通行说法；前493年蔡迁于此，称下蔡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.72,
+     32.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhongli",
+   "properties": {
+    "title": "钟离",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "钟离"
+     }
+    ],
+    "modern": "今安徽凤阳东北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "通行说法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.68,
+     32.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chao",
+   "properties": {
+    "title": "巢",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "巢"
+     }
+    ],
+    "modern": "今安徽巢湖市东北",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "古巢国；地望诸说不一，待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.87,
+     31.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qian_old",
+   "properties": {
+    "title": "潜",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "潜"
+     }
+    ],
+    "modern": "今安徽霍山东北",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "前511年楚迁潜于南冈；旧址地望待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "valid": {
+     "to": {
+      "bce": 511,
+      "season": "秋",
+      "calendar": "鲁历（周正）"
+     },
+     "to_event": "511-qianliu"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.36,
+     31.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nangang",
+   "properties": {
+    "title": "南冈",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "南冈"
+     },
+     {
+      "toponym": "潜",
+      "when": {
+       "from": {
+        "bce": 511,
+        "season": "秋",
+        "calendar": "鲁历（周正）"
+       },
+       "from_event": "511-qianliu"
+      }
+     }
+    ],
+    "modern": "今安徽霍山北一带（待核）",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《左传》昭公三十一年：楚师迁潜于南冈",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.33,
+     31.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "liu",
+   "properties": {
+    "title": "六",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "六"
+     }
+    ],
+    "modern": "今安徽六安北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.49,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shujiu",
+   "properties": {
+    "title": "舒鸠",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "舒鸠"
+     }
+    ],
+    "modern": "今安徽舒城",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "舒鸠本为国，前548年为楚所灭",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.95,
+     31.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tong",
+   "properties": {
+    "title": "桐",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "桐"
+     }
+    ],
+    "modern": "今安徽桐城北",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.95,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yi_chengfu",
+   "properties": {
+    "title": "夷（城父）",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "城父"
+     },
+     {
+      "toponym": "夷"
+     }
+    ],
+    "modern": "今安徽亳州东南城父镇",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "杜注以夷即城父；前512年楚城夷以处徐子；另一说城父在今河南襄城，见候选",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "城父（杜注一说，今河南襄城西）",
+      "coordinates": [
+       113.45,
+       33.88
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.05,
+     33.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ganxi",
+   "properties": {
+    "title": "乾溪",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "乾溪"
+     }
+    ],
+    "modern": "今安徽亳州东南",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "楚灵王驻军处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     33.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xu",
+   "properties": {
+    "title": "徐",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "徐"
+     }
+    ],
+    "modern": "今江苏泗洪南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.33,
+     33.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhongwu",
+   "properties": {
+    "title": "钟吾",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "钟吾"
+     }
+    ],
+    "modern": "今江苏宿迁",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.28,
+     33.96
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xian",
+   "properties": {
+    "title": "弦",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "弦"
+     }
+    ],
+    "modern": "今河南息县、潢川一带（待核）",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "弦本为国，前655年为楚所灭",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     32.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jifu",
+   "properties": {
+    "title": "鸡父",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "鸡父"
+     }
+    ],
+    "modern": "今河南固始东南",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "杜预注",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.75,
+     32.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "huairui",
+   "properties": {
+    "title": "淮汭",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "淮汭"
+     }
+    ],
+    "modern": "淮水弯曲处，一说今河南潢川、淮滨一带",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《左传》定公四年：舍舟于淮汭",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4,
+     32.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yuzhang",
+   "properties": {
+    "title": "豫章",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "豫章"
+     }
+    ],
+    "modern": "春秋豫章不是后来的豫章郡；大致在淮水以南、汉水以东、大别山两侧",
+    "certainty": "disputed",
+    "uncertainty_km": 150,
+    "basis": "杜注\"汉东江北地名\"；《左传》昭公十三年、二十四年、三十一年、定公二年、四年都有豫章，所指未必同一处",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sanguan",
+   "properties": {
+    "title": "大隧、直辕、冥厄",
+    "types": [
+     "关隘"
+    ],
+    "names": [
+     {
+      "toponym": "大隧、直辕、冥厄"
+     }
+    ],
+    "modern": "今河南信阳南，后世所谓义阳三关（九里关、武胜关、平靖关）",
+    "certainty": "approx",
+    "uncertainty_km": 25,
+    "basis": "《左传》定公四年左司马戌之谋",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "boju",
+   "properties": {
+    "title": "柏举",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "柏举"
+     }
+    ],
+    "modern": "一说今湖北麻城东北",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "地望有争议，待核",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.15,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qingfa",
+   "properties": {
+    "title": "清发",
+    "types": [
+     "水"
+    ],
+    "names": [
+     {
+      "toponym": "清发"
+     }
+    ],
+    "modern": "清发水，一般认为即今涢水（安陆一带）",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.55,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yongshi",
+   "properties": {
+    "title": "雍澨",
+    "types": [
+     "水"
+    ],
+    "names": [
+     {
+      "toponym": "雍澨"
+     }
+    ],
+    "modern": "今湖北京山西南",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "杜预注",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.0,
+     30.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yunzhong",
+   "properties": {
+    "title": "云中（云梦）",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "云中（云梦）"
+     }
+    ],
+    "modern": "云梦泽中，大致在今江汉平原",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "楚昭王\"涉睢，济江，入于云中\"",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.3,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "changan",
+   "properties": {
+    "title": "长岸",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "长岸"
+     }
+    ],
+    "modern": "今安徽当涂西南长江边",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.42,
+     31.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tang_wu",
+   "properties": {
+    "title": "棠",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "棠"
+     }
+    ],
+    "modern": "今江苏南京六合",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "伍尚为棠君",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.84,
+     32.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhaoguan",
+   "properties": {
+    "title": "昭关",
+    "types": [
+     "关隘"
+    ],
+    "names": [
+     {
+      "toponym": "昭关"
+     }
+    ],
+    "modern": "今安徽含山北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "见《史记·伍子胥列传》，《左传》不载",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.1,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wu",
+   "properties": {
+    "title": "吴",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "吴"
+     }
+    ],
+    "modern": "今江苏苏州（阖闾所筑大城）",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "吴都所在有争议：一说阖闾以前在今无锡梅里，见候选",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "梅里（今江苏无锡东南）",
+      "coordinates": [
+       120.43,
+       31.5
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.62,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yue",
+   "properties": {
+    "title": "越（会稽）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "越（会稽）"
+     }
+    ],
+    "modern": "今浙江绍兴",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.58,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "song",
+   "properties": {
+    "title": "宋",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "宋"
+     }
+    ],
+    "modern": "今河南商丘",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zheng",
+   "properties": {
+    "title": "郑",
+    "types": [
+     "国都"
+    ],
+    "names": [
+     {
+      "toponym": "郑"
+     }
+    ],
+    "modern": "今河南新郑",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74,
+     34.39
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "note": "春秋晚期江淮相关政权。color 只是显示用。",
+ "polities": [
+  {
+   "id": "chu",
+   "name": "楚",
+   "color": "#b5403a"
+  },
+  {
+   "id": "wu",
+   "name": "吴",
+   "color": "#2f6f9f"
+  },
+  {
+   "id": "yue",
+   "name": "越",
+   "color": "#2e8b6e"
+  },
+  {
+   "id": "cai",
+   "name": "蔡",
+   "color": "#c98b2b"
+  },
+  {
+   "id": "tang",
+   "name": "唐",
+   "color": "#8a6bb0"
+  },
+  {
+   "id": "sui",
+   "name": "随",
+   "color": "#a0785a"
+  },
+  {
+   "id": "chen",
+   "name": "陈",
+   "color": "#7b8b3a"
+  },
+  {
+   "id": "hu",
+   "name": "胡",
+   "color": "#9a9a9a"
+  },
+  {
+   "id": "shen",
+   "name": "沈",
+   "color": "#9a9a9a"
+  },
+  {
+   "id": "dun",
+   "name": "顿",
+   "color": "#9a9a9a"
+  },
+  {
+   "id": "xu_state",
+   "name": "徐",
+   "color": "#6f8f9f"
+  },
+  {
+   "id": "zhongwu",
+   "name": "钟吾",
+   "color": "#6f8f9f"
+  },
+  {
+   "id": "song",
+   "name": "宋",
+   "color": "#777777"
+  },
+  {
+   "id": "zheng",
+   "name": "郑",
+   "color": "#777777"
+  }
+ ]
+}

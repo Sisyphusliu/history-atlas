@@ -1,0 +1,727 @@
+{
+ "note": "事件。date 用鲁历（周正）月份与干支日，月份不换算成夏历。route 是地名 id 的顺序，只表示经过，不表示真实路线。",
+ "events": [
+  {
+   "id": "529-lingwang",
+   "date": {
+    "bce": 529,
+    "month": 5,
+    "day": "癸亥",
+    "text": "昭公十三年夏五月癸亥",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "楚灵王死，平王即位",
+   "places": [
+    "ganxi"
+   ],
+   "parties": [
+    "chu"
+   ],
+   "summary": "灵王在乾溪，国内公子比、弃疾作乱，众叛亲离，灵王自缢于芋尹申亥氏。弃疾即位，为楚平王。",
+   "sources": [
+    {
+     "text": "左传·昭公十三年",
+     "quote": "夏五月癸亥，王缢于芋尹申亥氏。"
+    }
+   ],
+   "episodes": [
+    "131"
+   ]
+  },
+  {
+   "id": "529-yuzhang",
+   "date": {
+    "bce": 529,
+    "season": "冬",
+    "text": "昭公十三年",
+    "approx": true,
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴败楚师于豫章",
+   "places": [
+    "yuzhang"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "楚师自伐徐回师，吴人在豫章打败他们，俘获五帅。",
+   "sources": [
+    {
+     "text": "左传·昭公十三年",
+     "quote": "楚师还自徐，吴人败诸豫章，获其五帅。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "529-zhoulai",
+   "date": {
+    "bce": 529,
+    "season": "冬",
+    "text": "昭公十三年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴灭州来",
+   "places": [
+    "zhoulai"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "平王初立，令尹子期请伐吴，平王不许，说要先安抚百姓。",
+   "sources": [
+    {
+     "text": "春秋·昭公十三年经；左传",
+     "quote": "吴灭州来。……州来在吴，犹在楚也。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "525-changan",
+   "date": {
+    "bce": 525,
+    "text": "昭公十七年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "长岸之战",
+   "places": [
+    "changan"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "吴伐楚，楚胜，获吴王乘舟余皇；公子光夜袭，夺回余皇。",
+   "sources": [
+    {
+     "text": "左传·昭公十七年",
+     "quote": "战于长岸，子鱼先死，楚师继之，大败吴师，获其乘舟余皇。……吴人大败之，取余皇以归。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "523-chengzhoulai",
+   "date": {
+    "bce": 523,
+    "text": "昭公十九年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "楚城州来",
+   "places": [
+    "zhoulai"
+   ],
+   "parties": [
+    "chu"
+   ],
+   "summary": "楚人在州来筑城，沈尹戌说楚人必败。",
+   "sources": [
+    {
+     "text": "左传·昭公十九年",
+     "quote": "楚人城州来。……今亦如之，而城州来以挑吴，能无败乎？"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "522-wuyuan",
+   "date": {
+    "bce": 522,
+    "text": "昭公二十年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "伍奢、伍尚死，伍员奔吴",
+   "places": [
+    "tang_wu",
+    "wu"
+   ],
+   "parties": [
+    "chu",
+    "wu"
+   ],
+   "summary": "费无极谮太子建，平王召伍奢二子。棠君伍尚归死，伍员奔吴，向吴王僚言伐楚之利。",
+   "sources": [
+    {
+     "text": "左传·昭公二十年",
+     "quote": "棠君尚谓其弟员曰：\"尔适吴，我将归死。\"……员如吴，言伐楚之利于州于。"
+    }
+   ],
+   "episodes": [
+    "132",
+    "133"
+   ],
+   "route": [
+    "tang_wu",
+    "zhaoguan",
+    "wu"
+   ]
+  },
+  {
+   "id": "519-jifu",
+   "date": {
+    "bce": 519,
+    "month": 7,
+    "day": "戊辰",
+    "text": "昭公二十三年秋七月戊辰",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "鸡父之战",
+   "places": [
+    "jifu",
+    "zhoulai",
+    "zhongli"
+   ],
+   "parties": [
+    "wu",
+    "chu",
+    "hu",
+    "shen",
+    "chen",
+    "cai",
+    "dun"
+   ],
+   "summary": "吴伐州来，楚薳越率诸侯之师来救，吴人御于钟离。吴以罪人三千先犯胡、沈、陈，大败七国之师，胡、沈之君死，获陈夏啮。",
+   "sources": [
+    {
+     "text": "春秋·昭公二十三年经；左传",
+     "quote": "戊辰，吴败顿、胡、沈、蔡、陈、许之师于鸡父，胡子髡、沈子逞灭，获陈夏啮。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "519-ju",
+   "date": {
+    "bce": 519,
+    "month": 10,
+    "day": "甲申",
+    "text": "昭公二十三年冬十月甲申",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴太子诸樊入郹",
+   "places": [
+    "ju_cai"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "太子建之母在郹，召吴人，吴太子诸樊入郹，取楚夫人与宝器而归。",
+   "sources": [
+    {
+     "text": "左传·昭公二十三年",
+     "quote": "冬十月甲申，吴大子诸樊入郹，取楚夫人与其宝器以归。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "519-chengying",
+   "date": {
+    "bce": 519,
+    "text": "昭公二十三年",
+    "calendar": "鲁历（周正）",
+    "season": "冬",
+    "approx": true
+   },
+   "title": "囊瓦为令尹，城郢",
+   "places": [
+    "ying"
+   ],
+   "parties": [
+    "chu"
+   ],
+   "summary": "沈尹戌说：子常必亡郢；今吴是惧而城于郢，守已小矣。",
+   "sources": [
+    {
+     "text": "左传·昭公二十三年",
+     "quote": "楚囊瓦为令尹，城郢。沈尹戌曰：\"子常必亡郢！\""
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "518-chao",
+   "date": {
+    "bce": 518,
+    "season": "冬",
+    "text": "昭公二十四年冬",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴灭巢、钟离",
+   "places": [
+    "chao",
+    "zhongli",
+    "yuzhang"
+   ],
+   "parties": [
+    "wu",
+    "chu",
+    "yue"
+   ],
+   "summary": "楚平王以舟师略吴疆，越大夫胥犴劳王于豫章之汭；吴人跟踪楚师，趁边境无备，灭巢及钟离。",
+   "sources": [
+    {
+     "text": "左传·昭公二十四年",
+     "quote": "吴人踵楚，而边人不备，遂灭巢及钟离而还。沈尹戌曰：\"亡郢之始，于此在矣。\""
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "517-guochao",
+   "date": {
+    "bce": 517,
+    "text": "昭公二十五年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "楚重筑巢城",
+   "places": [
+    "chao"
+   ],
+   "parties": [
+    "chu"
+   ],
+   "summary": "楚使熊相禖为巢筑外城。",
+   "sources": [
+    {
+     "text": "左传·昭公二十五年",
+     "quote": "使熊相禖郭巢，季然郭卷。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "515-qian",
+   "date": {
+    "bce": 515,
+    "month": 4,
+    "text": "昭公二十七年夏四月",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴围潜；专诸刺王僚",
+   "places": [
+    "qian_old",
+    "wu"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "吴乘楚丧，使公子掩余、烛庸围潜，楚军救潜，吴师不能退。公子光使专诸刺杀吴王僚，自立为阖闾。掩余奔徐，烛庸奔钟吾。",
+   "sources": [
+    {
+     "text": "左传·昭公二十七年",
+     "quote": "吴子欲因楚丧而伐之，使公子掩余、公子烛庸帅师围潜。……夏四月，吴弑其君僚。"
+    }
+   ],
+   "episodes": [
+    "134"
+   ]
+  },
+  {
+   "id": "512-xu",
+   "date": {
+    "bce": 512,
+    "month": 12,
+    "day": "己卯",
+    "text": "昭公三十年冬十二月己卯",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴灭徐；伍员献三师以肄",
+   "places": [
+    "xu",
+    "zhongwu",
+    "yi_chengfu"
+   ],
+   "parties": [
+    "wu",
+    "chu",
+    "xu_state",
+    "zhongwu"
+   ],
+   "summary": "吴执钟吾子，伐徐，筑堤引水灌城，灭徐。徐子奔楚，楚城夷以处之。阖闾问伐楚，伍员献\"三师以肄\"。",
+   "sources": [
+    {
+     "text": "左传·昭公三十年",
+     "quote": "己卯，灭徐。……楚沈尹戌帅师救徐，弗及，遂城夷，使徐子处之。……若为三师以肄焉……楚于是乎始病。"
+    }
+   ],
+   "episodes": [
+    "134",
+    "135"
+   ]
+  },
+  {
+   "id": "511-qianliu",
+   "date": {
+    "bce": 511,
+    "season": "秋",
+    "text": "昭公三十一年秋",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴侵夷、潜、六，围弦",
+   "places": [
+    "yi_chengfu",
+    "qian_old",
+    "liu",
+    "nangang",
+    "xian",
+    "yuzhang"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "吴侵楚，伐夷，侵潜、六。楚救潜，吴师退；楚迁潜于南冈。吴又围弦，楚救及豫章，吴师退。",
+   "sources": [
+    {
+     "text": "左传·昭公三十一年",
+     "quote": "秋，吴人侵楚，伐夷，侵潜、六。楚沈尹戌帅师救潜，吴师还。楚师迁潜于南冈而还。吴师围弦。……吴师还。"
+    }
+   ],
+   "episodes": [
+    "135"
+   ]
+  },
+  {
+   "id": "510-yue",
+   "date": {
+    "bce": 510,
+    "season": "夏",
+    "text": "昭公三十二年夏",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴伐越",
+   "places": [
+    "yue"
+   ],
+   "parties": [
+    "wu",
+    "yue"
+   ],
+   "summary": "吴始用兵于越。史墨预言：不及四十年，越其有吴乎。",
+   "sources": [
+    {
+     "text": "左传·昭公三十二年",
+     "quote": "夏，吴伐越，始用师于越也。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "507-caitang",
+   "date": {
+    "bce": 507,
+    "text": "定公三年",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "子常拘蔡侯、唐侯",
+   "places": [
+    "ying",
+    "cai",
+    "tang"
+   ],
+   "parties": [
+    "chu",
+    "cai",
+    "tang"
+   ],
+   "summary": "子常因索佩、裘、马不得，拘留蔡昭侯、唐成公三年。二君归，蔡侯投晋，后以子为质于吴。",
+   "sources": [
+    {
+     "text": "左传·定公三年",
+     "quote": "蔡侯归，及汉，执玉而沈，曰：\"余所有济汉而南者，有若大川。\""
+    }
+   ],
+   "episodes": [
+    "135"
+   ]
+  },
+  {
+   "id": "508-yuzhang",
+   "date": {
+    "bce": 508,
+    "month": 10,
+    "text": "定公二年冬十月",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "豫章之战，吴克巢",
+   "places": [
+    "tong",
+    "shujiu",
+    "yuzhang",
+    "chao"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "桐叛楚。吴使舒鸠氏诱楚，楚囊瓦伐吴，师于豫章；吴人见舟于豫章而潜师于巢，冬十月败楚师于豫章，遂围巢，克之。",
+   "sources": [
+    {
+     "text": "左传·定公二年",
+     "quote": "冬十月，吴军楚师于豫章，败之。遂围巢，克之，获楚公子繁。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "506-zhaoling",
+   "date": {
+    "bce": 506,
+    "month": 3,
+    "text": "定公四年三月",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "召陵之会",
+   "places": [
+    "zhaoling"
+   ],
+   "parties": [
+    "cai",
+    "chen",
+    "dun",
+    "hu",
+    "song",
+    "zheng"
+   ],
+   "summary": "刘文公合诸侯于召陵谋伐楚，晋荀寅求货于蔡侯不得，辞蔡侯，伐楚之议不了了之。",
+   "sources": [
+    {
+     "text": "左传·定公四年",
+     "quote": "四年春三月，刘文公合诸侯于召陵，谋伐楚也。"
+    }
+   ],
+   "episodes": [
+    "135"
+   ]
+  },
+  {
+   "id": "506-shen",
+   "date": {
+    "bce": 506,
+    "month": 4,
+    "day": "庚辰",
+    "text": "定公四年夏四月庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "蔡灭沈",
+   "places": [
+    "shen_state",
+    "cai"
+   ],
+   "parties": [
+    "cai",
+    "shen",
+    "chu"
+   ],
+   "summary": "沈人不会于召陵，晋人使蔡伐之。秋，楚为沈故围蔡。",
+   "sources": [
+    {
+     "text": "春秋·定公四年经；左传",
+     "quote": "夏四月庚辰，蔡公孙姓帅师灭沈，以沈子嘉归，杀之。"
+    }
+   ],
+   "episodes": []
+  },
+  {
+   "id": "506-march",
+   "date": {
+    "bce": 506,
+    "season": "冬",
+    "text": "定公四年冬",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴、蔡、唐伐楚",
+   "places": [
+    "huairui",
+    "yuzhang",
+    "sanguan"
+   ],
+   "parties": [
+    "wu",
+    "cai",
+    "tang",
+    "chu"
+   ],
+   "summary": "联军舍舟于淮汭，自豫章与楚夹汉水。左司马戌谋毁吴舟、塞三关，夹击吴军；子常求速战，济汉而陈。",
+   "sources": [
+    {
+     "text": "左传·定公四年",
+     "quote": "冬，蔡侯、吴子、唐侯伐楚。舍舟于淮汭，自豫章与楚夹汉。"
+    }
+   ],
+   "episodes": [
+    "135"
+   ],
+   "route": [
+    "wu",
+    "huairui",
+    "yuzhang",
+    "boju"
+   ]
+  },
+  {
+   "id": "506-boju",
+   "date": {
+    "bce": 506,
+    "month": 11,
+    "day": "庚午",
+    "text": "定公四年冬十一月庚午",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "柏举之战",
+   "places": [
+    "boju"
+   ],
+   "parties": [
+    "wu",
+    "chu",
+    "cai",
+    "tang"
+   ],
+   "summary": "夫概王以其属五千先击子常之卒，楚师乱，吴师大败之。子常奔郑。",
+   "sources": [
+    {
+     "text": "春秋·定公四年经；左传",
+     "quote": "十一月庚午，二师陈于柏举。……子常之卒奔，楚师乱，吴师大败之。"
+    }
+   ],
+   "episodes": [
+    "135"
+   ]
+  },
+  {
+   "id": "506-qingfa",
+   "date": {
+    "bce": 506,
+    "month": 11,
+    "text": "定公四年冬十一月",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "清发、雍澨，五战及郢",
+   "places": [
+    "qingfa",
+    "yongshi"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "吴追楚师，半济而击于清发；楚人为食，吴人及之，又败之于雍澨。五战及郢。",
+   "sources": [
+    {
+     "text": "左传·定公四年",
+     "quote": "吴从楚师，及清发……半济而后可击也。……食而从之，败诸雍澨，五战及郢。"
+    }
+   ],
+   "episodes": [
+    "135"
+   ],
+   "route": [
+    "boju",
+    "qingfa",
+    "yongshi",
+    "ying"
+   ]
+  },
+  {
+   "id": "506-shenyinxu",
+   "date": {
+    "bce": 506,
+    "month": 11,
+    "text": "定公四年冬十一月",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "左司马沈尹戌战死",
+   "places": [
+    "xi",
+    "yongshi"
+   ],
+   "parties": [
+    "chu",
+    "wu"
+   ],
+   "summary": "沈尹戌至息而还，败吴师于雍澨，三战皆伤，令吴句卑取其首而归。",
+   "sources": [
+    {
+     "text": "左传·定公四年",
+     "quote": "左司马戌及息而还，败吴师于雍澨，伤。……三战皆伤，曰：\"吾不用也已。\""
+    }
+   ],
+   "episodes": [
+    "135"
+   ]
+  },
+  {
+   "id": "506-flight",
+   "date": {
+    "bce": 506,
+    "month": 11,
+    "day": "己卯",
+    "text": "定公四年冬十一月己卯",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "楚昭王出奔",
+   "places": [
+    "ying",
+    "yunzhong",
+    "yun",
+    "sui"
+   ],
+   "parties": [
+    "chu",
+    "sui",
+    "wu"
+   ],
+   "summary": "昭王携妹季芈出郢，涉睢、济江，入于云中，遇盗中肩；奔郧，郧公辛之弟怀欲弑王；斗辛、斗巢以王奔随，随人不予吴。",
+   "sources": [
+    {
+     "text": "左传·定公四年",
+     "quote": "己卯，楚子取其妹季芈畀我以出，涉睢。……楚子涉雎，济江，入于云中。……王奔郧……斗辛与其弟巢以王奔随。"
+    }
+   ],
+   "episodes": [
+    "136"
+   ],
+   "route": [
+    "ying",
+    "yunzhong",
+    "yun",
+    "sui"
+   ]
+  },
+  {
+   "id": "506-ying",
+   "date": {
+    "bce": 506,
+    "month": 11,
+    "day": "庚辰",
+    "text": "定公四年冬十一月庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "title": "吴入郢",
+   "places": [
+    "ying"
+   ],
+   "parties": [
+    "wu",
+    "chu"
+   ],
+   "summary": "吴入郢，以班处宫；子山处令尹之宫，夫概王欲攻之。",
+   "sources": [
+    {
+     "text": "春秋·定公四年经；左传",
+     "quote": "庚辰，吴入郢，以班处宫。"
+    }
+   ],
+   "episodes": [
+    "136"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+:root {
+  --paper: #f4efe3;
+  --ink: #2b2a26;
+  --muted: #6d675c;
+  --line: #d8cfbd;
+  --accent: #b5403a;
+  --panel: #fbf8f1;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink);
+  font-family: "Noto Serif SC", "Songti SC", "PingFang SC", serif; }
+#map { position: absolute; inset: 0 380px 0 0; }
+#panel { position: absolute; top: 0; right: 0; bottom: 0; width: 380px; overflow-y: auto;
+  background: var(--panel); border-left: 1px solid var(--line); padding: 16px 18px; }
+h1 { font-size: 19px; margin: 0 0 6px; }
+#scene-desc { margin: 0 0 12px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+#timebox { position: sticky; top: -16px; background: var(--panel); padding: 8px 0 10px; border-bottom: 1px solid var(--line); z-index: 2; }
+#now { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+#now small { font-size: 13px; color: var(--muted); font-weight: normal; margin-left: 6px; }
+#slider { width: 100%; accent-color: var(--accent); }
+.buttons { display: flex; gap: 6px; margin-top: 6px; }
+.buttons button { flex: 1; font: inherit; font-size: 13px; padding: 5px 4px; border: 1px solid var(--line);
+  background: #fff; border-radius: 4px; cursor: pointer; }
+.buttons button:hover { border-color: var(--accent); }
+#legend { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+#legend span i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; }
+#events { padding-top: 6px; }
+.ev { padding: 9px 8px; border-radius: 4px; cursor: pointer; border-left: 3px solid transparent; margin: 2px 0; }
+.ev:hover { background: #f0eadc; }
+.ev.active { background: #efe3d3; border-left-color: var(--accent); }
+.ev .d { font-size: 12px; color: var(--muted); }
+.ev .t { font-size: 15px; font-weight: 600; margin: 2px 0; }
+.ev .s, .ev .q { font-size: 13px; line-height: 1.6; display: none; }
+.ev.active .s, .ev.active .q { display: block; }
+.ev .q { color: var(--muted); margin-top: 4px; }
+.ev .q b { font-weight: normal; color: var(--ink); }
+footer { margin-top: 14px; font-size: 12px; color: var(--muted); line-height: 1.6; border-top: 1px solid var(--line); padding-top: 8px; }
+#info { position: absolute; left: 12px; bottom: 12px; width: 320px; max-height: 60%; overflow-y: auto; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; font-size: 13px; line-height: 1.6; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+#info h2 { font-size: 17px; margin: 0 0 4px; }
+#info .x { float: right; cursor: pointer; color: var(--muted); }
+#info ul { padding-left: 18px; margin: 4px 0; }
+@media (max-width: 760px) {
+  #map { inset: 0 0 45% 0; }
+  #panel { top: 55%; width: 100%; border-left: none; border-top: 1px solid var(--line); }
+  #info { width: calc(100% - 24px); bottom: 46%; }
+}
+#map { background: #efe7d6; }
+.leaflet-container { font-family: inherit; background: #efe7d6; }
+.lbl.leaflet-tooltip { background: transparent; border: none; box-shadow: none; padding: 0 2px;
+  font-family: "Noto Serif SC", "Songti SC", serif; font-size: 14px; font-weight: 700; color: #1d1b18;
+  text-shadow: 0 0 3px #f4efe3, 0 0 3px #f4efe3, 0 0 3px #f4efe3, 0 0 3px #f4efe3; }
+.lbl.leaflet-tooltip.on { font-size: 16px; color: #8f2a24; }
+.lbl.leaflet-tooltip::before { display: none; }
+.modern-ctl { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; font-size: 13px; }
+.modern-ctl input[type=range] { width: 100%; display: block; margin-top: 4px; accent-color: var(--accent); }
+.modern-ctl .hd { font-weight: 600; margin-bottom: 2px; }
+.modern-ctl label { margin-right: 8px; white-space: nowrap; cursor: pointer; }
+.osm-gray { filter: grayscale(1) contrast(0.85) brightness(1.08); }
+.modern-lbl { white-space: nowrap; font: 400 12px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; color: #77716a;
+  text-shadow: 0 0 2px #f4f1ea, 0 0 2px #f4f1ea, 0 0 2px #f4f1ea; transform: translate(-3px, -8px); pointer-events: none; }
+.modern-lbl i { display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: #8a847a; margin-right: 3px; vertical-align: 2px; }

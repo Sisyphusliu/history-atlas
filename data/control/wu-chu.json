@@ -1,0 +1,656 @@
+{
+ "note": "\"某地某段时间属某政权\"的断言。from 起，to 止（不含）；to 为 null 表示样例范围内一直如此。certainty: stated=原文直接说；inferred=据原文推定；background=背景常识，未逐条出注。 from_event / to_event：这条归属的开始或结束由哪个事件引起；同一个月里有多件事时，按事件先后决定。",
+ "assertions": [
+  {
+   "place": "ying",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 506,
+    "month": 11,
+    "day": "庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "note": "郢为楚都",
+   "to_event": "506-ying"
+  },
+  {
+   "place": "ying",
+   "polity": "wu",
+   "from": {
+    "bce": 506,
+    "month": 11,
+    "day": "庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 505,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "左传·定公四年：庚辰，吴入郢，以班处宫",
+   "certainty": "stated",
+   "note": "吴军占据至前505年秋，楚子入于郢（定公五年）",
+   "from_event": "506-ying"
+  },
+  {
+   "place": "ying",
+   "polity": "chu",
+   "from": {
+    "bce": 505,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·定公五年：楚子入于郢",
+   "certainty": "stated"
+  },
+  {
+   "place": "shen_chu",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "xi",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "yun",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "yang",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "liu",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "shujiu",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background",
+   "note": "前548年楚灭舒鸠"
+  },
+  {
+   "place": "yi_chengfu",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "ganxi",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "xian",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "tang_wu",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background",
+   "note": "伍尚为棠君"
+  },
+  {
+   "place": "zhoulai",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 529,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "529-zhoulai"
+  },
+  {
+   "place": "zhoulai",
+   "polity": "wu",
+   "from": {
+    "bce": 529,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 523,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "春秋·昭公十三年经：吴灭州来",
+   "certainty": "stated",
+   "from_event": "529-zhoulai",
+   "to_event": "523-chengzhoulai"
+  },
+  {
+   "place": "zhoulai",
+   "polity": "chu",
+   "from": {
+    "bce": 523,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 519,
+    "month": 7,
+    "day": "戊辰",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "左传·昭公十九年：楚人城州来",
+   "certainty": "inferred",
+   "note": "楚人重新筑城，可知州来复归楚",
+   "from_event": "523-chengzhoulai",
+   "to_event": "519-jifu"
+  },
+  {
+   "place": "zhoulai",
+   "polity": "wu",
+   "from": {
+    "bce": 519,
+    "month": 7,
+    "day": "戊辰",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·昭公二十三年鸡父之战；昭公二十七年称季札为延州来季子",
+   "certainty": "inferred",
+   "note": "鸡父战后州来属吴，据季札封号推定",
+   "from_event": "519-jifu"
+  },
+  {
+   "place": "zhongli",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 518,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "518-chao"
+  },
+  {
+   "place": "zhongli",
+   "polity": "wu",
+   "from": {
+    "bce": 518,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·昭公二十四年：遂灭巢及钟离而还",
+   "certainty": "stated",
+   "from_event": "518-chao"
+  },
+  {
+   "place": "chao",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 518,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "518-chao"
+  },
+  {
+   "place": "chao",
+   "polity": "wu",
+   "from": {
+    "bce": 518,
+    "season": "冬",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 517,
+    "calendar": "鲁历（周正）"
+   },
+   "source": "春秋·昭公二十四年经：冬，吴灭巢",
+   "certainty": "stated",
+   "from_event": "518-chao",
+   "to_event": "517-guochao"
+  },
+  {
+   "place": "chao",
+   "polity": "chu",
+   "from": {
+    "bce": 517,
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 508,
+    "month": 10,
+    "calendar": "鲁历（周正）"
+   },
+   "source": "左传·昭公二十五年：使熊相禖郭巢",
+   "certainty": "inferred",
+   "note": "楚重筑巢城郭，可知巢复归楚",
+   "from_event": "517-guochao",
+   "to_event": "508-yuzhang"
+  },
+  {
+   "place": "chao",
+   "polity": "wu",
+   "from": {
+    "bce": 508,
+    "month": 10,
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·定公二年：遂围巢，克之，获楚公子繁",
+   "certainty": "stated",
+   "from_event": "508-yuzhang"
+  },
+  {
+   "place": "qian_old",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 511,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "note": "前511年楚迁潜于南冈",
+   "to_event": "511-qianliu"
+  },
+  {
+   "place": "nangang",
+   "polity": "chu",
+   "from": {
+    "bce": 511,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·昭公三十一年：楚师迁潜于南冈而还",
+   "certainty": "stated",
+   "from_event": "511-qianliu"
+  },
+  {
+   "place": "tong",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 508,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "508-yuzhang"
+  },
+  {
+   "place": "tong",
+   "polity": "wu",
+   "from": {
+    "bce": 508,
+    "season": "秋",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·定公二年：桐叛楚",
+   "certainty": "inferred",
+   "note": "桐叛楚后是否附吴，左传未明言",
+   "from_event": "508-yuzhang"
+  },
+  {
+   "place": "xu",
+   "polity": "xu_state",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 512,
+    "month": 12,
+    "day": "己卯",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "512-xu"
+  },
+  {
+   "place": "xu",
+   "polity": "wu",
+   "from": {
+    "bce": 512,
+    "month": 12,
+    "day": "己卯",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·昭公三十年：己卯，灭徐",
+   "certainty": "stated",
+   "from_event": "512-xu"
+  },
+  {
+   "place": "zhongwu",
+   "polity": "zhongwu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 512,
+    "month": 12,
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "512-xu"
+  },
+  {
+   "place": "zhongwu",
+   "polity": "wu",
+   "from": {
+    "bce": 512,
+    "month": 12,
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "左传·昭公三十年：吴子执钟吾子",
+   "certainty": "inferred",
+   "note": "左传只说执钟吾子，钟吾此后不见，归吴为推定",
+   "from_event": "512-xu"
+  },
+  {
+   "place": "cai",
+   "polity": "cai",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "ju_cai",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "shen_state",
+   "polity": "shen",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": {
+    "bce": 506,
+    "month": 4,
+    "day": "庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "source": "—",
+   "certainty": "background",
+   "to_event": "506-shen"
+  },
+  {
+   "place": "shen_state",
+   "polity": "cai",
+   "from": {
+    "bce": 506,
+    "month": 4,
+    "day": "庚辰",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "春秋·定公四年经：夏四月庚辰，蔡公孙姓帅师灭沈",
+   "certainty": "stated",
+   "from_event": "506-shen"
+  },
+  {
+   "place": "hu",
+   "polity": "hu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "dun",
+   "polity": "dun",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "chen",
+   "polity": "chen",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "tang",
+   "polity": "tang",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "sui",
+   "polity": "sui",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "wu",
+   "polity": "wu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "yue",
+   "polity": "yue",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "song",
+   "polity": "song",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "zheng",
+   "polity": "zheng",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  },
+  {
+   "place": "changan",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background",
+   "note": "长江边，楚吴交界"
+  },
+  {
+   "place": "zhaoguan",
+   "polity": "chu",
+   "from": {
+    "bce": 530,
+    "text": "前530年以前",
+    "calendar": "鲁历（周正）"
+   },
+   "to": null,
+   "source": "—",
+   "certainty": "background"
+  }
+ ]
+}

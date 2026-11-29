@@ -1,0 +1,48 @@
+{
+ "id": "wu-chu-529-506",
+ "title": "吴楚之争：从吴灭州来到吴入郢（前529—前506）",
+ "description": "《左传》昭公十三年至定公四年，吴楚在江淮、汉水之间的争夺。",
+ "time": {
+  "from": {
+   "bce": 529,
+   "month": 1,
+   "calendar": "鲁历（周正）"
+  },
+  "to": {
+   "bce": 506,
+   "month": 12,
+   "calendar": "鲁历（周正）"
+  }
+ },
+ "view": {
+  "center": [
+   115.6,
+   31.9
+  ],
+  "zoom": 6.2
+ },
+ "places": "data/places/chunqiu-jianghuai.geojson",
+ "polities": "data/polities/chunqiu.json",
+ "control": "data/control/wu-chu.json",
+ "events": "data/events/wu-chu.json",
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "related": {
+  "podcast": [
+   "131",
+   "132",
+   "133",
+   "134",
+   "135",
+   "136"
+  ],
+  "shiji": [
+   "吴太伯世家",
+   "楚世家",
+   "伍子胥列传"
+  ]
+ }
+}

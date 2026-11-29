@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>史记地图 · 吴楚之争</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<div id="map"></div>
+<aside id="panel">
+  <header>
+    <h1 id="scene-title">史记地图</h1>
+    <p id="scene-desc"></p>
+  </header>
+  <section id="timebox">
+    <div id="now">—</div>
+    <input id="slider" type="range" min="0" max="0" value="0" step="1" aria-label="时间">
+    <div class="buttons">
+      <button id="prev" title="上一事件">◀ 上一事件</button>
+      <button id="play" title="播放">▶ 播放</button>
+      <button id="next" title="下一事件">下一事件 ▶</button>
+    </div>
+  </section>
+  <section id="legend"></section>
+  <section id="events"></section>
+  <footer>
+    <p>地点为今地近似；虚线圈表示定位误差，问号表示地望有争议。疆界不画，城邑颜色表示当时归属。</p>
+    <p>底图：Natural Earth（公有领域，今日海岸与河道）。数据：CC BY-SA 4.0。代码：MIT。</p>
+  </footer>
+</aside>
+<div id="info" hidden></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"></script>
+<script src="web/app.js"></script>
+</body>
+</html>
