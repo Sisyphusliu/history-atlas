@@ -1,0 +1,410 @@
+{
+ "note": "传说时代无确年，按叙述顺序排列（scene.time.mode = sequence）。考古遗址年代取通行测年。",
+ "events": [
+  {
+   "id": "huangdi-banquan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "阪泉之战",
+   "places": [
+    "banquan"
+   ],
+   "parties": [],
+   "summary": "轩辕修德振兵，与炎帝战于阪泉之野，三战而得其志。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "以与炎帝战於阪泉之野。三战，然后得其志。"
+    }
+   ],
+   "episodes": [
+    "001"
+   ]
+  },
+  {
+   "id": "huangdi-zhuolu",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "涿鹿之战",
+   "places": [
+    "zhuolu"
+   ],
+   "parties": [],
+   "summary": "蚩尤作乱，黄帝征师诸侯，与蚩尤战于涿鹿之野，禽杀蚩尤。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "於是黄帝乃徵师诸侯，与蚩尤战於涿鹿之野，遂禽杀蚩尤。"
+    }
+   ],
+   "episodes": [
+    "001"
+   ]
+  },
+  {
+   "id": "huangdi-fushan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "合符釜山，邑于涿鹿",
+   "places": [
+    "fushan",
+    "zhuolu"
+   ],
+   "parties": [],
+   "summary": "北逐荤粥，与诸侯合符于釜山，建邑于涿鹿山下。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "北逐荤粥，合符釜山，而邑于涿鹿之阿。"
+    }
+   ],
+   "episodes": [
+    "001"
+   ]
+  },
+  {
+   "id": "huangdi-qiaoshan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "黄帝葬桥山",
+   "places": [
+    "qiaoshan"
+   ],
+   "parties": [],
+   "summary": "黄帝崩，葬桥山。今黄陵的黄帝陵是后世所定，汉代人所说的桥山在上郡阳周。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "黄帝崩，葬桥山。"
+    }
+   ],
+   "episodes": [
+    "001",
+    "002"
+   ]
+  },
+  {
+   "id": "arch-5000",
+   "date": {
+    "text": "约前3500—前3000年",
+    "approx": true,
+    "bce": 3300
+   },
+   "title": "五千年前的几处中心",
+   "places": [
+    "miaodigou",
+    "shuanghuaishu",
+    "niuheliang",
+    "dawenkou",
+    "lingjiatan",
+    "liangzhu"
+   ],
+   "parties": [],
+   "summary": "考古所见：中原仰韶、辽西红山、海岱大汶口、江淮凌家滩、环太湖良渚，各有大型聚落或礼仪中心，彼此有交流。《史记》不记这些。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "003",
+    "008"
+   ]
+  },
+  {
+   "id": "arch-longshan",
+   "date": {
+    "text": "约前2300—前1900年",
+    "approx": true,
+    "bce": 2100
+   },
+   "title": "龙山时代的大城：陶寺、石峁",
+   "places": [
+    "taosi",
+    "shimao",
+    "wangchenggang"
+   ],
+   "parties": [],
+   "summary": "晋南陶寺、陕北石峁、豫西王城岗等大型城址出现，有学者把陶寺与尧都、王城岗与禹都阳城相联系。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "001",
+    "003",
+    "008"
+   ]
+  },
+  {
+   "id": "yao-taosi",
+   "date": {
+    "text": "传说时代；陶寺约前2300—前1900年",
+    "approx": true,
+    "bce": 2100
+   },
+   "title": "尧与陶寺",
+   "places": [
+    "taosi",
+    "pingyang"
+   ],
+   "parties": [],
+   "summary": "《五帝本纪》写尧命羲和敬授民时，不记尧都所在。尧都平阳之说见后世文献；陶寺遗址有疑似观象台，有学者认为即尧都。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "乃命羲、和，敬顺昊天，数法日月星辰，敬授民时。"
+    },
+    {
+     "text": "《帝王世纪》等（尧都平阳，待核）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "005"
+   ]
+  },
+  {
+   "id": "shun-lishan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "舜耕历山，渔雷泽",
+   "places": [
+    "lishan",
+    "leize",
+    "puban"
+   ],
+   "parties": [],
+   "summary": "舜早年耕于历山、渔于雷泽、陶于河滨，所居成聚、成邑、成都。历山、雷泽的地望众说纷纭。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "舜耕历山，渔雷泽，陶河滨，作什器於寿丘，就时於负夏。"
+    }
+   ],
+   "episodes": [
+    "006"
+   ]
+  },
+  {
+   "id": "shun-jiuyi",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "舜崩苍梧，葬九疑",
+   "places": [
+    "jiuyi"
+   ],
+   "parties": [],
+   "summary": "舜践帝位三十九年，南巡狩，崩于苍梧之野，葬于江南九疑。",
+   "sources": [
+    {
+     "text": "史记·五帝本纪",
+     "quote": "践帝位三十九年，南巡狩，崩於苍梧之野。葬於江南九疑，是为零陵。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  },
+  {
+   "id": "yu-shuitu",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "禹治水与九州",
+   "places": [],
+   "parties": [],
+   "summary": "禹行山川，定九州，《夏本纪》大段录自《尚书·禹贡》。九州为地区，不画点。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "既脩太原，至于岳阳。"
+    }
+   ],
+   "episodes": [
+    "011"
+   ]
+  },
+  {
+   "id": "yu-tushan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "禹娶涂山",
+   "places": [
+    "tushan"
+   ],
+   "parties": [],
+   "summary": "禹自言娶于涂山，生启而不顾，以成水土之功。涂山地望有多说。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "予娶涂山，癸甲，生启予不子，以故能成水土功。"
+    }
+   ],
+   "episodes": [
+    "012",
+    "013"
+   ]
+  },
+  {
+   "id": "yu-yangcheng",
+   "date": {
+    "text": "传说时代；王城岗约前2200—前1900年",
+    "approx": true,
+    "bce": 2050
+   },
+   "title": "禹辟商均于阳城",
+   "places": [
+    "yangcheng",
+    "wangchenggang"
+   ],
+   "parties": [],
+   "summary": "舜崩，三年丧毕，禹避舜之子商均于阳城，天下诸侯皆去商均而朝禹。王城岗遗址有学者认为即阳城。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "三年丧毕，禹辞辟舜之子商均於阳城。"
+    }
+   ],
+   "episodes": [
+    "012",
+    "015"
+   ]
+  },
+  {
+   "id": "yu-kuaiji",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "禹会诸侯江南，葬会稽",
+   "places": [
+    "kuaiji"
+   ],
+   "parties": [],
+   "summary": "一说禹会诸侯于江南，计功而崩，葬于会稽。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽。"
+    }
+   ],
+   "episodes": [
+    "012",
+    "014"
+   ]
+  },
+  {
+   "id": "qi-gan",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "启伐有扈，大战于甘",
+   "places": [
+    "gan"
+   ],
+   "parties": [],
+   "summary": "禹子启即位，有扈氏不服，启伐之，大战于甘，作《甘誓》，灭有扈氏。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "有扈氏不服，启伐之，大战於甘。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "taikang-luorui",
+   "date": {
+    "text": "传说时代；新砦约前1850—前1750年",
+    "approx": true,
+    "bce": 1800
+   },
+   "title": "太康失国",
+   "places": [
+    "luorui",
+    "xinzhai"
+   ],
+   "parties": [],
+   "summary": "太康失国，昆弟五人待于洛汭，作《五子之歌》。后羿、寒浞、少康中兴等事见《左传》，《夏本纪》不载。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "帝太康失国，昆弟五人，须于洛汭，作五子之歌。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "jie-mingtiao",
+   "date": {
+    "text": "传说时代",
+    "approx": true
+   },
+   "title": "桀走鸣条",
+   "places": [
+    "mingtiao"
+   ],
+   "parties": [],
+   "summary": "汤率兵伐桀，桀走鸣条，遂放而死。",
+   "sources": [
+    {
+     "text": "史记·夏本纪",
+     "quote": "桀走鸣条，遂放而死。"
+    }
+   ],
+   "episodes": [
+    "014"
+   ]
+  },
+  {
+   "id": "erlitou",
+   "date": {
+    "text": "约前1750—前1530年",
+    "approx": true,
+    "bce": 1650
+   },
+   "title": "二里头：夏都还是商都",
+   "places": [
+    "erlitou",
+    "wangchenggang",
+    "xinzhai"
+   ],
+   "parties": [],
+   "summary": "二里头遗址有宫城、宫殿基址和青铜礼器作坊，是这一时期最大的都邑。它是夏都还是早商都城，学界有争论；遗址本身没有文字自报名号。",
+   "sources": [
+    {
+     "text": "考古材料（非《史记》）",
+     "quote": ""
+    }
+   ],
+   "episodes": [
+    "014",
+    "015"
+   ]
+  }
+ ]
+}

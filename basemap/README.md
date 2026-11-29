@@ -2,7 +2,7 @@
 
 | 文件 | 内容 | 来源与授权 |
 |---|---|---|
-| `coastline.geojson`、`rivers.geojson`、`lakes.geojson` | 今日海岸线、河流、湖泊（裁剪到东经106—125°、北纬25—38°） | [Natural Earth](https://www.naturalearthdata.com/) v5.1.2，公有领域；`tools/build_basemap.py` 生成 |
+| `coastline.geojson`、`rivers.geojson`、`lakes.geojson` | 今日海岸线、河流、湖泊（裁剪到东经97—127°、北纬20—45°） | [Natural Earth](https://www.naturalearthdata.com/) v5.1.2，公有领域；`tools/build_basemap.py` 生成 |
 | `modern.pmtiles` | 今地对照底图（0—8 级矢量瓦片） | [Protomaps](https://protomaps.com) 底图 build 20261129，数据 © OpenStreetMap 贡献者，[ODbL](https://opendatacommons.org/licenses/odbl/)；`tools/build_modern.sh` 生成 |
 | `modern-cities.geojson` | 地级以上城市点（152 个） | 由 `modern.pmtiles` 第8级取出，© OpenStreetMap 贡献者，ODbL |
 

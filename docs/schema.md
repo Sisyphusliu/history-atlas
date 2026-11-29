@@ -80,6 +80,12 @@ basemap/      自然底图            Natural Earth 裁剪（今日海岸、河�
 
 ## 6. 场景 `scenes/*.json`
 
+- `time.mode`：`month` 按月（默认）、`year` 按年、`sequence` 按事件顺序（传说时代等无确年的场景，事件按文件顺序排列）。
+- `time.calendar`：月份所用历法，如"鲁历（周正）"。
+- `episodes`：本场景涉及的节目 `[{no, title}]`；事件的 `episodes` 字段把事件挂到节目上。
+- `polities`、`control` 可为 `null`（如传说时代）；此时地点按 `category` 着色：`archaeology` 考古遗址、`legend` 传说地名、`city` 都邑。地点可加 `period`（年代说明）。
+- `scenes/index.json`：全部场景列表（`ready` 表示已做）和期号到场景的对照，用于场景切换和 `?ep=`。
+
 一个场景把上面几层拼起来：时间范围、初始视野、用哪些数据文件、相关篇目。网址 `?scene=<id>&t=<月序号>` 可以直接定位到某个时刻。
 
 ## 待定

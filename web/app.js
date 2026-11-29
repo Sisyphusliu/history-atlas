@@ -4,12 +4,17 @@
  */
 (async function () {
   const params = new URLSearchParams(location.search);
-  const sceneId = params.get("scene") || "wu-chu-529-506";
   const getJSON = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
-
+  const index = await getJSON("scenes/index.json");
+  // ?ep=NNN：按节目期号找场景
+  const epParam = params.get("ep") ? String(params.get("ep")).padStart(3, "0") : null;
+  const sceneId = params.get("scene") || (epParam && index.episodes[epParam]) || index.default;
   const scene = await getJSON(`scenes/${sceneId}.json`);
+  const empty = { polities: [], assertions: [] };
   const [places, polities, control, events] = await Promise.all([
-    getJSON(scene.places), getJSON(scene.polities), getJSON(scene.control), getJSON(scene.events)]);
+    getJSON(scene.places), scene.polities ? getJSON(scene.polities) : empty,
+    scene.control ? getJSON(scene.control) : empty, getJSON(scene.events)]);
+  const MODE = scene.time.mode || "month"; // month 按月 / year 按年 / sequence 按事件顺序（传说时代无确年）
 
   // ---------- 时间 ----------
   const SEASON = { 春: 2, 夏: 5, 秋: 8, 冬: 11 };
@@ -23,24 +28,42 @@
     : NUM[Math.floor(n / 10)] + "十" + (n % 10 ? NUM[n % 10] : "");
   const luYear = (bce) => bce >= 510 && bce <= 541 ? `鲁昭公${cn(542 - bce) === "一" ? "元" : cn(542 - bce)}年`
     : bce >= 495 && bce <= 509 ? `鲁定公${cn(510 - bce) === "一" ? "元" : cn(510 - bce)}年` : "";
-  const fmtDate = (d) => `前${d.bce}年` + (d.text ? `　${d.text}` : "");
+  const fmtDate = (d) => (d.bce != null ? `${d.approx ? "约" : ""}前${d.bce}年` : "") + (d.text ? `　${d.text}` : "");
 
-  const t0 = tOf({ bce: scene.time.from.bce, month: scene.time.from.month || 1 });
-  const t1 = tOf({ bce: scene.time.to.bce, month: scene.time.to.month || 12 });
-  const steps = Math.round((t1 - t0) * 12);
-  const tAt = (i) => t0 + i / 12;
-  const iAt = (t) => Math.max(0, Math.min(steps, Math.round((t - t0) * 12)));
-  const label = (t) => {
-    const bce = Math.ceil(-t + 1e-9);
-    const m = Math.floor((t + bce) * 12 + 1e-9) + 1;
-    return `前${bce}年 <small>${luYear(bce)}　${cn(m)}月（鲁历）</small>`;
-  };
+  // 事件（sequence 模式按文件顺序，其余按日期）
+  const evs = events.events.map((e, i) => ({ ...e, t: tOf(e.date), _o: i }))
+    .sort((a, b) => MODE === "sequence" ? a._o - b._o : (a.t - b.t) || (a._o - b._o));
+
+  let steps, tAt, iAt, label;
+  if (MODE === "sequence") {
+    steps = Math.max(0, evs.length - 1);
+    tAt = (i) => evs[i] ? evs[i].t : 0;
+    iAt = (t) => Math.max(0, evs.findIndex((e) => e.t >= t - 1e-6));
+    label = () => { const e = evs[cur]; return e ? `${cur + 1} / ${evs.length} <small>${fmtDate(e.date)}</small>` : ""; };
+  } else if (MODE === "year") {
+    const y0 = scene.time.from.bce, y1 = scene.time.to.bce;
+    steps = y0 - y1;
+    tAt = (i) => -y0 + i + 11.9 / 12; // 当年末，当年事件都已发生
+    iAt = (t) => Math.max(0, Math.min(steps, Math.floor(t + y0 + 1e-9)));
+    label = (t) => `前${Math.ceil(-t + 1e-9)}年`;
+  } else {
+    const t0 = tOf({ bce: scene.time.from.bce, month: scene.time.from.month || 1 });
+    const t1 = tOf({ bce: scene.time.to.bce, month: scene.time.to.month || 12 });
+    steps = Math.round((t1 - t0) * 12);
+    tAt = (i) => t0 + i / 12;
+    iAt = (t) => Math.max(0, Math.min(steps, Math.round((t - t0) * 12)));
+    const cal = scene.time.calendar || "";
+    label = (t) => {
+      const bce = Math.ceil(-t + 1e-9);
+      const m = Math.floor((t + bce) * 12 + 1e-9) + 1;
+      return `前${bce}年 <small>${cal.startsWith("鲁") ? luYear(bce) + "　" : ""}${cn(m)}月${cal ? `（${cal.replace(/（.*）/, "")}）` : ""}</small>`;
+    };
+  }
 
   // ---------- 数据索引 ----------
   const polity = Object.fromEntries(polities.polities.map((p) => [p.id, p]));
   const byPlace = {};
   for (const a of control.assertions) (byPlace[a.place] ||= []).push(a);
-  const evs = events.events.map((e) => ({ ...e, t: tOf(e.date) })).sort((a, b) => a.t - b.t);
   const placeById = Object.fromEntries(places.features.map((f) => [f.id, f]));
 
   const evIndex = Object.fromEntries(evs.map((e, i) => [e.id, i]));
@@ -65,6 +88,11 @@
   // ---------- 地图（Leaflet，不依赖 WebGL） ----------
   document.getElementById("scene-title").textContent = scene.title;
   document.getElementById("scene-desc").textContent = scene.description;
+  document.title = `历史地图 · ${scene.short || scene.title}`;
+  // 场景切换、按期跳转
+  const sel = document.getElementById("scene-select");
+  sel.innerHTML = index.scenes.map((x) => `<option value="${x.id}" ${x.id === sceneId ? "selected" : ""} ${x.ready ? "" : "disabled"}>${x.range}　${x.title}${x.ready ? "" : "（待做）"}</option>`).join("");
+  sel.onchange = () => { location.search = `?scene=${sel.value}`; };
 
   const map = L.map("map", { zoomSnap: 0.25, attributionControl: true })
     .setView([scene.view.center[1], scene.view.center[0]], scene.view.zoom);
@@ -160,23 +188,36 @@
   };
 
   // ---------- 图例 ----------
+  // 没有归属数据的场景（如传说时代），按地点类别着色
+  const CATEGORY = { archaeology: ["#a0743c", "考古遗址"], legend: ["#ffffff", "传说地名"], city: ["#5f6f7f", "都邑"] };
+  const catColor = (f) => (CATEGORY[f.properties.category] || [null])[0];
   const legend = document.getElementById("legend");
   const shown = new Set(control.assertions.map((a) => a.polity));
+  const cats = new Set(places.features.map((f) => f.properties.category).filter((c) => c in CATEGORY));
   legend.innerHTML = polities.polities.filter((p) => shown.has(p.id))
     .map((p) => `<span><i style="background:${p.color}"></i>${p.name}</span>`).join("")
-    + `<span><i style="background:#fff;border:1px solid #999"></i>战场、地区</span>`;
+    + [...cats].map((c) => `<span><i style="background:${CATEGORY[c][0]};border:1px solid #999"></i>${CATEGORY[c][1]}</span>`).join("")
+    + (shown.size ? `<span><i style="background:#fff;border:1px solid #999"></i>战场、地区</span>` : "");
+
+  // 按期跳转
+  const epSel = document.getElementById("ep-select");
+  const epTitles = Object.fromEntries((scene.episodes || []).map((e) => [e.no, e.title]));
+  const eps = [...new Set(evs.flatMap((e) => e.episodes || []))].sort();
+  epSel.innerHTML = `<option value="">按节目跳转…</option>` + eps.map((n) => `<option value="${n}">第${+n}期　${epTitles[n] || ""}</option>`).join("");
+  const gotoEp = (n) => { const k = evs.findIndex((e) => (e.episodes || []).includes(n)); if (k >= 0) { setI(MODE === "sequence" ? k : iAt(evs[k].t), k); fly(evs[k]); } };
+  epSel.onchange = () => { if (epSel.value) gotoEp(epSel.value); };
 
   // ---------- 事件列表 ----------
   const list = document.getElementById("events");
   list.innerHTML = evs.map((e, k) => `<div class="ev" data-k="${k}">
       <div class="d">${fmtDate(e.date)}</div><div class="t">${e.title}</div>
       <div class="s">${e.summary}</div>
-      <div class="q">${e.sources.map((s) => `${s.text}：<b>${s.quote}</b>`).join("<br>")}
+      <div class="q">${e.sources.map((s) => s.quote ? `${s.text}：<b>${s.quote}</b>` : s.text).join("<br>")}
       ${e.episodes && e.episodes.length ? `<br>节目：第${e.episodes.join("、")}期` : ""}</div></div>`).join("");
   list.addEventListener("click", (ev) => {
     const el = ev.target.closest(".ev"); if (!el) return;
     const e = evs[+el.dataset.k];
-    setI(iAt(e.t), +el.dataset.k); fly(e);
+    setI(MODE === "sequence" ? +el.dataset.k : iAt(e.t), +el.dataset.k); fly(e);
   });
 
 
@@ -190,13 +231,16 @@
     document.getElementById("now").innerHTML = label(t);
     // 当前事件：最近一个已发生、且在 12 个月以内的事件
     let k = -1;
-    for (let j = 0; j < evs.length; j++) if (evs[j].t <= t + 1e-6) k = j;
-    if (pick !== null && Math.abs(evs[pick].t - t) < 1e-6) k = pick;
-    const active = k >= 0 && t - evs[k].t < 1 ? evs[k] : null;
+    if (MODE === "sequence") k = cur;
+    else {
+      for (let j = 0; j < evs.length; j++) if (evs[j].t <= t + 1e-6) k = j;
+      if (pick !== null && Math.abs(evs[pick].t - t) < 1e-6) k = pick;
+    }
+    const active = k >= 0 && (MODE === "sequence" || t - evs[k].t < 1) ? evs[k] : null;
     const focus = new Set(active ? active.places : []);
     for (const f of places.features) {
       const a = ownerAt(f.id, t, k);
-      const color = a ? polity[a.polity].color : "#ffffff";
+      const color = a ? polity[a.polity].color : (catColor(f) || "#ffffff");
       const fw = f.properties.names.find((n) => n.when);
       const hidden = !validAt(f, t, k) || (fw && !reached(fw.when.from, fw.when.from_event, t, k) && !a);
       const on = focus.has(f.id);
@@ -225,10 +269,11 @@
   const jump = (dir) => {
     const t = tAt(cur);
     let k = curK();
-    if (k < 0 || Math.abs(evs[k].t - t) > 1e-6) {
+    if (MODE === "sequence") k = cur + dir;
+    else if (k < 0 || Math.abs(evs[k].t - t) > 1e-6) {
       k = dir > 0 ? evs.findIndex((x) => x.t > t + 1e-6) : evs.map((x) => x.t < t - 1e-6).lastIndexOf(true);
     } else k += dir;
-    if (k >= 0 && k < evs.length) { setI(iAt(evs[k].t), k); fly(evs[k]); }
+    if (k >= 0 && k < evs.length) { setI(MODE === "sequence" ? k : iAt(evs[k].t), k); fly(evs[k]); }
   };
   document.getElementById("next").onclick = () => jump(1);
   document.getElementById("prev").onclick = () => jump(-1);
@@ -236,7 +281,8 @@
   document.getElementById("play").onclick = (ev) => {
     if (timer) { clearInterval(timer); timer = null; ev.target.textContent = "▶ 播放"; return; }
     ev.target.textContent = "❚❚ 暂停";
-    timer = setInterval(() => { if (cur >= steps) { clearInterval(timer); timer = null; ev.target.textContent = "▶ 播放"; } else setI(cur + 1); }, 180);
+    const ms = MODE === "sequence" ? 2500 : MODE === "year" ? 400 : 180;
+    timer = setInterval(() => { if (cur >= steps) { clearInterval(timer); timer = null; ev.target.textContent = "▶ 播放"; } else { setI(cur + 1); if (MODE === "sequence") fly(evs[cur]); } }, ms);
   };
 
   // ---------- 点击地点 ----------
@@ -244,19 +290,21 @@
   function showInfo(f) {
     const p = f.properties;
     const hist = (byPlace[f.id] || []).map((a) =>
-      `<li>${a.from.bce >= 530 ? "（起点前）" : fmtDate(a.from)} — ${a.to ? fmtDate(a.to) : "…"}：${polity[a.polity].name}` +
+      `<li>${a.from.bce >= 530 ? "（起点前）" : fmtDate(a.from)} — ${a.to ? fmtDate(a.to) : "…"}：${(polity[a.polity] || { name: a.polity }).name}` +
       `${a.certainty === "inferred" ? "（推定）" : ""}${a.source && a.source !== "—" ? `<br><span style="color:#6d675c">${a.source}</span>` : ""}</li>`).join("");
     info.innerHTML = `<span class="x">✕</span><h2>${p.title}</h2>
       <div>${p.types.join("、")}｜${p.modern}</div>
       <div style="color:#6d675c">定位：${{ good: "今地明确", approx: "大致位置", disputed: "有争议" }[p.certainty]}，误差约 ${p.uncertainty_km} 公里</div>
       ${p.basis ? `<div>依据：${p.basis}</div>` : ""}
       ${p.alternatives ? `<div>其他说法：${p.alternatives.map((a) => a.label).join("；")}</div>` : ""}
-      ${hist ? `<div style="margin-top:6px">归属：</div><ul>${hist}</ul>` : `<div style="margin-top:6px;color:#6d675c">战场或地区，不记归属。</div>`}`;
+      ${p.period ? `<div>年代：${p.period}</div>` : ""}
+      ${hist ? `<div style="margin-top:6px">归属：</div><ul>${hist}</ul>` : (shown.size ? `<div style="margin-top:6px;color:#6d675c">战场或地区，不记归属。</div>` : "")}`;
     info.hidden = false;
     info.querySelector(".x").onclick = () => (info.hidden = true);
   }
 
-  setI(params.has("t") ? +params.get("t") : 0);
+  if (epParam && eps.includes(epParam)) gotoEp(epParam);
+  else setI(params.has("t") ? +params.get("t") : 0);
 })().catch((err) => {
   document.body.insertAdjacentHTML("beforeend", `<pre style="position:fixed;top:8px;left:8px;background:#fff;padding:8px">加载失败：${err.message}</pre>`);
   console.error(err);

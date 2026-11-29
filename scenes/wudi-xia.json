@@ -1,0 +1,81 @@
+{
+ "id": "wudi-xia",
+ "title": "五帝与夏：传说地名和考古遗址",
+ "short": "五帝与夏",
+ "description": "《五帝本纪》《夏本纪》里的地名大多出于传说，位置是后世注家所定；同时代的考古遗址位置明确，名字却待定。两类分开标，按叙述顺序走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   113.5,
+   34.0
+  ],
+  "zoom": 5
+ },
+ "places": "data/places/wudi-xia.geojson",
+ "events": "data/events/wudi-xia.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "001",
+   "title": "黄帝·司马迁笔下的开国者"
+  },
+  {
+   "no": "002",
+   "title": "黄帝·司马迁没写的黄帝"
+  },
+  {
+   "no": "003",
+   "title": "黄帝·五千年前的中国和三个祖先"
+  },
+  {
+   "no": "005",
+   "title": "尧·一个会看天的天子"
+  },
+  {
+   "no": "006",
+   "title": "舜（上）·一个平民怎么当上天子"
+  },
+  {
+   "no": "007",
+   "title": "舜（下）·禅让的六种讲法，和太史公自己的话"
+  },
+  {
+   "no": "008",
+   "title": "五千年前的世界·同一张时间表上的中国"
+  },
+  {
+   "no": "011",
+   "title": "禹（上）·治水与九州"
+  },
+  {
+   "no": "012",
+   "title": "禹（下）·皋陶谟与即位"
+  },
+  {
+   "no": "013",
+   "title": "启到少康·家天下的第一次危机"
+  },
+  {
+   "no": "014",
+   "title": "从孔甲到桀，和太史公曰"
+  },
+  {
+   "no": "015",
+   "title": "夏朝存在吗（夏本纪之后）"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "五帝本纪",
+   "夏本纪"
+  ]
+ }
+}

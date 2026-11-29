@@ -1,0 +1,914 @@
+{
+ "type": "FeatureCollection",
+ "name": "五帝与夏：传说地名和考古遗址",
+ "note": "传说地名的位置多为后世注家所定，标为 disputed；考古遗址位置明确。年代为通行测年，取整。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "banpo",
+   "properties": {
+    "title": "半坡",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "半坡"
+     }
+    ],
+    "modern": "今陕西西安东郊",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（1954—1957）",
+    "period": "仰韶文化，约前4800—前4300年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.05,
+     34.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "miaodigou",
+   "properties": {
+    "title": "庙底沟",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "庙底沟"
+     }
+    ],
+    "modern": "今河南三门峡陕州区",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘",
+    "period": "仰韶文化庙底沟期，约前4000—前3500年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.2,
+     34.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shuanghuaishu",
+   "properties": {
+    "title": "双槐树",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "双槐树"
+     }
+    ],
+    "modern": "今河南巩义",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（2013年起）",
+    "period": "仰韶文化中晚期，约前3300—前3000年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.98,
+     34.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "niuheliang",
+   "properties": {
+    "title": "牛河梁",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "牛河梁"
+     }
+    ],
+    "modern": "今辽宁朝阳建平、凌源之间",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "考古发掘",
+    "period": "红山文化晚期，约前3500—前3000年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.42,
+     41.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dawenkou",
+   "properties": {
+    "title": "大汶口",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "大汶口"
+     }
+    ],
+    "modern": "今山东泰安",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "考古发掘",
+    "period": "大汶口文化，约前4300—前2600年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1,
+     35.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lingjiatan",
+   "properties": {
+    "title": "凌家滩",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "凌家滩"
+     }
+    ],
+    "modern": "今安徽含山",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘",
+    "period": "约前3600—前3300年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.05,
+     31.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "liangzhu",
+   "properties": {
+    "title": "良渚古城",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "良渚古城"
+     }
+    ],
+    "modern": "今浙江杭州余杭",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；2019年列入世界遗产",
+    "period": "良渚文化，约前3300—前2300年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.99,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "taosi",
+   "properties": {
+    "title": "陶寺",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "陶寺"
+     }
+    ],
+    "modern": "今山西襄汾",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；有学者认为即尧都平阳",
+    "period": "陶寺文化，约前2300—前1900年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.5,
+     35.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shimao",
+   "properties": {
+    "title": "石峁",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "石峁"
+     }
+    ],
+    "modern": "今陕西神木",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（2011年起）",
+    "period": "约前2300—前1800年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.28,
+     38.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wangchenggang",
+   "properties": {
+    "title": "王城岗",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "王城岗"
+     }
+    ],
+    "modern": "今河南登封告成镇",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘；有学者认为即禹都阳城",
+    "period": "龙山文化晚期，约前2200—前1900年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.15,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinzhai",
+   "properties": {
+    "title": "新砦",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "新砦"
+     }
+    ],
+    "modern": "今河南新密",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘",
+    "period": "新砦期，约前1850—前1750年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.53,
+     34.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "erlitou",
+   "properties": {
+    "title": "二里头",
+    "category": "archaeology",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "二里头"
+     }
+    ],
+    "modern": "今河南偃师",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "考古发掘（1959年起）；夏都、商都之争",
+    "period": "二里头文化，约前1750—前1530年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.69,
+     34.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhuolu",
+   "properties": {
+    "title": "涿鹿",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "涿鹿"
+     }
+    ],
+    "modern": "今河北涿鹿（矾山镇有\"黄帝城\"遗址）",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《五帝本纪》；正义引《括地志》在妫州东南；地望诸说不一",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.37,
+     40.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "banquan",
+   "properties": {
+    "title": "阪泉",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "阪泉"
+     }
+    ],
+    "modern": "一说在今河北涿鹿东南",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《五帝本纪》；一说在今山西运城解池附近，见候选",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "运城解池一带（今山西）",
+      "coordinates": [
+       111.0,
+       34.95
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     40.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fushan",
+   "properties": {
+    "title": "釜山",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "釜山"
+     }
+    ],
+    "modern": "一说在今河北怀来、涿鹿一带",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《五帝本纪》：合符釜山",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.6,
+     40.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qiaoshan",
+   "properties": {
+    "title": "桥山",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "桥山"
+     }
+    ],
+    "modern": "今陕西黄陵（黄帝陵）",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《五帝本纪》：黄帝崩，葬桥山。集解引《皇览》在上郡桥山，汉上郡阳周县在今陕西子长一带，见候选",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "汉上郡阳周县桥山（今陕西子长北）",
+      "coordinates": [
+       109.68,
+       37.2
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.27,
+     35.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳（尧都）",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "平阳（尧都）"
+     }
+    ],
+    "modern": "今山西临汾",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《史记》不记尧都；尧都平阳见《帝王世纪》等，待核",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     36.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lishan",
+   "properties": {
+    "title": "历山",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "历山"
+     }
+    ],
+    "modern": "一说今山西永济",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "《五帝本纪》：舜耕历山。历山所在说法甚多（山西永济、垣曲，山东济南等），见候选",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "山西垣曲",
+      "coordinates": [
+       111.67,
+       35.3
+      ]
+     },
+     {
+      "label": "山东济南",
+      "coordinates": [
+       117.03,
+       36.63
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.4,
+     34.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "leize",
+   "properties": {
+    "title": "雷泽",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "雷泽"
+     }
+    ],
+    "modern": "一说今山东鄄城、菏泽一带",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《五帝本纪》：渔雷泽",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.6,
+     35.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "puban",
+   "properties": {
+    "title": "蒲阪（舜都）",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "蒲阪（舜都）"
+     }
+    ],
+    "modern": "今山西永济",
+    "certainty": "disputed",
+    "uncertainty_km": 30,
+    "basis": "《史记》不记舜都；见《帝王世纪》等，待核",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.32,
+     34.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiuyi",
+   "properties": {
+    "title": "九疑（苍梧）",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "九疑（苍梧）"
+     }
+    ],
+    "modern": "今湖南宁远九嶷山",
+    "certainty": "approx",
+    "uncertainty_km": 60,
+    "basis": "《五帝本纪》：崩于苍梧之野，葬于江南九疑",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.98,
+     25.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tushan",
+   "properties": {
+    "title": "涂山",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "涂山"
+     }
+    ],
+    "modern": "一说今安徽蚌埠怀远",
+    "certainty": "disputed",
+    "uncertainty_km": 60,
+    "basis": "《夏本纪》：予娶涂山。涂山另有浙江绍兴、重庆等说",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.18,
+     32.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yangcheng",
+   "properties": {
+    "title": "阳城",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "阳城"
+     }
+    ],
+    "modern": "今河南登封告成镇一带",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《夏本纪》：禹辞辟舜之子商均于阳城；一说即王城岗遗址",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.12,
+     34.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kuaiji",
+   "properties": {
+    "title": "会稽",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "会稽"
+     }
+    ],
+    "modern": "今浙江绍兴（大禹陵）",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《夏本纪》：或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.61,
+     29.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gan",
+   "properties": {
+    "title": "甘",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "甘"
+     }
+    ],
+    "modern": "一说今陕西西安鄠邑区（户县）西南",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "《夏本纪》：有扈氏不服，启伐之，大战于甘",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6,
+     34.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luorui",
+   "properties": {
+    "title": "洛汭",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "洛汭"
+     }
+    ],
+    "modern": "洛水入黄河处，今河南巩义",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "《夏本纪》：帝太康失国，昆弟五人，须于洛汭",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.03,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mingtiao",
+   "properties": {
+    "title": "鸣条",
+    "category": "legend",
+    "types": [
+     "传说地名"
+    ],
+    "names": [
+     {
+      "toponym": "鸣条"
+     }
+    ],
+    "modern": "一说在今山西运城安邑附近",
+    "certainty": "disputed",
+    "uncertainty_km": 50,
+    "basis": "《夏本纪》：桀走鸣条；集解引孔安国：地在安邑之西。另一说在今河南封丘，见候选",
+    "period": "传说",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "alternatives": [
+     {
+      "label": "河南封丘",
+      "coordinates": [
+       114.42,
+       35.05
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.0,
+     35.1
+    ]
+   }
+  }
+ ]
+}

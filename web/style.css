@@ -60,3 +60,5 @@ footer { margin-top: 14px; font-size: 12px; color: var(--muted); line-height: 1.
 .modern-lbl { white-space: nowrap; font: 400 12px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; color: #77716a;
   text-shadow: 0 0 2px #f4f1ea, 0 0 2px #f4f1ea, 0 0 2px #f4f1ea; transform: translate(-3px, -8px); pointer-events: none; }
 .modern-lbl i { display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: #8a847a; margin-right: 3px; vertical-align: 2px; }
+#scene-select, #ep-select { width: 100%; font: inherit; font-size: 13px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 4px; background: #fff; margin-bottom: 8px; }
+#ep-select { margin: 8px 0 0; }
