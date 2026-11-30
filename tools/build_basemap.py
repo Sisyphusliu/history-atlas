@@ -81,7 +81,7 @@ def round_poly(geom):
 
 def main():
     src = sys.argv[1]
-    b = [float(x) for x in sys.argv[2:6]] if len(sys.argv) >= 6 else [106.0, 25.0, 125.0, 38.0]
+    b = [float(x) for x in sys.argv[2:6]] if len(sys.argv) >= 6 else [92.0, 20.0, 127.0, 45.0]
     os.makedirs(OUT, exist_ok=True)
 
     def load(name):

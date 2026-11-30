@@ -81,8 +81,8 @@ index.html, web/ 前端（Leaflet）
 - **本项目自制数据**（`data/`、`scenes/`）：CC BY-SA 4.0，见 [LICENSE-DATA](LICENSE-DATA)。
 - **底图**：[Natural Earth](https://www.naturalearthdata.com/) v5.1.2，公有领域。
 - **今地对照层**（右上角切换，只作显示，不从中提取任何数据进入本项目）：
-  - 简洁（默认推荐）：自托管 Protomaps 底图 `basemap/modern.pmtiles`，由 `tools/build_modern.sh` 从 Protomaps 每日构建中截取，只画陆地和水体，地名只留居民点和水体名，不画国界省界和道路。数据 © OpenStreetMap 贡献者（ODbL）。仓库里放的是 8 级版本（约 14 MB），GitHub Pages 可直接使用；要更细可用 `tools/build_modern.sh` 生成 9 级（约 41 MB）自行部署。
-  - 城市名：只显示地级以上的市，不显示省名，浅黑普通字体（古地名为黑粗体）。点位存在 `basemap/modern-cities.geojson`（152 个城市，从 modern.pmtiles 第8级取出），因为 Protomaps 小比例尺会抽稀地名（如第6级没有合肥）。此文件为 ODbL，只作显示。
+  - 简洁（默认推荐）：自托管 Protomaps 底图 `basemap/modern.pmtiles`，由 `tools/build_modern.sh` 从 Protomaps 每日构建中截取，只画陆地和水体，地名只留居民点和水体名，不画国界省界和道路。数据 © OpenStreetMap 贡献者（ODbL）。范围东经93—126°、北纬22—43°（覆盖本项目所有地点），仓库里放的是 8 级版本（约 24 MB），GitHub Pages 可直接使用；要更细可用 `tools/build_modern.sh` 生成 9 级自行部署。
+  - 城市名：只显示地级以上的市，不显示省名，浅黑普通字体（古地名为黑粗体）。点位存在 `basemap/modern-cities.geojson`（291 个城市，含港澳台，由 `tools/extract_cities.py` 从 modern.pmtiles 第8级取出），因为 Protomaps 小比例尺会抽稀地名（如第6级没有合肥）。此文件为 ODbL，只作显示。
   - 详细：OpenStreetMap 标准图转灰度，第三方瓦片，只适合少量访问。
   - OSM 数据为 ODbL，与本项目 CC BY-SA 不兼容，所以只显示不抄。网址参数 `&modern=clean|detail`。
 - **不收录**：谭其骧《中国历史地图集》的图形或数据；CHGIS（中国历史地理信息系统）的数据。CHGIS 条款只许学术使用、不许再分发，本项目只在 `links.chgis` 里存编号，供对照。
@@ -92,6 +92,5 @@ index.html, web/ 前端（Leaflet）
 
 1. 地名库与 Linked Places Format 对齐，以后可提交 World Historical Gazetteer。
 2. 楚汉篇往后的场景（第213期起），用《秦楚之际月表》按月驱动。
-3. 扩大今地底图范围（目前今地图层只到东经106—125°、北纬25—38°，滇池、燕北、关中以西等地没有今地底图）。
-4. 古河道、古湖泊层；人物行迹层。
-5. 由归属点推算大致疆域。
+3. 古河道、古湖泊层；人物行迹层。
+4. 由归属点推算大致疆域。
