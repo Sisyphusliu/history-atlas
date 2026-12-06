@@ -1,0 +1,74 @@
+{
+ "id": "chuhan-3",
+ "title": "楚汉·楚汉相争与垓下",
+ "short": "楚汉相争",
+ "description": "还定三秦、彭城、荥阳成皋相持，韩信北路（魏、赵、齐），彭越、黥布，鸿沟之约，垓下与乌江，即皇帝位。按事件先后走（前206—前202）；月份为秦历（十月岁首）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   114.5,
+   34.6
+  ],
+  "zoom": 6.0
+ },
+ "places": "data/places/chuhan-3.geojson",
+ "events": "data/events/chuhan-3.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "229",
+   "title": "韩信（上）·两个韩信"
+  },
+  {
+   "no": "230",
+   "title": "彭城·三万对五十六万"
+  },
+  {
+   "no": "231",
+   "title": "荥阳与成皋·陈平的四万斤金"
+  },
+  {
+   "no": "232",
+   "title": "韩信（中）·北路"
+  },
+  {
+   "no": "233",
+   "title": "郦食其与蒯通·七十余城"
+  },
+  {
+   "no": "234",
+   "title": "彭越与黥布·两个盟友"
+  },
+  {
+   "no": "235",
+   "title": "鸿沟·分我一杯羹"
+  },
+  {
+   "no": "236",
+   "title": "垓下·死在乌江还是东城"
+  },
+  {
+   "no": "237",
+   "title": "项羽为什么入本纪"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "项羽本纪",
+   "高祖本纪",
+   "淮阴侯列传",
+   "陈丞相世家",
+   "魏豹彭越列传",
+   "黥布列传",
+   "郦生陆贾列传"
+  ]
+ }
+}

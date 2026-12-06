@@ -1,0 +1,72 @@
+{
+ "id": "chuhan-2",
+ "title": "楚汉·项氏、入关与分封",
+ "short": "入关与分封",
+ "description": "项梁起会稽、巨鹿、新安；沛公起沛、张良、入关约法；鸿门宴与十八王。按事件先后走（前218—前205）；月份为秦历（十月岁首）。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   113.5,
+   34.5
+  ],
+  "zoom": 6.0
+ },
+ "places": "data/places/chuhan-2.geojson",
+ "events": "data/events/chuhan-2.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "220",
+   "title": "项梁·会稽与\"楚虽三户\""
+  },
+  {
+   "no": "221",
+   "title": "巨鹿·三日粮与三个月"
+  },
+  {
+   "no": "222",
+   "title": "章邯与新安·二十万秦卒"
+  },
+  {
+   "no": "223",
+   "title": "刘邦·沛县的亭长"
+  },
+  {
+   "no": "224",
+   "title": "张良·博浪沙与圯上老人"
+  },
+  {
+   "no": "225",
+   "title": "入关·先入定关中者王之"
+  },
+  {
+   "no": "226",
+   "title": "鸿门宴·只有一篇写了座次"
+  },
+  {
+   "no": "227",
+   "title": "秦楚之际月表·一张会裂开的表"
+  },
+  {
+   "no": "228",
+   "title": "十八王·项羽怎么分天下"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "项羽本纪",
+   "高祖本纪",
+   "留侯世家",
+   "萧相国世家",
+   "秦楚之际月表"
+  ]
+ }
+}

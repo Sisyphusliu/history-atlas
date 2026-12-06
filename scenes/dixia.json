@@ -1,0 +1,68 @@
+{
+ "id": "dixia",
+ "title": "地下的先秦",
+ "short": "地下的先秦",
+ "description": "《系年》与《左传》《史记》对不上的地方，以及郭店、上博、清华、安大、马王堆等出土文献的出土地或收藏地。按事件先后走。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   115.0,
+   34.5
+  ],
+  "zoom": 5.3
+ },
+ "places": "data/places/dixia.geojson",
+ "events": "data/events/dixia.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/coastline.geojson",
+  "basemap/rivers.geojson",
+  "basemap/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "208",
+   "title": "《系年》一至四章·卫文公是谁"
+  },
+  {
+   "no": "209",
+   "title": "《系年》晋国一条线·谁在房里笑"
+  },
+  {
+   "no": "210",
+   "title": "《系年》楚国一条线·伍子胥做过太宰吗"
+  },
+  {
+   "no": "211",
+   "title": "《系年》最后四章·春秋到战国的缝"
+  },
+  {
+   "no": "212",
+   "title": "经典的战国抄本·《尚书》《诗经》《老子》"
+  },
+  {
+   "no": "213",
+   "title": "楚人读的春秋故事·楚为什么围郑"
+  },
+  {
+   "no": "214",
+   "title": "《春秋事语》与一张地下的书目"
+  }
+ ],
+ "related": {
+  "shiji": [
+   "卫康叔世家",
+   "晋世家",
+   "楚世家",
+   "郑世家"
+  ],
+  "other": [
+   "清华简《系年》",
+   "上博简",
+   "马王堆帛书《春秋事语》"
+  ]
+ }
+}

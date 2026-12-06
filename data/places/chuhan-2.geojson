@@ -1,0 +1,1267 @@
+{
+ "type": "FeatureCollection",
+ "name": "楚汉·项氏、入关与分封",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "wuzhong",
+   "properties": {
+    "title": "吴（会稽郡治）",
+    "types": [
+     "郡"
+    ],
+    "names": [
+     {
+      "toponym": "吴（会稽郡治）"
+     }
+    ],
+    "modern": "今江苏苏州",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "项梁斩会稽守起兵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xue",
+   "properties": {
+    "title": "薛",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "薛"
+     }
+    ],
+    "modern": "今山东滕州东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "项梁入薛，立怀王",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xuyi",
+   "properties": {
+    "title": "盱台",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "盱台"
+     }
+    ],
+    "modern": "今江苏盱眙",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "怀王初都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.55,
+     32.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dingtao",
+   "properties": {
+    "title": "定陶",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "定陶"
+     }
+    ],
+    "modern": "今山东定陶",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "项梁败死",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.55,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pengcheng",
+   "properties": {
+    "title": "彭城",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "彭城"
+     }
+    ],
+    "modern": "今江苏徐州",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "怀王徙都；西楚霸王都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.18,
+     34.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "anyang",
+   "properties": {
+    "title": "安阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "安阳"
+     }
+    ],
+    "modern": "今山东曹县东或河南安阳",
+    "certainty": "disputed",
+    "uncertainty_km": 40,
+    "basis": "宋义留四十六日不进",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "julu",
+   "properties": {
+    "title": "钜鹿",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "钜鹿"
+     }
+    ],
+    "modern": "今河北平乡西南",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "巨鹿之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0,
+     37.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yinxu",
+   "properties": {
+    "title": "洹水南殷虚",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "洹水南殷虚"
+     }
+    ],
+    "modern": "今河南安阳殷墟",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "章邯与项羽盟",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.32,
+     36.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xinan",
+   "properties": {
+    "title": "新安",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "新安"
+     }
+    ],
+    "modern": "今河南义马、新安一带",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "阬秦降卒二十余万",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.13,
+     34.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pei",
+   "properties": {
+    "title": "沛",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "沛"
+     }
+    ],
+    "modern": "今江苏沛县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "刘邦起兵",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.93,
+     34.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "feng",
+   "properties": {
+    "title": "丰邑中阳里",
+    "types": [
+     "邑"
+    ],
+    "names": [
+     {
+      "toponym": "丰邑中阳里"
+     }
+    ],
+    "modern": "今江苏丰县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "刘邦故里",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.6,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mangdang",
+   "properties": {
+    "title": "芒砀山",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "芒砀山"
+     }
+    ],
+    "modern": "今河南永城芒山",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "刘邦匿于芒砀山泽间",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.45,
+     34.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bolangsha",
+   "properties": {
+    "title": "博浪沙",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "博浪沙"
+     }
+    ],
+    "modern": "今河南原阳东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "张良狙击秦始皇",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.97,
+     34.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiapi",
+   "properties": {
+    "title": "下邳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "下邳"
+     }
+    ],
+    "modern": "今江苏睢宁古邳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "圯上老人",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.95,
+     34.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chenliu",
+   "properties": {
+    "title": "陈留",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "陈留"
+     }
+    ],
+    "modern": "今河南开封陈留镇",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "郦食其说下陈留",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.53,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wan",
+   "properties": {
+    "title": "宛",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "宛"
+     }
+    ],
+    "modern": "今河南南阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "南阳守齮保城守宛，陈恢约降",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.53,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wuguan",
+   "properties": {
+    "title": "武关",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "武关"
+     }
+    ],
+    "modern": "今陕西丹凤东南",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "沛公袭攻武关",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.7,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yaoguan",
+   "properties": {
+    "title": "峣关",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "峣关"
+     }
+    ],
+    "modern": "今陕西蓝田东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "张良啗秦将",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.5,
+     34.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bashang",
+   "properties": {
+    "title": "霸上",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "霸上"
+     }
+    ],
+    "modern": "今陕西西安东白鹿原北",
+    "certainty": "approx",
+    "uncertainty_km": 8,
+    "basis": "沛公军霸上",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.1,
+     34.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhidao",
+   "properties": {
+    "title": "轵道",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "轵道"
+     }
+    ],
+    "modern": "今西安东北灞河边",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "子婴降轵道旁",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.02,
+     34.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xianyang",
+   "properties": {
+    "title": "咸阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "咸阳"
+     }
+    ],
+    "modern": "今陕西咸阳",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "秦都；项羽屠咸阳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hangu",
+   "properties": {
+    "title": "函谷关",
+    "types": [
+     "关"
+    ],
+    "names": [
+     {
+      "toponym": "函谷关"
+     }
+    ],
+    "modern": "今河南灵宝东北",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "沛公使兵守关",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.92,
+     34.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hongmen",
+   "properties": {
+    "title": "鸿门",
+    "types": [
+     "地"
+    ],
+    "names": [
+     {
+      "toponym": "鸿门"
+     }
+    ],
+    "modern": "今陕西西安临潼新丰鸿门堡",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "鸿门宴",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.3,
+     34.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nanzheng",
+   "properties": {
+    "title": "南郑",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "南郑"
+     }
+    ],
+    "modern": "今陕西汉中",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "汉王都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.03,
+     33.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "feiqiu",
+   "properties": {
+    "title": "废丘",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "废丘"
+     }
+    ],
+    "modern": "今陕西兴平东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "雍王章邯都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.5,
+     34.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yueyang",
+   "properties": {
+    "title": "栎阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "栎阳"
+     }
+    ],
+    "modern": "今陕西西安阎良",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "塞王司马欣都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.25,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gaonu",
+   "properties": {
+    "title": "高奴",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "高奴"
+     }
+    ],
+    "modern": "今陕西延安东北",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "翟王董翳都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.48,
+     36.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pingyang",
+   "properties": {
+    "title": "平阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "平阳"
+     }
+    ],
+    "modern": "今山西临汾",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "西魏王魏豹都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52,
+     36.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "luoyang",
+   "properties": {
+    "title": "洛阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "洛阳"
+     }
+    ],
+    "modern": "今河南洛阳",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "河南王申阳都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.45,
+     34.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yangdi",
+   "properties": {
+    "title": "阳翟",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "阳翟"
+     }
+    ],
+    "modern": "今河南禹州",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "韩王成都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.47,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chaoge",
+   "properties": {
+    "title": "朝歌",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "朝歌"
+     }
+    ],
+    "modern": "今河南淇县",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "殷王司马卬都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dai",
+   "properties": {
+    "title": "代",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "代"
+     }
+    ],
+    "modern": "今河北蔚县东北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "代王赵歇都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6,
+     39.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xiangguo",
+   "properties": {
+    "title": "襄国",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "襄国"
+     }
+    ],
+    "modern": "今河北邢台",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "常山王张耳都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "liu",
+   "properties": {
+    "title": "六",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "六"
+     }
+    ],
+    "modern": "今安徽六安",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "九江王黥布都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.5,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zhu",
+   "properties": {
+    "title": "邾",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "邾"
+     }
+    ],
+    "modern": "今湖北黄冈西北",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "衡山王吴芮都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.88,
+     30.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jiangling",
+   "properties": {
+    "title": "江陵",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "江陵"
+     }
+    ],
+    "modern": "今湖北荆州",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "临江王共敖都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.18,
+     30.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wuzhong2",
+   "properties": {
+    "title": "无终",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "无终"
+     }
+    ],
+    "modern": "今天津蓟州",
+    "certainty": "approx",
+    "uncertainty_km": 20,
+    "basis": "辽东王韩广都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.4,
+     40.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ji",
+   "properties": {
+    "title": "蓟",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "蓟"
+     }
+    ],
+    "modern": "今北京西南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "燕王臧荼都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.35,
+     39.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jimo",
+   "properties": {
+    "title": "即墨",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "即墨"
+     }
+    ],
+    "modern": "今山东平度东南",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "胶东王田市都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.45,
+     36.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "linzi",
+   "properties": {
+    "title": "临淄",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "临淄"
+     }
+    ],
+    "modern": "今山东淄博临淄",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "齐王田都都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.35,
+     36.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "boyang",
+   "properties": {
+    "title": "博阳",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "博阳"
+     }
+    ],
+    "modern": "今山东泰安东南",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "济北王田安都",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chen_",
+   "properties": {
+    "title": "郴",
+    "types": [
+     "县"
+    ],
+    "names": [
+     {
+      "toponym": "郴"
+     }
+    ],
+    "modern": "今湖南郴州",
+    "certainty": "approx",
+    "uncertainty_km": 15,
+    "basis": "义帝徙郴，被杀",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.02,
+     25.78
+    ]
+   }
+  }
+ ]
+}
