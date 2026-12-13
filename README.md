@@ -1,10 +1,17 @@
 # 历史地图（history-atlas）
 
-为中国历史读物配动态历史地图，从《史记》开始，以后不限于《史记》。在线版：<https://sisyphusliu.github.io/history-atlas/>
+为历史节目配动态历史地图。目前有两个节目，各有一个页面，期号各自独立：
+
+| 节目 | 在线地图 | 已做 | 对照表 |
+|---|---|---|---|
+| 《史记》 | <https://sisyphusliu.github.io/history-atlas/> | 第1—248期，30 个场景 | [docs/coverage.md](docs/coverage.md) |
+| 《文明摇篮地中海：希罗多德不知道的一千年》 | <https://sisyphusliu.github.io/history-atlas/med.html> | 第1—13期，7 个场景 | [docs/coverage-med.md](docs/coverage-med.md) |
 
 **地名和事件分开存**：地名库变化慢，城邑归属随事件变化快；讲一篇，只需补事件、写一个场景。
 
-场景按节目专题划分，每期节目是场景里的一组书签，对照表见 [docs/coverage.md](docs/coverage.md)。第1—248期共 30 个场景（有 25 期以文献、年代讨论为主，不配图）：
+## 《史记》
+
+场景按节目专题划分，每期节目是场景里的一组书签。第1—248期共 30 个场景（有 25 期以文献、年代讨论为主，不配图）：
 
 - 五帝与夏：传说地名和考古遗址（第1—15期，`wudi-xia`）
 - 商：从亳到殷（第16—25期，`shang`）
@@ -39,11 +46,13 @@
 
 多数场景按事件先后走；郑庄公、礼崩乐坏、齐桓公、晋文公、晋楚争霸、秦始皇按年走；吴楚之争按月走（《左传》鲁历）。重耳流亡、季札出使、孔子周游列国、子贡出使等有路线。
 
-网址参数：`?scene=场景id`，或 `?ep=期号` 直接跳到那一期讲的事件。
+网址参数：`?scene=场景id`，或 `?ep=期号` 直接跳到那一期讲的事件，例如 <https://sisyphusliu.github.io/history-atlas/?ep=228>。
 
-### 第二个节目：《文明摇篮地中海：希罗多德不知道的一千年》
+## 《文明摇篮地中海：希罗多德不知道的一千年》
 
-单独一个页面 [`med.html`](https://sisyphusliu.github.io/history-atlas/med.html)，期号自成一套（`med.html?ep=7` 是地中海节目第7期，`index.html?ep=7` 仍是《史记》第7期）。场景在 `scenes/med/`，数据在 `data/*/med/`，底图在 `basemap/med/`，对照表见 [docs/coverage-med.md](docs/coverage-med.md)。第1—13期（卷一 开场白）共 7 个场景：
+在线地图：<https://sisyphusliu.github.io/history-atlas/med.html>，例如第12期 <https://sisyphusliu.github.io/history-atlas/med.html?ep=12>。
+
+单独一个页面，期号自成一套（`med.html?ep=7` 是地中海节目第7期，`index.html?ep=7` 仍是《史记》第7期）。场景在 `scenes/med/`，数据在 `data/*/med/`，底图在 `basemap/med/`，对照表见 [docs/coverage-med.md](docs/coverage-med.md)。第1—13期（卷一 开场白）共 7 个场景：
 
 - 舞台与航线：从尼罗河到撒丁岛（第1—3期，`stage`）
 - 文献和遗址出土地：我们怎么知道的（第4—6期，`sources`）
@@ -102,6 +111,7 @@ index.html, web/ 前端（Leaflet）
   - 简洁（默认推荐）：自托管 Protomaps 底图 `basemap/modern.pmtiles`，由 `tools/build_modern.sh` 从 Protomaps 每日构建中截取，只画陆地和水体，地名只留居民点和水体名，不画国界省界和道路。数据 © OpenStreetMap 贡献者（ODbL）。范围东经93—126°、北纬22—43°（覆盖本项目所有地点），仓库里放的是 8 级版本（约 24 MB），GitHub Pages 可直接使用；要更细可用 `tools/build_modern.sh` 生成 9 级自行部署。
   - 城市名：只显示地级以上的市，不显示省名，浅黑普通字体（古地名为黑粗体）。点位存在 `basemap/modern-cities.geojson`（291 个城市，含港澳台，由 `tools/extract_cities.py` 从 modern.pmtiles 第8级取出），因为 Protomaps 小比例尺会抽稀地名（如第6级没有合肥）。此文件为 ODbL，只作显示。
   - 详细：OpenStreetMap 标准图转灰度，第三方瓦片，只适合少量访问。
+  - 地中海节目用自己的一套：`basemap/med/`（Protomaps 今地底图西经10°—东经75°、北纬20—48°，0—8 级约 88 MB；首都和大城市点；Natural Earth 海岸河湖），授权同上，详见 [basemap/README.md](basemap/README.md)。
   - OSM 数据为 ODbL，与本项目 CC BY-SA 不兼容，所以只显示不抄。网址参数 `&modern=clean|detail`。
 - **不收录**：谭其骧《中国历史地图集》的图形或数据；CHGIS（中国历史地理信息系统）的数据。CHGIS 条款只许学术使用、不许再分发，本项目只在 `links.chgis` 里存编号，供对照。
 - 地点坐标由本项目依据注疏和通行考订整理，属自制数据。
