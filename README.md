@@ -41,6 +41,20 @@
 
 网址参数：`?scene=场景id`，或 `?ep=期号` 直接跳到那一期讲的事件。
 
+### 第二个节目：《文明摇篮地中海：希罗多德不知道的一千年》
+
+单独一个页面 [`med.html`](https://sisyphusliu.github.io/history-atlas/med.html)，期号自成一套（`med.html?ep=7` 是地中海节目第7期，`index.html?ep=7` 仍是《史记》第7期）。场景在 `scenes/med/`，数据在 `data/*/med/`，底图在 `basemap/med/`，对照表见 [docs/coverage-med.md](docs/coverage-med.md)。第1—13期（卷一 开场白）共 7 个场景：
+
+- 舞台与航线：从尼罗河到撒丁岛（第1—3期，`stage`）
+- 文献和遗址出土地：我们怎么知道的（第4—6期，`sources`）
+- 古DNA：地中海人从哪里来（第7期，`dna`）
+- 雪松、驴与第一批外交：比布鲁斯、埃勃拉、阿卡德（第8—10期，`cedar-ebla-akkad`）
+- 前2200：第一次大崩溃（第11期，`collapse-2200`）
+- 马里与卡内什：兄弟国王的家事（第12期，`mari-kanesh`）
+- 前1177序曲：拉美西斯三世第八年（第13期，`prelude-1177`）
+
+古地名用讲稿里的中文译名，说明里附今名和所在国；坐标是遗址的实际位置，拿不准的标 `disputed`；迪尔蒙、马干、麦鲁哈等地区用大圈表示大致范围。青铜时代年份多为约数（`approx`），年表与讲稿一致，场景都按讲稿顺序走（sequence）。
+
 ## 运行
 
 纯静态网页，不需要构建：
@@ -93,6 +107,8 @@ index.html, web/ 前端（Leaflet）
 - 地点坐标由本项目依据注疏和通行考订整理，属自制数据。
 
 ## 怎么加场景
+
+地中海节目：场景脚本是 `tools/authoring/s_med_*.py`，地名库在 `tools/authoring/med_places.py`，`build(..., series="med")` 会把引文和本机节目目录（环境变量 `MED_KB`）里的讲稿、资料逐条核对，对不上就停下；讲稿里没有的原始史料原句不编，引文留空、在说明里写出处。加完场景运行 `python3 tools/authoring/index_med.py`。
 
 每个场景由 `tools/authoring/` 里的一个脚本（`s_*.py`）生成：列地点、列事件（每条附原文引文），运行后写出 `data/` 和 `scenes/` 下的文件，并用本地《史记》《左传》原文逐条校验引文（原文目录由环境变量 `HISTORY_KB` 指定，没有就跳过校验）。加完场景或改了期号，运行 `python3 tools/authoring/index.py` 重建按期跳转索引和对照表。早期场景的生成脚本没有保存，直接改 `data/` 里的 JSON 即可。
 

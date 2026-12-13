@@ -1,0 +1,853 @@
+{
+ "type": "FeatureCollection",
+ "name": "前2200：第一次大崩溃",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "byblos",
+   "properties": {
+    "title": "比布鲁斯",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "比布鲁斯"
+     }
+    ],
+    "modern": "黎巴嫩朱拜勒 Jbeil",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "与埃及往来最早的港口",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.644,
+     34.119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delta",
+   "properties": {
+    "title": "尼罗河三角洲",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "尼罗河三角洲"
+     }
+    ],
+    "modern": "埃及北部",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "三角洲；今天的海岸线和古代不同",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.0,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "saqqara",
+   "properties": {
+    "title": "萨卡拉",
+    "types": [
+     "墓地"
+    ],
+    "names": [
+     {
+      "toponym": "萨卡拉"
+     }
+    ],
+    "modern": "埃及开罗南 Saqqara",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "金字塔墓地；耐旱甲虫",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.216,
+     29.871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mendes",
+   "properties": {
+    "title": "门德斯",
+    "types": [
+     "城镇遗址"
+    ],
+    "names": [
+     {
+      "toponym": "门德斯"
+     }
+    ],
+    "modern": "埃及三角洲东部 Tell el-Ruba",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "古王国末期的屠杀层",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.517,
+     30.958
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "persian_gulf",
+   "properties": {
+    "title": "波斯湾",
+    "types": [
+     "海"
+    ],
+    "names": [
+     {
+      "toponym": "波斯湾"
+     }
+    ],
+    "modern": "波斯湾",
+    "certainty": "good",
+    "uncertainty_km": 250,
+    "basis": "海底沉积物里的沙尘；古代北岸比今天更靠内陆",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "akkad",
+   "properties": {
+    "title": "阿卡德（都城未找到）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "阿卡德（都城未找到）"
+     }
+    ],
+    "modern": "大约在今伊拉克中部，确切位置未知",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "萨尔贡建的都城至今没有找到；大圈只表示大致范围",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.2,
+     33.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "palmyra",
+   "properties": {
+    "title": "帕尔米拉绿洲",
+    "types": [
+     "绿洲"
+    ],
+    "names": [
+     {
+      "toponym": "帕尔米拉绿洲"
+     }
+    ],
+    "modern": "叙利亚霍姆斯省 Tadmur",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "传说阿卡德末王在其东北与阿摩利人交战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.268,
+     34.551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ebla",
+   "properties": {
+    "title": "埃勃拉",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "埃勃拉"
+     }
+    ],
+    "modern": "叙利亚伊德利卜省 Tell Mardikh",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1968年石像铭文定名；1975年出土档案",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.798,
+     35.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ugarit",
+   "properties": {
+    "title": "乌加里特",
+    "types": [
+     "港口城邦遗址"
+    ],
+    "names": [
+     {
+      "toponym": "乌加里特"
+     }
+    ],
+    "modern": "叙利亚拉塔基亚北 Ras Shamra",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1929年犁地犁出；毁灭层、日食泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.784,
+     35.602
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tyre",
+   "properties": {
+    "title": "推罗",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "推罗"
+     }
+    ],
+    "modern": "黎巴嫩苏尔 Sour",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.195,
+     33.271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sidon",
+   "properties": {
+    "title": "西顿",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "西顿"
+     }
+    ],
+    "modern": "黎巴嫩赛达 Saida",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.371,
+     33.563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aegean",
+   "properties": {
+    "title": "爱琴海",
+    "types": [
+     "海"
+    ],
+    "names": [
+     {
+      "toponym": "爱琴海"
+     }
+    ],
+    "modern": "希腊与土耳其之间",
+    "certainty": "good",
+    "uncertainty_km": 200,
+    "basis": "上千座岛，适合航海",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3,
+     38.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "los_millares",
+   "properties": {
+    "title": "洛斯米利亚雷斯",
+    "types": [
+     "城堡遗址"
+    ],
+    "names": [
+     {
+      "toponym": "洛斯米利亚雷斯"
+     }
+    ],
+    "modern": "西班牙阿尔梅里亚省",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "好几道城墙的堡垒，前2200年前后衰落",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.519,
+     36.964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "malta",
+   "properties": {
+    "title": "马耳他的巨石神庙",
+    "types": [
+     "神庙"
+    ],
+    "names": [
+     {
+      "toponym": "马耳他的巨石神庙"
+     }
+    ],
+    "modern": "马耳他",
+    "certainty": "good",
+    "uncertainty_km": 15,
+    "basis": "结束于前2400—前2200年之间",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4,
+     35.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "antequera",
+   "properties": {
+    "title": "安特克拉",
+    "types": [
+     "巨石墓"
+    ],
+    "names": [
+     {
+      "toponym": "安特克拉"
+     }
+    ],
+    "modern": "西班牙马拉加省",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "西欧巨石建筑高潮的西端",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.548,
+     37.024
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "arles",
+   "properties": {
+    "title": "阿尔勒",
+    "types": [
+     "巨石墓"
+    ],
+    "names": [
+     {
+      "toponym": "阿尔勒"
+     }
+    ],
+    "modern": "法国罗讷河口省",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "西欧巨石建筑高潮的东端",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.631,
+     43.677
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sardinia",
+   "properties": {
+    "title": "撒丁岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "撒丁岛"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "iktanu",
+   "properties": {
+    "title": "泰勒伊克塔努",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "泰勒伊克塔努"
+     }
+    ],
+    "modern": "约旦河谷南段 Tell Iktanu",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "靠一眼没干的泉水活下来的村子",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.66,
+     31.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cetina",
+   "properties": {
+    "title": "切蒂纳文化的家乡",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "切蒂纳文化的家乡"
+     }
+    ],
+    "modern": "克罗地亚达尔马提亚海岸、切蒂纳河一带",
+    "certainty": "approx",
+    "uncertainty_km": 70,
+    "basis": "地中海雨水最多的地方",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.6,
+     43.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ithaca",
+   "properties": {
+    "title": "伊萨卡",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "伊萨卡"
+     }
+    ],
+    "modern": "希腊伊萨基岛",
+    "certainty": "approx",
+    "uncertainty_km": 12,
+    "basis": "奥德修斯的家乡；前2200年后的船图",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7,
+     38.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "olympia",
+   "properties": {
+    "title": "奥林匹亚",
+    "types": [
+     "圣地"
+    ],
+    "names": [
+     {
+      "toponym": "奥林匹亚"
+     }
+    ],
+    "modern": "希腊伊利亚州",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "宙斯祭坛下有切蒂纳文化的东西",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.63,
+     37.638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sicily",
+   "properties": {
+    "title": "西西里",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "西西里"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "crete",
+   "properties": {
+    "title": "克里特（卡普塔拉）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "克里特（卡普塔拉）"
+     }
+    ],
+    "modern": "希腊克里特岛",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "埃及叫克弗悌乌，两河叫卡普塔鲁/卡普塔拉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "knossos",
+   "properties": {
+    "title": "克诺索斯",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "克诺索斯"
+     }
+    ],
+    "modern": "希腊克里特岛伊拉克利翁南",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.163,
+     35.298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "phaistos",
+   "properties": {
+    "title": "法埃斯托斯",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "法埃斯托斯"
+     }
+    ],
+    "modern": "希腊克里特岛南部",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.814,
+     35.051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "malia",
+   "properties": {
+    "title": "马利亚",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "马利亚"
+     }
+    ],
+    "modern": "希腊克里特岛北岸",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.493,
+     35.293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cyprus",
+   "properties": {
+    "title": "塞浦路斯（阿拉西亚）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "塞浦路斯（阿拉西亚）"
+     }
+    ],
+    "modern": "塞浦路斯",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "产铜；古代近东叫阿拉西亚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.2,
+     35.0
+    ]
+   }
+  }
+ ]
+}

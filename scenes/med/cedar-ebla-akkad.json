@@ -1,0 +1,62 @@
+{
+ "id": "cedar-ebla-akkad",
+ "title": "雪松、驴与第一批外交：比布鲁斯、埃勃拉、阿卡德",
+ "short": "雪松、驴与第一批外交",
+ "description": "第8—10期：黎巴嫩雪松与埃及的第一条海路、比布鲁斯；埃勃拉的外交信、青金石与婚嫁；萨尔贡的阿卡德与通往麦鲁哈（印度河）的海路和陆路。阿卡德城至今没找到，迪尔蒙、马干、麦鲁哈是大致区域。按讲稿的顺序走。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   46.0,
+   30.5
+  ],
+  "zoom": 3.9
+ },
+ "places": "data/places/med/cedar-ebla-akkad.geojson",
+ "events": "data/events/med/cedar-ebla-akkad.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "008",
+   "title": "雪松、驴和帆"
+  },
+  {
+   "no": "009",
+   "title": "我是你兄弟：埃勃拉的第一封外交信"
+  },
+  {
+   "no": "010",
+   "title": "萨尔贡与麦鲁哈语翻译"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

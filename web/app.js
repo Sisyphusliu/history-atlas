@@ -5,11 +5,20 @@
 (async function () {
   const params = new URLSearchParams(location.search);
   const getJSON = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
-  const index = await getJSON("scenes/index.json");
-  // ?ep=NNN：按节目期号找场景
+  // 每个节目一个页面：index.html 是《史记》，med.html 是《文明摇篮地中海》。页面在加载本文件前设 window.ATLAS，
+  // 没设时一切按《史记》的默认值，行为与原来相同。
+  const CFG = Object.assign({
+    sceneDir: "scenes/",                       // 场景文件所在目录（含 index.json）
+    pmtiles: "basemap/modern.pmtiles",         // 今地底图
+    cities: "basemap/modern-cities.geojson",   // 今地城市点
+    maxDataZoom: 8,
+    siteTitle: "历史地图",
+  }, window.ATLAS || {});
+  const index = await getJSON(CFG.sceneDir + "index.json");
+  // ?ep=NNN：按节目期号找场景（期号只在本页面的节目里查，两个节目互不干扰）
   const epParam = params.get("ep") ? String(params.get("ep")).padStart(3, "0") : null;
   const sceneId = params.get("scene") || (epParam && index.episodes[epParam]) || index.default;
-  const scene = await getJSON(`scenes/${sceneId}.json`);
+  const scene = await getJSON(`${CFG.sceneDir}${sceneId}.json`);
   const empty = { polities: [], assertions: [] };
   const [places, polities, control, events] = await Promise.all([
     getJSON(scene.places), scene.polities ? getJSON(scene.polities) : empty,
@@ -26,6 +35,7 @@
   const NUM = "〇一二三四五六七八九十";
   const cn = (n) => n <= 10 ? NUM[n] : n < 20 ? "十" + (n % 10 ? NUM[n % 10] : "")
     : NUM[Math.floor(n / 10)] + "十" + (n % 10 ? NUM[n % 10] : "");
+  // 鲁国纪年：只在场景 time.calendar 以"鲁"开头时显示（吴楚之争场景）
   const luYear = (bce) => bce >= 510 && bce <= 541 ? `鲁昭公${cn(542 - bce) === "一" ? "元" : cn(542 - bce)}年`
     : bce >= 495 && bce <= 509 ? `鲁定公${cn(510 - bce) === "一" ? "元" : cn(510 - bce)}年` : "";
   const fmtDate = (d) => (d.bce != null ? `${d.approx ? "约" : ""}前${d.bce}年` : "") + (d.text ? `　${d.text}` : "");
@@ -75,9 +85,11 @@
     }
     return tOf(d) <= t + 1e-6;
   };
+  // 背景归属的起点早于这一年时，视为场景开始前就已成立。默认 530 是为吴楚场景写的阈值，其他场景可在 time.background_bce 里另设。
+  const BG_BCE = scene.time.background_bce ?? 530;
   const ownerAt = (pid, t, k) => {
     for (const a of byPlace[pid] || []) {
-      const started = a.certainty === "background" && a.from.bce >= 530 ? true : reached(a.from, a.from_event, t, k);
+      const started = a.certainty === "background" && a.from.bce >= BG_BCE ? true : reached(a.from, a.from_event, t, k);
       const ended = a.to ? reached(a.to, a.to_event, t, k) : false;
       if (started && !ended) return a;
     }
@@ -88,7 +100,7 @@
   // ---------- 地图（Leaflet，不依赖 WebGL） ----------
   document.getElementById("scene-title").textContent = scene.title;
   document.getElementById("scene-desc").textContent = scene.description;
-  document.title = `历史地图 · ${scene.short || scene.title}`;
+  document.title = `${CFG.siteTitle} · ${scene.short || scene.title}`;
   // 场景切换、按期跳转
   const sel = document.getElementById("scene-select");
   sel.innerHTML = index.scenes.map((x) => `<option value="${x.id}" ${x.id === sceneId ? "selected" : ""} ${x.ready ? "" : "disabled"}>${x.range}　${x.title}${x.ready ? "" : "（待做）"}</option>`).join("");
@@ -112,7 +124,7 @@
   const CARTO_ATTR = OSM_ATTR + ' &copy; <a href="https://carto.com/attributions">CARTO</a>';
   // 自托管底图：basemap/modern.pmtiles（Protomaps，OpenStreetMap 数据，见 tools/build_modern.sh）。
   // 同一份样式拆成两层：底色（去掉国界省界）在最下，地名标注（只留居民点和水体名）压在误差圈之上。
-  const PM_URL = "basemap/modern.pmtiles";
+  const PM_URL = CFG.pmtiles;
   const PM_ATTR = '<a href="https://protomaps.com">Protomaps</a> ' + OSM_ATTR;
   const selfHosted = () => {
     if (typeof protomapsL === "undefined") return [];
@@ -122,12 +134,12 @@
     // 浅黑普通字体；古地名用黑粗体（见 style.css .lbl），两者一眼可分。
     const lbl = probe.labelRules.filter((r) => r.dataLayer === "water"); // 底图只留水体名；城市名用 modern-cities.geojson 自己画
     return [
-      protomapsL.leafletLayer({ url: PM_URL, paintRules: paint, labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: 8, attribution: "今地对照：" + PM_ATTR }),
-      protomapsL.leafletLayer({ url: PM_URL, paintRules: [], labelRules: lbl, maxDataZoom: 8, pane: "modernLabels", attribution: "" }),
+      protomapsL.leafletLayer({ url: PM_URL, paintRules: paint, labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: CFG.maxDataZoom, attribution: "今地对照：" + PM_ATTR }),
+      protomapsL.leafletLayer({ url: PM_URL, paintRules: [], labelRules: lbl, maxDataZoom: CFG.maxDataZoom, pane: "modernLabels", attribution: "" }),
     ];
   };
   // 现代城市：地级以上市（basemap/modern-cities.geojson，ODbL），浅黑普通字体，任何缩放都显示
-  const cityData = await getJSON("basemap/modern-cities.geojson").catch(() => null);
+  const cityData = await getJSON(CFG.cities).catch(() => null);
   const cities = L.layerGroup(cityData ? cityData.features.map((f) => L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], {
     pane: "modernLabels", interactive: false, keyboard: false,
     icon: L.divIcon({ className: "modern-lbl", html: `<i></i>${f.properties.name}`, iconSize: null }),
@@ -189,7 +201,8 @@
 
   // ---------- 图例 ----------
   // 没有归属数据的场景（如传说时代），按地点类别着色
-  const CATEGORY = { archaeology: ["#a0743c", "考古遗址"], legend: ["#ffffff", "传说地名"], city: ["#5f6f7f", "都邑"] };
+  // 场景可在 categories 里增改类别（如地中海节目的"地区""文献出土地"）
+  const CATEGORY = Object.assign({ archaeology: ["#a0743c", "考古遗址"], legend: ["#ffffff", "传说地名"], city: ["#5f6f7f", "都邑"] }, scene.categories || {});
   const catColor = (f) => (CATEGORY[f.properties.category] || [null])[0];
   const legend = document.getElementById("legend");
   const shown = new Set(control.assertions.map((a) => a.polity));
@@ -300,7 +313,7 @@
   function showInfo(f) {
     const p = f.properties;
     const hist = (byPlace[f.id] || []).map((a) =>
-      `<li>${a.from.bce >= 530 ? "（起点前）" : fmtDate(a.from)} — ${a.to ? fmtDate(a.to) : "…"}：${(polity[a.polity] || { name: a.polity }).name}` +
+      `<li>${a.from.bce >= BG_BCE ? "（起点前）" : fmtDate(a.from)} — ${a.to ? fmtDate(a.to) : "…"}：${(polity[a.polity] || { name: a.polity }).name}` +
       `${a.certainty === "inferred" ? "（推定）" : ""}${a.source && a.source !== "—" ? `<br><span style="color:#6d675c">${a.source}</span>` : ""}</li>`).join("");
     info.innerHTML = `<span class="x">✕</span><h2>${p.title}</h2>
       <div>${p.types.join("、")}｜${p.modern}</div>

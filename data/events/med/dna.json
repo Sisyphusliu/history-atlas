@@ -1,0 +1,241 @@
+{
+ "note": "事件。日期为公元前年份，青铜时代多为约数（approx），所用年表与节目讲稿一致。引文出自节目讲稿或读书笔记里的译文。",
+ "events": [
+  {
+   "id": "otzi",
+   "date": {
+    "bce": 3300,
+    "text": "五千多年前；1991年9月发现",
+    "approx": true
+   },
+   "title": "冰人奥茨",
+   "places": [
+    "otzi",
+    "sardinia"
+   ],
+   "parties": [],
+   "summary": "阿尔卑斯山冰川里的冰人，今天和他基因最接近的是撒丁岛人。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "在今天活着的所有欧洲人里，和他最接近的，不是住在阿尔卑斯山的人，而是撒丁岛人。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ],
+   "route": [
+    "otzi",
+    "sardinia"
+   ]
+  },
+  {
+   "id": "natufian",
+   "date": {
+    "bce": 12000,
+    "text": "约一万四千年前",
+    "approx": true
+   },
+   "title": "纳图夫人",
+   "places": [
+    "natufian"
+   ],
+   "parties": [],
+   "summary": "最早的定居者之一，身上有古老的“基部欧亚人”血统。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "新月沃地有一群特别重要的人，叫纳图夫人，大约一万四千年前，在今天的以色列、约旦一带。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  },
+  {
+   "id": "farmers-west",
+   "date": {
+    "bce": 7000,
+    "text": "约九千年前起",
+    "approx": true
+   },
+   "title": "早期农民西进",
+   "places": [
+    "fertile_farmers",
+    "peloponnese",
+    "sardinia",
+    "iberia"
+   ],
+   "parties": [],
+   "summary": "土耳其一带的农民带着小麦、大麦、羊，先到希腊，一支沿地中海跳岛西进到意大利、西班牙。（路线只表示经过）",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "大约九千年前，土耳其一带的农民，带着小麦、大麦、羊，一路往西走，先到希腊，然后一部分沿着地中海往西，到意大利、到西班牙，一部分沿着多瑙河往北，到德国。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ],
+   "route": [
+    "fertile_farmers",
+    "peloponnese",
+    "sardinia",
+    "iberia"
+   ]
+  },
+  {
+   "id": "iran-farmers",
+   "date": {
+    "bce": 4000,
+    "text": "约六千年前",
+    "approx": true
+   },
+   "title": "伯罗奔尼撒与克里特：偏伊朗的血统",
+   "places": [
+    "zagros",
+    "peloponnese",
+    "crete"
+   ],
+   "parties": [],
+   "summary": "约六千年前伯罗奔尼撒的农民身上多了一种偏伊朗的血统；米诺斯人的祖先可能有一支来自更东边。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "古DNA发现，大约六千年前伯罗奔尼撒的农民，身上多了一种偏伊朗的血统。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  },
+  {
+   "id": "yamnaya",
+   "date": {
+    "bce": 3000,
+    "text": "约五千年前",
+    "approx": true
+   },
+   "title": "颜那亚人",
+   "places": [
+    "zagros",
+    "yamnaya"
+   ],
+   "parties": [],
+   "summary": "伊朗相关的人群和草原上的东欧采猎者混合，形成颜那亚人，坐车放牧，从匈牙利走到阿尔泰山。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "伊朗相关的人群，和草原上原来的东欧采猎者混在一起，大约五千年前，形成了一群新的人，叫颜那亚人。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ],
+   "route": [
+    "zagros",
+    "yamnaya"
+   ]
+  },
+  {
+   "id": "corded-ware",
+   "date": {
+    "bce": 2800,
+    "text": "几百年里",
+    "approx": true
+   },
+   "title": "中欧的人口被换掉大半",
+   "places": [
+    "yamnaya",
+    "corded_ware"
+   ],
+   "parties": [],
+   "summary": "绳纹器文化的人基因约四分之三来自颜那亚人；原因或许是森林未垦，或许是鼠疫，还在研究。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "在中欧，一种叫“绳纹器文化”的人，基因里大约四分之三来自颜那亚人。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ],
+   "route": [
+    "yamnaya",
+    "corded_ware"
+   ]
+  },
+  {
+   "id": "stonehenge-iberia",
+   "date": {
+    "bce": 2500,
+    "text": "约四千五百年前",
+    "approx": true
+   },
+   "title": "巨石阵与伊比利亚",
+   "places": [
+    "stonehenge",
+    "iberia"
+   ],
+   "parties": [],
+   "summary": "钟杯文化从西班牙传到英国后，巨石阵修建者的后代约九成被取代；伊比利亚男性Y染色体约九成来自草原人。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "到那时候，修建巨石阵的那批人的后代，约九成被取代了。"
+    },
+    {
+     "text": "讲稿·第07期",
+     "quote": "总人口里，草原来的成分大约三成，可是男性的Y染色体，约九成来自草原人。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  },
+  {
+   "id": "ie-homeland",
+   "date": {
+    "text": "赖克的猜测（2018）"
+   },
+   "title": "印欧语的老家与赫梯人",
+   "places": [
+    "caucasus_south",
+    "yamnaya",
+    "anatolia"
+   ],
+   "parties": [],
+   "summary": "赖克猜印欧语老家在高加索以南：一支北上成颜那亚人，一支西进安纳托利亚成赫梯人等的祖先。（学者推测，学界仍在争论）",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "赖克在书里提出一个猜测：印欧语的老家，也许更靠南，在高加索山以南，今天的伊朗、亚美尼亚一带。"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  },
+  {
+   "id": "mitanni-gods",
+   "date": {
+    "text": "第三卷细讲"
+   },
+   "title": "米坦尼：梵语名字的领主",
+   "places": [
+    "mitanni"
+   ],
+   "parties": [],
+   "summary": "米坦尼约九成是胡里人，统治者是一成驾驭战车的领主，名字能用梵语解释，条约里请来密多罗、伐楼那、因陀罗作证。",
+   "sources": [
+    {
+     "text": "讲稿·第07期",
+     "quote": "这些领主和米坦尼的国王们，名字能用梵语解释"
+    }
+   ],
+   "episodes": [
+    "007"
+   ]
+  }
+ ]
+}

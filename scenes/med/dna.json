@@ -1,0 +1,54 @@
+{
+ "id": "dna",
+ "title": "古DNA：地中海人从哪里来",
+ "short": "地中海人从哪里来",
+ "description": "第7期：冰人奥茨与撒丁岛人、一万年前的四群人、农民跳岛西进、颜那亚人与草原浪潮、印欧语与赫梯。年代为距今约数折算，只示先后。基因不等于语言，地区用大圈表示大致范围。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   25.0,
+   43.0
+  ],
+  "zoom": 3.7
+ },
+ "places": "data/places/med/dna.geojson",
+ "events": "data/events/med/dna.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "007",
+   "title": "地中海人从哪里来"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

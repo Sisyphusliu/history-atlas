@@ -1,0 +1,474 @@
+{
+ "type": "FeatureCollection",
+ "name": "马里与卡内什：兄弟国王的家事",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "mari",
+   "properties": {
+    "title": "马里",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "马里"
+     }
+    ],
+    "modern": "叙利亚代尔祖尔省 Tell Hariri",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "兹姆里—利姆的王宫与两万多块泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.887,
+     34.549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shubat_enlil",
+   "properties": {
+    "title": "舒巴特—恩利尔",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "舒巴特—恩利尔"
+     }
+    ],
+    "modern": "叙利亚哈塞克省 Tell Leilan",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "沙姆希—阿达德的都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.917,
+     36.957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "babylon",
+   "properties": {
+    "title": "巴比伦",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "巴比伦"
+     }
+    ],
+    "modern": "伊拉克希拉北",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "汉谟拉比的都城；遗址下沉，档案在地下水位以下",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.421,
+     32.536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "larsa",
+   "properties": {
+    "title": "拉尔萨",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "拉尔萨"
+     }
+    ],
+    "modern": "伊拉克 Tell Senkereh",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.853,
+     31.286
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "eshnunna",
+   "properties": {
+    "title": "埃什努纳",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "埃什努纳"
+     }
+    ],
+    "modern": "伊拉克 Tell Asmar",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.73,
+     33.484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aleppo",
+   "properties": {
+    "title": "阿勒颇（延哈德）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "阿勒颇（延哈德）"
+     }
+    ],
+    "modern": "叙利亚阿勒颇",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "延哈德王国的中心",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.162,
+     36.199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qatna",
+   "properties": {
+    "title": "卡特纳",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡特纳"
+     }
+    ],
+    "modern": "叙利亚霍姆斯东北 Tell Mishrife",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.847,
+     34.836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ugarit",
+   "properties": {
+    "title": "乌加里特",
+    "types": [
+     "港口城邦遗址"
+    ],
+    "names": [
+     {
+      "toponym": "乌加里特"
+     }
+    ],
+    "modern": "叙利亚拉塔基亚北 Ras Shamra",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1929年犁地犁出；毁灭层、日食泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.784,
+     35.602
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sippar",
+   "properties": {
+    "title": "西帕尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "西帕尔"
+     }
+    ],
+    "modern": "伊拉克 Tell Abu Habbah",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "杨西卜—阿杜在此觐见汉谟拉比",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.252,
+     33.059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "crete",
+   "properties": {
+    "title": "克里特（卡普塔拉）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "克里特（卡普塔拉）"
+     }
+    ],
+    "modern": "希腊克里特岛",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "埃及叫克弗悌乌，两河叫卡普塔鲁/卡普塔拉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ur",
+   "properties": {
+    "title": "乌尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "乌尔"
+     }
+    ],
+    "modern": "伊拉克济加尔省 Tell el-Muqayyar",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "月神庙；恩赫杜安娜；埃—纳西尔的“老街1号”",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.103,
+     30.962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dilmun",
+   "properties": {
+    "title": "迪尔蒙",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "迪尔蒙"
+     }
+    ],
+    "modern": "约在今巴林及对面的阿拉伯海岸",
+    "certainty": "approx",
+    "uncertainty_km": 60,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.55,
+     26.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ashur",
+   "properties": {
+    "title": "阿舒尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "阿舒尔"
+     }
+    ],
+    "modern": "伊拉克萨拉丁省 Qal'at Sherqat",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "亚述商人出发地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.262,
+     35.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kanesh",
+   "properties": {
+    "title": "卡内什（涅莎）",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡内什（涅莎）"
+     }
+    ],
+    "modern": "土耳其开塞利东北 Kültepe",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "亚述商人区与约两万三千块泥板；赫梯人自称来自涅莎",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.633,
+     38.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hattusa",
+   "properties": {
+    "title": "哈图沙",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "哈图沙"
+     }
+    ],
+    "modern": "土耳其乔鲁姆省 Boğazkale",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "赫梯都城，1906年开始发掘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.615,
+     40.019
+    ]
+   }
+  }
+ ]
+}

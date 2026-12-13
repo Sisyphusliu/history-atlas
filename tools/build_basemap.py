@@ -2,7 +2,8 @@
 """从 Natural Earth（公有领域）裁出底图。
 
 用法：
-  python3 tools/build_basemap.py <natural-earth-geojson 所在目录> [西 南 东 北]
+  python3 tools/build_basemap.py <natural-earth-geojson 所在目录> [西 南 东 北] [输出目录]
+  地中海节目：python3 tools/build_basemap.py <目录> -12 18 78 56 basemap/med
 
 需要的文件（v5.1.2，https://github.com/nvkelso/natural-earth-vector/tree/master/geojson ）：
   ne_10m_coastline.geojson
@@ -81,7 +82,10 @@ def round_poly(geom):
 
 def main():
     src = sys.argv[1]
+    global OUT
     b = [float(x) for x in sys.argv[2:6]] if len(sys.argv) >= 6 else [92.0, 20.0, 127.0, 45.0]
+    if len(sys.argv) >= 7:
+        OUT = sys.argv[6]
     os.makedirs(OUT, exist_ok=True)
 
     def load(name):

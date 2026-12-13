@@ -1,0 +1,62 @@
+{
+ "default": "stage",
+ "scenes": [
+  {
+   "id": "stage",
+   "title": "舞台与航线：从尼罗河到撒丁岛",
+   "range": "001—003",
+   "ready": true
+  },
+  {
+   "id": "sources",
+   "title": "文献和遗址出土地：我们怎么知道的",
+   "range": "004—006",
+   "ready": true
+  },
+  {
+   "id": "dna",
+   "title": "古DNA：地中海人从哪里来",
+   "range": "007—007",
+   "ready": true
+  },
+  {
+   "id": "cedar-ebla-akkad",
+   "title": "雪松、驴与第一批外交：比布鲁斯、埃勃拉、阿卡德",
+   "range": "008—010",
+   "ready": true
+  },
+  {
+   "id": "collapse-2200",
+   "title": "前2200：第一次大崩溃",
+   "range": "011—011",
+   "ready": true
+  },
+  {
+   "id": "mari-kanesh",
+   "title": "马里与卡内什：兄弟国王的家事",
+   "range": "012—012",
+   "ready": true
+  },
+  {
+   "id": "prelude-1177",
+   "title": "前1177序曲：拉美西斯三世第八年",
+   "range": "013—013",
+   "ready": true
+  }
+ ],
+ "episodes": {
+  "001": "stage",
+  "002": "stage",
+  "003": "stage",
+  "004": "sources",
+  "005": "sources",
+  "006": "sources",
+  "007": "dna",
+  "008": "cedar-ebla-akkad",
+  "009": "cedar-ebla-akkad",
+  "010": "cedar-ebla-akkad",
+  "011": "collapse-2200",
+  "012": "mari-kanesh",
+  "013": "prelude-1177"
+ }
+}

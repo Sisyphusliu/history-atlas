@@ -1,0 +1,453 @@
+{
+ "type": "FeatureCollection",
+ "name": "古DNA：地中海人从哪里来",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "otzi",
+   "properties": {
+    "title": "冰人奥茨发现地",
+    "types": [
+     "冰川"
+    ],
+    "names": [
+     {
+      "toponym": "冰人奥茨发现地"
+     }
+    ],
+    "modern": "意大利、奥地利交界的阿尔卑斯山，海拔三千多米",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1991年9月被登山者发现",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.84,
+     46.779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sardinia",
+   "properties": {
+    "title": "撒丁岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "撒丁岛"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fertile_farmers",
+   "properties": {
+    "title": "新月沃地的早期农民",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "新月沃地的早期农民"
+     }
+    ],
+    "modern": "土耳其南部、叙利亚、以色列一带",
+    "certainty": "approx",
+    "uncertainty_km": 250,
+    "basis": "四群人之一，约九千年前开始向西扩张",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0,
+     37.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zagros",
+   "properties": {
+    "title": "伊朗的早期农民",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "伊朗的早期农民"
+     }
+    ],
+    "modern": "伊朗西部扎格罗斯山一带",
+    "certainty": "approx",
+    "uncertainty_km": 250,
+    "basis": "四群人之一",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5,
+     34.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "natufian",
+   "properties": {
+    "title": "纳图夫人的家园",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "纳图夫人的家园"
+     }
+    ],
+    "modern": "以色列、约旦一带",
+    "certainty": "approx",
+    "uncertainty_km": 120,
+    "basis": "约一万四千年前最早的定居者之一",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5,
+     31.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "peloponnese",
+   "properties": {
+    "title": "伯罗奔尼撒",
+    "types": [
+     "半岛"
+    ],
+    "names": [
+     {
+      "toponym": "伯罗奔尼撒"
+     }
+    ],
+    "modern": "希腊南部",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "最早的农民里多了偏伊朗的血统",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.3,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "crete",
+   "properties": {
+    "title": "克里特（卡普塔拉）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "克里特（卡普塔拉）"
+     }
+    ],
+    "modern": "希腊克里特岛",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "埃及叫克弗悌乌，两河叫卡普塔鲁/卡普塔拉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "iberia",
+   "properties": {
+    "title": "伊比利亚半岛",
+    "types": [
+     "半岛"
+    ],
+    "names": [
+     {
+      "toponym": "伊比利亚半岛"
+     }
+    ],
+    "modern": "西班牙和葡萄牙",
+    "certainty": "good",
+    "uncertainty_km": 350,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "yamnaya",
+   "properties": {
+    "title": "颜那亚人的草原",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "颜那亚人的草原"
+     }
+    ],
+    "modern": "黑海、里海北边的草原",
+    "certainty": "approx",
+    "uncertainty_km": 450,
+    "basis": "约五千年前形成",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "corded_ware",
+   "properties": {
+    "title": "绳纹器文化（中欧）",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "绳纹器文化（中欧）"
+     }
+    ],
+    "modern": "中欧",
+    "certainty": "approx",
+    "uncertainty_km": 350,
+    "basis": "基因里约四分之三来自颜那亚人",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0,
+     51.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "stonehenge",
+   "properties": {
+    "title": "巨石阵",
+    "types": [
+     "巨石建筑"
+    ],
+    "names": [
+     {
+      "toponym": "巨石阵"
+     }
+    ],
+    "modern": "英国威尔特郡",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "修建者的后代约九成被取代",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.826,
+     51.179
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "caucasus_south",
+   "properties": {
+    "title": "高加索以南",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "高加索以南"
+     }
+    ],
+    "modern": "今伊朗西北、亚美尼亚一带",
+    "certainty": "approx",
+    "uncertainty_km": 250,
+    "basis": "赖克推测的印欧语老家",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0,
+     39.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "anatolia",
+   "properties": {
+    "title": "安纳托利亚",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "安纳托利亚"
+     }
+    ],
+    "modern": "土耳其亚洲部分",
+    "certainty": "good",
+    "uncertainty_km": 280,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.5,
+     38.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mitanni",
+   "properties": {
+    "title": "米坦尼",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "米坦尼"
+     }
+    ],
+    "modern": "叙利亚东北、土耳其东南一带",
+    "certainty": "approx",
+    "uncertainty_km": 200,
+    "basis": "首都至今没找到",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.5,
+     36.7
+    ]
+   }
+  }
+ ]
+}

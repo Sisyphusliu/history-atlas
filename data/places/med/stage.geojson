@@ -1,0 +1,1104 @@
+{
+ "type": "FeatureCollection",
+ "name": "舞台与航线：从尼罗河到撒丁岛",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "karabel",
+   "properties": {
+    "title": "卡拉贝尔石刻",
+    "types": [
+     "石刻"
+    ],
+    "names": [
+     {
+      "toponym": "卡拉贝尔石刻"
+     }
+    ],
+    "modern": "土耳其伊兹密尔东 Karabel 山口",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "米拉国王塔尔卡斯纳瓦像；希罗多德以为是埃及法老",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.43,
+     38.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hattusa",
+   "properties": {
+    "title": "哈图沙",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "哈图沙"
+     }
+    ],
+    "modern": "土耳其乔鲁姆省 Boğazkale",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "赫梯都城，1906年开始发掘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.615,
+     40.019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ugarit",
+   "properties": {
+    "title": "乌加里特",
+    "types": [
+     "港口城邦遗址"
+    ],
+    "names": [
+     {
+      "toponym": "乌加里特"
+     }
+    ],
+    "modern": "叙利亚拉塔基亚北 Ras Shamra",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1929年犁地犁出；毁灭层、日食泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.784,
+     35.602
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "uluburun",
+   "properties": {
+    "title": "乌鲁布伦沉船",
+    "types": [
+     "沉船"
+    ],
+    "names": [
+     {
+      "toponym": "乌鲁布伦沉船"
+     }
+    ],
+    "modern": "土耳其安塔利亚省卡什附近海底",
+    "certainty": "approx",
+    "uncertainty_km": 5,
+    "basis": "1982年采海绵的少年发现",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "shipwreck"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.68,
+     36.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pylos",
+   "properties": {
+    "title": "皮洛斯",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "皮洛斯"
+     }
+    ],
+    "modern": "希腊美塞尼亚 Ano Englianos",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "线形文字B账本；2015年未被盗的武士墓",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.698,
+     37.028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "troy",
+   "properties": {
+    "title": "特洛伊（维鲁萨？）",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "特洛伊（维鲁萨？）"
+     }
+    ],
+    "modern": "土耳其恰纳卡莱省 Hisarlık",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "维鲁萨即特洛伊是多数学者的看法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.239,
+     39.957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ithaca",
+   "properties": {
+    "title": "伊萨卡",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "伊萨卡"
+     }
+    ],
+    "modern": "希腊伊萨基岛",
+    "certainty": "approx",
+    "uncertainty_km": 12,
+    "basis": "奥德修斯的家乡；前2200年后的船图",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7,
+     38.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sicily",
+   "properties": {
+    "title": "西西里",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "西西里"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sardinia",
+   "properties": {
+    "title": "撒丁岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "撒丁岛"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "iberia",
+   "properties": {
+    "title": "伊比利亚半岛",
+    "types": [
+     "半岛"
+    ],
+    "names": [
+     {
+      "toponym": "伊比利亚半岛"
+     }
+    ],
+    "modern": "西班牙和葡萄牙",
+    "certainty": "good",
+    "uncertainty_km": 350,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gibraltar",
+   "properties": {
+    "title": "直布罗陀",
+    "types": [
+     "海峡"
+    ],
+    "names": [
+     {
+      "toponym": "直布罗陀"
+     }
+    ],
+    "modern": "直布罗陀海峡",
+    "certainty": "good",
+    "uncertainty_km": 10,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.35,
+     36.14
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "medinet_habu",
+   "properties": {
+    "title": "美迪奈特·哈布",
+    "types": [
+     "神庙"
+    ],
+    "names": [
+     {
+      "toponym": "美迪奈特·哈布"
+     }
+    ],
+    "modern": "埃及卢克索尼罗河西岸",
+    "certainty": "good",
+    "uncertainty_km": 1,
+    "basis": "拉美西斯三世的停灵庙，墙上刻海上民族之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.601,
+     25.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "carchemish",
+   "properties": {
+    "title": "卡开密什",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡开密什"
+     }
+    ],
+    "modern": "土耳其、叙利亚交界 Jerablus 附近",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "伍利与劳伦斯发掘；没有前1177前后的毁灭层",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.016,
+     36.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "megiddo",
+   "properties": {
+    "title": "美吉多",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "美吉多"
+     }
+    ],
+    "modern": "以色列 Tel Megiddo",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "《启示录》的哈米吉多顿；克莱因发掘多年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.185,
+     32.585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ebla",
+   "properties": {
+    "title": "埃勃拉",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "埃勃拉"
+     }
+    ],
+    "modern": "叙利亚伊德利卜省 Tell Mardikh",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1968年石像铭文定名；1975年出土档案",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.798,
+     35.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cyprus",
+   "properties": {
+    "title": "塞浦路斯（阿拉西亚）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "塞浦路斯（阿拉西亚）"
+     }
+    ],
+    "modern": "塞浦路斯",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "产铜；古代近东叫阿拉西亚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.2,
+     35.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "egypt",
+   "properties": {
+    "title": "埃及",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "埃及"
+     }
+    ],
+    "modern": "埃及",
+    "certainty": "good",
+    "uncertainty_km": 250,
+    "basis": "尼罗河两岸的绿带和三角洲",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.2,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delta",
+   "properties": {
+    "title": "尼罗河三角洲",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "尼罗河三角洲"
+     }
+    ],
+    "modern": "埃及北部",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "三角洲；今天的海岸线和古代不同",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.0,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "byblos",
+   "properties": {
+    "title": "比布鲁斯",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "比布鲁斯"
+     }
+    ],
+    "modern": "黎巴嫩朱拜勒 Jbeil",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "与埃及往来最早的港口",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.644,
+     34.119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sidon",
+   "properties": {
+    "title": "西顿",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "西顿"
+     }
+    ],
+    "modern": "黎巴嫩赛达 Saida",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.371,
+     33.563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tyre",
+   "properties": {
+    "title": "推罗",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "推罗"
+     }
+    ],
+    "modern": "黎巴嫩苏尔 Sour",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.195,
+     33.271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lebanon_mts",
+   "properties": {
+    "title": "黎巴嫩山（雪松）",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "黎巴嫩山（雪松）"
+     }
+    ],
+    "modern": "黎巴嫩",
+    "certainty": "good",
+    "uncertainty_km": 40,
+    "basis": "雪松产地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.95,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kadesh",
+   "properties": {
+    "title": "卡叠什",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡叠什"
+     }
+    ],
+    "modern": "叙利亚霍姆斯西南 Tell Nebi Mend",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "卡叠什之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.558,
+     34.561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aleppo",
+   "properties": {
+    "title": "阿勒颇（延哈德）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "阿勒颇（延哈德）"
+     }
+    ],
+    "modern": "叙利亚阿勒颇",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "延哈德王国的中心",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.162,
+     36.199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qatna",
+   "properties": {
+    "title": "卡特纳",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡特纳"
+     }
+    ],
+    "modern": "叙利亚霍姆斯东北 Tell Mishrife",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.847,
+     34.836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "babylon",
+   "properties": {
+    "title": "巴比伦",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "巴比伦"
+     }
+    ],
+    "modern": "伊拉克希拉北",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "汉谟拉比的都城；遗址下沉，档案在地下水位以下",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.421,
+     32.536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ashur",
+   "properties": {
+    "title": "阿舒尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "阿舒尔"
+     }
+    ],
+    "modern": "伊拉克萨拉丁省 Qal'at Sherqat",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "亚述商人出发地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.262,
+     35.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "assuwa",
+   "properties": {
+    "title": "阿苏瓦",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "阿苏瓦"
+     }
+    ],
+    "modern": "土耳其西部",
+    "certainty": "approx",
+    "uncertainty_km": 120,
+    "basis": "二十多国的联盟；“亚细亚”一词可能由此而来",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.8,
+     38.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dardanelles",
+   "properties": {
+    "title": "达达尼尔海峡",
+    "types": [
+     "海峡"
+    ],
+    "names": [
+     {
+      "toponym": "达达尼尔海峡"
+     }
+    ],
+    "modern": "土耳其",
+    "certainty": "good",
+    "uncertainty_km": 25,
+    "basis": "海流由北向南，船要在特洛伊脚下等南风",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aegean",
+   "properties": {
+    "title": "爱琴海",
+    "types": [
+     "海"
+    ],
+    "names": [
+     {
+      "toponym": "爱琴海"
+     }
+    ],
+    "modern": "希腊与土耳其之间",
+    "certainty": "good",
+    "uncertainty_km": 200,
+    "basis": "上千座岛，适合航海",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3,
+     38.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "crete",
+   "properties": {
+    "title": "克里特（卡普塔拉）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "克里特（卡普塔拉）"
+     }
+    ],
+    "modern": "希腊克里特岛",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "埃及叫克弗悌乌，两河叫卡普塔鲁/卡普塔拉",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9,
+     35.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mycenae",
+   "properties": {
+    "title": "迈锡尼",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "迈锡尼"
+     }
+    ],
+    "modern": "希腊阿尔戈利斯",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.756,
+     37.731
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tiryns",
+   "properties": {
+    "title": "梯林斯",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "梯林斯"
+     }
+    ],
+    "modern": "希腊阿尔戈利斯",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8,
+     37.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thebes_gr",
+   "properties": {
+    "title": "底比斯（希腊）",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "底比斯（希腊）"
+     }
+    ],
+    "modern": "希腊维奥蒂亚省底比斯",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.319,
+     38.321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "libya",
+   "properties": {
+    "title": "利比亚人之地",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "利比亚人之地"
+     }
+    ],
+    "modern": "埃及以西的北非海岸",
+    "certainty": "approx",
+    "uncertainty_km": 300,
+    "basis": "埃及人笔下的利比亚人",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0,
+     31.0
+    ]
+   }
+  }
+ ]
+}

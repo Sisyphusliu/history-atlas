@@ -1,0 +1,481 @@
+{
+ "type": "FeatureCollection",
+ "name": "前1177序曲：拉美西斯三世第八年",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "medinet_habu",
+   "properties": {
+    "title": "美迪奈特·哈布",
+    "types": [
+     "神庙"
+    ],
+    "names": [
+     {
+      "toponym": "美迪奈特·哈布"
+     }
+    ],
+    "modern": "埃及卢克索尼罗河西岸",
+    "certainty": "good",
+    "uncertainty_km": 1,
+    "basis": "拉美西斯三世的停灵庙，墙上刻海上民族之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.601,
+     25.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "valley_kings",
+   "properties": {
+    "title": "帝王谷",
+    "types": [
+     "王陵"
+    ],
+    "names": [
+     {
+      "toponym": "帝王谷"
+     }
+    ],
+    "modern": "埃及卢克索尼罗河西岸",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "新王国法老的陵墓区",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.601,
+     25.74
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "deir_medina",
+   "properties": {
+    "title": "修陵工匠村",
+    "types": [
+     "村落"
+    ],
+    "names": [
+     {
+      "toponym": "修陵工匠村"
+     }
+    ],
+    "modern": "埃及卢克索西岸 Deir el-Medina",
+    "certainty": "good",
+    "uncertainty_km": 1,
+    "basis": "修帝王谷陵墓的工匠居住地，拉美西斯三世第二十九年工人罢工",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.601,
+     25.728
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thebes",
+   "properties": {
+    "title": "底比斯",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "底比斯"
+     }
+    ],
+    "modern": "埃及卢克索",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "新王国的宗教中心，阿马尔奈书信时代法老在此接见使者",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.657,
+     25.719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delta",
+   "properties": {
+    "title": "尼罗河三角洲",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "尼罗河三角洲"
+     }
+    ],
+    "modern": "埃及北部",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "三角洲；今天的海岸线和古代不同",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.0,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hattusa",
+   "properties": {
+    "title": "哈图沙",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "哈图沙"
+     }
+    ],
+    "modern": "土耳其乔鲁姆省 Boğazkale",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "赫梯都城，1906年开始发掘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.615,
+     40.019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qode",
+   "properties": {
+    "title": "廓德（基祖瓦特纳？）",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "廓德（基祖瓦特纳？）"
+     }
+    ],
+    "modern": "可能在今土耳其东南奇里乞亚一带",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "克莱因：可能就是古代的基祖瓦特纳",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3,
+     37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "carchemish",
+   "properties": {
+    "title": "卡开密什",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡开密什"
+     }
+    ],
+    "modern": "土耳其、叙利亚交界 Jerablus 附近",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "伍利与劳伦斯发掘；没有前1177前后的毁灭层",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.016,
+     36.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "arzawa",
+   "properties": {
+    "title": "阿尔扎瓦",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "阿尔扎瓦"
+     }
+    ],
+    "modern": "安纳托利亚西部",
+    "certainty": "approx",
+    "uncertainty_km": 120,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.3,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cyprus",
+   "properties": {
+    "title": "塞浦路斯（阿拉西亚）",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "塞浦路斯（阿拉西亚）"
+     }
+    ],
+    "modern": "塞浦路斯",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "产铜；古代近东叫阿拉西亚",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.2,
+     35.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "amurru",
+   "properties": {
+    "title": "阿姆鲁",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "阿姆鲁"
+     }
+    ],
+    "modern": "叙利亚北部海岸（今叙利亚、黎巴嫩交界一带）",
+    "certainty": "approx",
+    "uncertainty_km": 50,
+    "basis": "拉美西斯三世铭文说其民被屠戮",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.95,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sicily",
+   "properties": {
+    "title": "西西里",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "西西里"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sardinia",
+   "properties": {
+    "title": "撒丁岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "撒丁岛"
+     }
+    ],
+    "modern": "意大利",
+    "certainty": "good",
+    "uncertainty_km": 110,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aegean",
+   "properties": {
+    "title": "爱琴海",
+    "types": [
+     "海"
+    ],
+    "names": [
+     {
+      "toponym": "爱琴海"
+     }
+    ],
+    "modern": "希腊与土耳其之间",
+    "certainty": "good",
+    "uncertainty_km": 200,
+    "basis": "上千座岛，适合航海",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3,
+     38.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "anatolia",
+   "properties": {
+    "title": "安纳托利亚",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "安纳托利亚"
+     }
+    ],
+    "modern": "土耳其亚洲部分",
+    "certainty": "good",
+    "uncertainty_km": 280,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.5,
+     38.8
+    ]
+   }
+  }
+ ]
+}

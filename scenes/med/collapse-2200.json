@@ -1,0 +1,54 @@
+{
+ "id": "collapse-2200",
+ "title": "前2200：第一次大崩溃",
+ "short": "前2200第一次大崩溃",
+ "description": "第11期：4.2千年事件。埃及古王国、阿卡德帝国、爱琴海和西地中海的社会几乎同时倒下；灵活的农牧民、切蒂纳航海者和克里特活了下来。年代均为约数。中国的良渚、石家河、陶寺和二里头在底图范围外，只在讲稿里对照。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   20.0,
+   36.0
+  ],
+  "zoom": 4.0
+ },
+ "places": "data/places/med/collapse-2200.geojson",
+ "events": "data/events/med/collapse-2200.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "011",
+   "title": "前2200：第一次大崩溃"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

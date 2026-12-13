@@ -1,0 +1,157 @@
+{
+ "note": "事件。日期为公元前年份，青铜时代多为约数（approx），所用年表与节目讲稿一致。引文出自节目讲稿或读书笔记里的译文。",
+ "events": [
+  {
+   "id": "sea-peoples-origin",
+   "date": {
+    "text": "起源两说"
+   },
+   "title": "他们从哪儿来？",
+   "places": [
+    "sicily",
+    "sardinia",
+    "aegean",
+    "anatolia",
+    "cyprus"
+   ],
+   "parties": [],
+   "summary": "一说西边的西西里、撒丁岛和意大利，一说爱琴海、安纳托利亚西部、塞浦路斯；至今没找到他们的出发地。",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "一种说法是西边，西西里、撒丁岛和意大利；另一种说是爱琴海、安纳托利亚西部，甚至塞浦路斯和东地中海本地。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "inscription-places",
+   "date": {
+    "bce": 1177,
+    "text": "拉美西斯三世第八年",
+    "approx": true
+   },
+   "title": "铭文里点名的地方",
+   "places": [
+    "hattusa",
+    "qode",
+    "carchemish",
+    "arzawa",
+    "cyprus",
+    "amurru"
+   ],
+   "parties": [],
+   "summary": "赫梯、廓德（可能是基祖瓦特纳）、卡开密什、阿尔扎瓦、阿拉西亚（塞浦路斯），以及异邦人扎营的阿姆鲁。卡开密什其实没有被毁（第2期）。",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "异邦之人在他们的岛屿上一起密谋"
+    },
+    {
+     "text": "讲稿·第13期",
+     "quote": "异邦人在阿姆鲁扎营，那里的人惨遭屠戮，那地方就像从来没存在过。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "battle-delta",
+   "date": {
+    "bce": 1177,
+    "text": "拉美西斯三世第八年",
+    "approx": true
+   },
+   "title": "三角洲的陆战与海战",
+   "places": [
+    "delta",
+    "amurru"
+   ],
+   "parties": [],
+   "summary": "多数专家认为陆战和海战大概在尼罗河三角洲或附近同时打；也有学者认为是海上民族打的伏击。布罗德班克把海战定在约前1179年。（路线只表示方向）",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "布罗德班克说这场三角洲海战发生在大约公元前1179年。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ],
+   "route": [
+    "amurru",
+    "delta"
+   ]
+  },
+  {
+   "id": "medinet-habu",
+   "date": {
+    "text": "停灵庙"
+   },
+   "title": "美迪奈特·哈布：刻在墙上的战争",
+   "places": [
+    "medinet_habu",
+    "valley_kings"
+   ],
+   "parties": [],
+   "summary": "拉美西斯三世的停灵庙，在帝王谷附近的河西平地上；墙上刻着海上民族的长相、船、牛车和海战。",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "拉美西斯三世的停灵庙，就是美迪奈特·哈布。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "strike",
+   "date": {
+    "bce": 1155,
+    "text": "拉美西斯三世在位第二十九年",
+    "approx": true
+   },
+   "title": "修陵工匠罢工",
+   "places": [
+    "deir_medina"
+   ],
+   "parties": [],
+   "summary": "大旱让尼罗河水变少，饥荒、欠薪，修帝王谷陵墓的工匠罢工示威。",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "拉美西斯三世在位第二十九年，在帝王谷修陵墓的工匠村，工人们罢工、示威。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  },
+  {
+   "id": "assassination",
+   "date": {
+    "bce": 1153,
+    "text": "拉美西斯三世在位第三十二年"
+   },
+   "title": "拉美西斯三世之死",
+   "places": [
+    "thebes"
+   ],
+   "parties": [],
+   "summary": "死于一场宫廷阴谋；死因与“男子E”留到第206期。",
+   "sources": [
+    {
+     "text": "讲稿·第13期",
+     "quote": "在位第三十二年，公元前1153年，他死于一场宫廷阴谋。"
+    }
+   ],
+   "episodes": [
+    "013"
+   ]
+  }
+ ]
+}

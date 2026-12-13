@@ -1,0 +1,54 @@
+{
+ "id": "prelude-1177",
+ "title": "前1177序曲：拉美西斯三世第八年",
+ "short": "前1177序曲",
+ "description": "第13期：克莱因原书序曲开头。海上民族的起源两说、拉美西斯三世铭文里点名的地方、三角洲之战、美迪奈特·哈布神庙，以及拉美西斯三世的结局。廓德、阿尔扎瓦、阿姆鲁是大致区域。按讲稿的顺序走。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   32.0,
+   33.5
+  ],
+  "zoom": 4.7
+ },
+ "places": "data/places/med/prelude-1177.geojson",
+ "events": "data/events/med/prelude-1177.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "013",
+   "title": "拉美西斯三世第八年"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

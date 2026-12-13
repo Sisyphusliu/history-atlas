@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 # 用法：python3 tools/extract_cities.py basemap/modern.pmtiles basemap/modern-cities.geojson
-# 范围在下方 W, Sth, E_, N，与 build_modern.sh 的默认范围一致。
-# 从 PMTiles（MVT）第8级 places 图层取出 capital=2/4/5 的城市点。只用标准库。
+#       python3 tools/extract_cities.py basemap/med/modern.pmtiles basemap/med/modern-cities.geojson world -10,20,65,48 [人口等级下限]
+# 中国（默认）：范围 93,22,126,43，与 build_modern.sh 的默认范围一致；从第8级 places 图层取出 capital=2/4/5 的城市点（地级以上）。
+# world：按国家首都（capital=2/yes）和人口等级不低于下限（默认 13，约百万人口）的大城市取，名字优先用简体中文名。只用标准库。
 import sys, gzip, json, math, collections
 path, out = sys.argv[1], sys.argv[2]
+MODE = sys.argv[3] if len(sys.argv) > 3 else "china"
+MINRANK = int(sys.argv[5]) if len(sys.argv) > 5 else 12
+# OSM 里部分城市只有繁体中文名：常见字转简体
+T2S = str.maketrans("貝魯溫麥納薩爾開凱歐倫蘇達亞傑蘭維馬頓島灣門東圖茲齊羅諾賽瑪敘濟運爾義亞頭葉陽傳區劃縣鎮", "贝鲁温麦纳萨尔开凯欧伦苏达亚杰兰维马顿岛湾门东图兹齐罗诺赛玛叙济运尔义亚头叶阳传区划县镇")
 f = open(path, "rb"); H = f.read(127)
 u64 = lambda o: int.from_bytes(H[o:o+8], "little")
 root_off, root_len, meta_off, meta_len, leaf_off, leaf_len, data_off = (u64(i) for i in (8,16,24,32,40,48,56))
@@ -66,7 +71,7 @@ def packed(b):
     i = 0; r = []
     while i < len(b): v, i = varint(b, i); r.append(v)
     return r
-Z = 8; W, Sth, E_, N = 93, 22, 126, 43
+Z = 8; W, Sth, E_, N = (93, 22, 126, 43) if len(sys.argv) <= 4 else tuple(float(v) for v in sys.argv[4].split(","))
 def lon2x(l): return int((l + 180) / 360 * 2**Z)
 def lat2y(a): r = math.radians(a); return int((1 - math.log(math.tan(r) + 1/math.cos(r)) / math.pi) / 2 * 2**Z)
 res = {}
@@ -87,6 +92,22 @@ for x in range(lon2x(W), lon2x(E_) + 1):
                     if a == 2: tags = packed(v)
                     if a == 4: geom = packed(v)
                 p = {keys[tags[i]]: vals[tags[i+1]] for i in range(0, len(tags), 2)}
+                if MODE == "world":
+                    cap = str(p.get("capital", ""))
+                    big = p.get("kind") == "locality" and (p.get("population_rank") or 0) >= MINRANK
+                    if cap not in ("2", "yes") and not big: continue
+                    gx = (geom[1] >> 1) ^ -(geom[1] & 1); gy = (geom[2] >> 1) ^ -(geom[2] & 1)
+                    px = (x + gx / ext) / 2**Z; py = (y + gy / ext) / 2**Z
+                    lon = px * 360 - 180; lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * py))))
+                    nm = p.get("name:zh-Hans") or p.get("name:zh") or ""
+                    nm = nm.translate(T2S)
+                    # 只留有中文名的（没有中文名的多是大城市里的区，或只有本地文字名）
+                    if not nm or not all("\u4e00" <= ch <= "\u9fff" or ch in "·-" for ch in nm): continue
+                    if not (W <= lon <= E_ and Sth <= lat <= N): continue
+                    rank = "首都" if cap in ("2", "yes") else "大城市"
+                    if nm not in res or rank == "首都":
+                        res[nm] = {"type": "Feature", "properties": {"name": nm, "rank": rank}, "geometry": {"type": "Point", "coordinates": [round(lon, 3), round(lat, 3)]}}
+                    continue
                 # OSM 里个别地级市只标了政府驻地的区，按驻地补回
                 SEAT = {"肃州区": "酒泉市"}
                 if p.get("name") in SEAT: p["name"] = p["name:zh-Hans"] = SEAT[p["name"]]; p["capital"] = "5"
@@ -108,6 +129,11 @@ for x in range(lon2x(W), lon2x(E_) + 1):
                 rank = "地级市" if cap == "5" else "省会、直辖市"
                 res[nm] = {"type": "Feature", "properties": {"name": nm, "rank": rank}, "geometry": {"type": "Point", "coordinates": [round(lon, 3), round(lat, 3)]}}
 print(collections.Counter(v["properties"]["rank"] for v in res.values()), len(res))
+if MODE == "world":
+    json.dump({"type": "FeatureCollection", "license": "ODbL 1.0 — © OpenStreetMap contributors（经 Protomaps 底图，build 20261212）",
+               "note": f"今地对照用的城市点，只用于显示，不并入 data/。由第8级 places 图层取出：国家首都，以及人口等级不低于 {MINRANK} 的城市；名字优先用简体中文名。",
+               "features": list(res.values())}, open(out, "w"), ensure_ascii=False)
+    sys.exit(0)
 json.dump({"type": "FeatureCollection", "license": "ODbL 1.0 — © OpenStreetMap contributors（经 Protomaps 底图，build 20261129）",
            "note": "今地对照用的地级以上城市点，只用于显示，不并入 data/。由 basemap/modern.pmtiles 第8级 places 图层中 capital=2/3/4/5 的居民点取出（港、台按人口等级补入），只保留中文名的中国城市。",
            "features": list(res.values())}, open(out, "w"), ensure_ascii=False)

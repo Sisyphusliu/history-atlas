@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>历史地图 · 文明摇篮地中海</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<div id="map"></div>
+<aside id="panel">
+  <header>
+    <select id="scene-select" aria-label="选择场景"></select>
+    <h1 id="scene-title">文明摇篮地中海</h1>
+    <p id="scene-desc"></p>
+  </header>
+  <section id="timebox">
+    <div id="now">—</div>
+    <input id="slider" type="range" min="0" max="0" value="0" step="1" aria-label="时间">
+    <div class="buttons">
+      <button id="prev" title="上一事件">◀ 上一事件</button>
+      <button id="play" title="播放">▶ 播放</button>
+      <button id="next" title="下一事件">下一事件 ▶</button>
+    </div>
+  </section>
+  <select id="ep-select" aria-label="按节目跳转"></select>
+  <section id="legend"></section>
+  <section id="events"></section>
+  <footer>
+    <p>《文明摇篮地中海：希罗多德不知道的一千年》配套地图。古地名用节目讲稿里的中文译名，点击地点看今名和所在国。地点为遗址的今地位置；虚线圈表示定位误差，问号表示地望有争议；大圈表示大致区域。</p>
+    <p>青铜时代的年份大多是约数，采用哪套年表与讲稿一致。底图是今天的海岸线和河道，波斯湾北岸、尼罗河三角洲、特洛伊海湾等处古今差别很大。</p>
+    <p>底图：Natural Earth（公有领域）。数据：CC BY-SA 4.0。代码：MIT。<a href="index.html">《史记》地图</a></p>
+  </footer>
+</aside>
+<div id="info" hidden></div>
+<script>
+window.ATLAS = {
+  sceneDir: "scenes/med/",
+  pmtiles: "basemap/med/modern.pmtiles",
+  cities: "basemap/med/modern-cities.geojson",
+  maxDataZoom: 8,
+  siteTitle: "文明摇篮地中海",
+};
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"></script>
+<script src="web/app.js"></script>
+</body>
+</html>

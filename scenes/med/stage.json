@@ -1,0 +1,62 @@
+{
+ "id": "stage",
+ "title": "舞台与航线：从尼罗河到撒丁岛",
+ "short": "舞台与航线",
+ "description": "第1—3期：希罗多德没认出来的石刻、一百多年里挖出来的遗址、为什么是前1177年，以及站在塞浦路斯转一圈看到的整个舞台和逆时针的航线。按讲稿的顺序走。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   27.0,
+   36.0
+  ],
+  "zoom": 4.5
+ },
+ "places": "data/places/med/stage.geojson",
+ "events": "data/events/med/stage.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "001",
+   "title": "为什么要讲这一千年"
+  },
+  {
+   "no": "002",
+   "title": "为什么是公元前1177年"
+  },
+  {
+   "no": "003",
+   "title": "舞台：从尼罗河到撒丁岛"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "mari-kanesh",
+ "title": "马里与卡内什：兄弟国王的家事",
+ "short": "马里与卡内什",
+ "description": "第12期：前18世纪的两河与叙利亚。马里王宫里的书信（沙姆希—阿达德、伊什希—阿杜、汉谟拉比、基鲁姆），乌尔的迪尔蒙商人，以及阿舒尔到卡内什的亚述驴队。埃卡拉图姆、伊兰—苏拉的位置不确定，未标。按讲稿的顺序走。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   40.0,
+   35.0
+  ],
+  "zoom": 4.8
+ },
+ "places": "data/places/med/mari-kanesh.geojson",
+ "events": "data/events/med/mari-kanesh.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "012",
+   "title": "马里与卡内什：兄弟国王的家事"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

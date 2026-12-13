@@ -1,0 +1,884 @@
+{
+ "type": "FeatureCollection",
+ "name": "雪松、驴与第一批外交：比布鲁斯、埃勃拉、阿卡德",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "giza",
+   "properties": {
+    "title": "吉萨",
+    "types": [
+     "金字塔"
+    ],
+    "names": [
+     {
+      "toponym": "吉萨"
+     }
+    ],
+    "modern": "埃及开罗西南 Giza",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "胡夫金字塔与太阳船",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.134,
+     29.979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "abydos",
+   "properties": {
+    "title": "阿拜多斯",
+    "types": [
+     "王陵"
+    ],
+    "names": [
+     {
+      "toponym": "阿拜多斯"
+     }
+    ],
+    "modern": "埃及索哈杰省 Abydos",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "早王朝王陵；U-j墓、十头驴；塞提一世神庙的国王名单",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.919,
+     26.185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lebanon_mts",
+   "properties": {
+    "title": "黎巴嫩山（雪松）",
+    "types": [
+     "山"
+    ],
+    "names": [
+     {
+      "toponym": "黎巴嫩山（雪松）"
+     }
+    ],
+    "modern": "黎巴嫩",
+    "certainty": "good",
+    "uncertainty_km": 40,
+    "basis": "雪松产地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.95,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "byblos",
+   "properties": {
+    "title": "比布鲁斯",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "比布鲁斯"
+     }
+    ],
+    "modern": "黎巴嫩朱拜勒 Jbeil",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "与埃及往来最早的港口",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.644,
+     34.119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delta",
+   "properties": {
+    "title": "尼罗河三角洲",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "尼罗河三角洲"
+     }
+    ],
+    "modern": "埃及北部",
+    "certainty": "good",
+    "uncertainty_km": 90,
+    "basis": "三角洲；今天的海岸线和古代不同",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.0,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sinai_north",
+   "properties": {
+    "title": "西奈北岸的补给站",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "西奈北岸的补给站"
+     }
+    ],
+    "modern": "西奈半岛北部海岸",
+    "certainty": "approx",
+    "uncertainty_km": 70,
+    "basis": "埃及到加沙一线的面包、啤酒补给站（荷鲁斯之路）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.4,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gaza",
+   "properties": {
+    "title": "加沙、以色列南部",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "加沙、以色列南部"
+     }
+    ],
+    "modern": "加沙及以色列南部",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "陆路商队的终点一带",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.45,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "elephantine",
+   "properties": {
+    "title": "象岛",
+    "types": [
+     "城镇"
+    ],
+    "names": [
+     {
+      "toponym": "象岛"
+     }
+    ],
+    "modern": "埃及阿斯旺 Elephantine",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "佩皮一世在此与比布鲁斯同庆在位大典",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.886,
+     24.085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tyre",
+   "properties": {
+    "title": "推罗",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "推罗"
+     }
+    ],
+    "modern": "黎巴嫩苏尔 Sour",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.195,
+     33.271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sidon",
+   "properties": {
+    "title": "西顿",
+    "types": [
+     "港口城邦"
+    ],
+    "names": [
+     {
+      "toponym": "西顿"
+     }
+    ],
+    "modern": "黎巴嫩赛达 Saida",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.371,
+     33.563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "arwad",
+   "properties": {
+    "title": "阿尔瓦德",
+    "types": [
+     "岛城"
+    ],
+    "names": [
+     {
+      "toponym": "阿尔瓦德"
+     }
+    ],
+    "modern": "叙利亚阿尔瓦德岛",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.858,
+     34.856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ashur",
+   "properties": {
+    "title": "阿舒尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "阿舒尔"
+     }
+    ],
+    "modern": "伊拉克萨拉丁省 Qal'at Sherqat",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "亚述商人出发地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.262,
+     35.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ebla",
+   "properties": {
+    "title": "埃勃拉",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "埃勃拉"
+     }
+    ],
+    "modern": "叙利亚伊德利卜省 Tell Mardikh",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1968年石像铭文定名；1975年出土档案",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.798,
+     35.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aleppo",
+   "properties": {
+    "title": "阿勒颇（延哈德）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "阿勒颇（延哈德）"
+     }
+    ],
+    "modern": "叙利亚阿勒颇",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "延哈德王国的中心",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.162,
+     36.199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sar_i_sang",
+   "properties": {
+    "title": "兴都库什青金石产地",
+    "types": [
+     "矿"
+    ],
+    "names": [
+     {
+      "toponym": "兴都库什青金石产地"
+     }
+    ],
+    "modern": "阿富汗巴达赫尚省 Sar-i Sang 一带",
+    "certainty": "approx",
+    "uncertainty_km": 30,
+    "basis": "当时几乎唯一的青金石产地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.78,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kish",
+   "properties": {
+    "title": "基什",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "基什"
+     }
+    ],
+    "modern": "伊拉克 Tell al-Uhaymir",
+    "certainty": "good",
+    "uncertainty_km": 4,
+    "basis": "萨尔贡篡位之地；埃勃拉公主嫁到这里",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.6,
+     32.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mari",
+   "properties": {
+    "title": "马里",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "马里"
+     }
+    ],
+    "modern": "叙利亚代尔祖尔省 Tell Hariri",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "兹姆里—利姆的王宫与两万多块泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.887,
+     34.549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "akkad",
+   "properties": {
+    "title": "阿卡德（都城未找到）",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "阿卡德（都城未找到）"
+     }
+    ],
+    "modern": "大约在今伊拉克中部，确切位置未知",
+    "certainty": "disputed",
+    "uncertainty_km": 80,
+    "basis": "萨尔贡建的都城至今没有找到；大圈只表示大致范围",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.2,
+     33.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ur",
+   "properties": {
+    "title": "乌尔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "乌尔"
+     }
+    ],
+    "modern": "伊拉克济加尔省 Tell el-Muqayyar",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "月神庙；恩赫杜安娜；埃—纳西尔的“老街1号”",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.103,
+     30.962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dilmun",
+   "properties": {
+    "title": "迪尔蒙",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "迪尔蒙"
+     }
+    ],
+    "modern": "约在今巴林及对面的阿拉伯海岸",
+    "certainty": "approx",
+    "uncertainty_km": 60,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.55,
+     26.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "magan",
+   "properties": {
+    "title": "马干",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "马干"
+     }
+    ],
+    "modern": "约在今阿曼",
+    "certainty": "approx",
+    "uncertainty_km": 180,
+    "basis": "出铜和闪长岩",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0,
+     23.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "meluhha",
+   "properties": {
+    "title": "麦鲁哈（印度河文明）",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "麦鲁哈（印度河文明）"
+     }
+    ],
+    "modern": "约在今巴基斯坦和印度西北",
+    "certainty": "approx",
+    "uncertainty_km": 350,
+    "basis": "",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.5,
+     27.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "harappa",
+   "properties": {
+    "title": "哈拉帕",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "哈拉帕"
+     }
+    ],
+    "modern": "巴基斯坦旁遮普省",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "印度河文明大城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.865,
+     30.631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mohenjodaro",
+   "properties": {
+    "title": "摩亨佐—达罗",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "摩亨佐—达罗"
+     }
+    ],
+    "modern": "巴基斯坦信德省",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "印度河文明大城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.138,
+     27.329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shortugai",
+   "properties": {
+    "title": "肖尔图盖",
+    "types": [
+     "据点遗址"
+    ],
+    "names": [
+     {
+      "toponym": "肖尔图盖"
+     }
+    ],
+    "modern": "阿富汗北部昆都士省",
+    "certainty": "approx",
+    "uncertainty_km": 10,
+    "basis": "印度河人转运青金石的据点",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.5,
+     37.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shahr_i_sokhta",
+   "properties": {
+    "title": "沙赫尔—索赫塔",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "沙赫尔—索赫塔"
+     }
+    ],
+    "modern": "伊朗锡斯坦—俾路支斯坦省",
+    "certainty": "good",
+    "uncertainty_km": 4,
+    "basis": "“被烧毁的城”",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.327,
+     30.595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "aegina",
+   "properties": {
+    "title": "埃伊纳岛",
+    "types": [
+     "岛"
+    ],
+    "names": [
+     {
+      "toponym": "埃伊纳岛"
+     }
+    ],
+    "modern": "希腊萨罗尼克湾",
+    "certainty": "good",
+    "uncertainty_km": 8,
+    "basis": "窖藏里的蚀花红玉髓珠",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.43,
+     37.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "susa",
+   "properties": {
+    "title": "苏萨",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "苏萨"
+     }
+    ],
+    "modern": "伊朗胡齐斯坦省舒什",
+    "certainty": "good",
+    "uncertainty_km": 4,
+    "basis": "埃兰的都城；纳拉姆—辛胜利碑、汉谟拉比法典碑被搬到这里",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.257,
+     32.189
+    ]
+   }
+  }
+ ]
+}

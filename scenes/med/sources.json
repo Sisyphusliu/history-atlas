@@ -1,0 +1,62 @@
+{
+ "id": "sources",
+ "title": "文献和遗址出土地：我们怎么知道的",
+ "short": "文献和遗址出土地",
+ "description": "第4—6期主要讲方法和年代学，这张图只标讲稿里提到的文献、遗址出土地，以及用来定年代的几处关键证据。按讲稿的顺序走。底图是今天的海岸线：波斯湾北岸、尼罗河三角洲、特洛伊海湾等处，古代海岸和今天差别很大。",
+ "time": {
+  "mode": "sequence"
+ },
+ "view": {
+  "center": [
+   31.0,
+   34.0
+  ],
+  "zoom": 4.6
+ },
+ "places": "data/places/med/sources.geojson",
+ "events": "data/events/med/sources.json",
+ "polities": null,
+ "control": null,
+ "basemap": [
+  "basemap/med/coastline.geojson",
+  "basemap/med/rivers.geojson",
+  "basemap/med/lakes.geojson"
+ ],
+ "episodes": [
+  {
+   "no": "004",
+   "title": "我们怎么知道的（上）：泥板与纸草"
+  },
+  {
+   "no": "005",
+   "title": "我们怎么知道的（下）：土丘、碳十四与DNA"
+  },
+  {
+   "no": "006",
+   "title": "年代是怎么定出来的"
+  }
+ ],
+ "related": {},
+ "categories": {
+  "site": [
+   "#a0743c",
+   "遗址"
+  ],
+  "region": [
+   "#ffffff",
+   "地区（大圈为大致范围）"
+  ],
+  "city": [
+   "#5f6f7f",
+   "古今同地的城市"
+  ],
+  "text": [
+   "#3d6f8e",
+   "文献、文物出土地"
+  ],
+  "shipwreck": [
+   "#2f5d7c",
+   "沉船"
+  ]
+ }
+}

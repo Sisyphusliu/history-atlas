@@ -1,0 +1,691 @@
+{
+ "type": "FeatureCollection",
+ "name": "文献和遗址出土地：我们怎么知道的",
+ "note": "坐标为今地近似（WGS84）。certainty: good 今地明确 / approx 大致 / disputed 有争议。",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "amarna",
+   "properties": {
+    "title": "阿马尔奈",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "阿马尔奈"
+     }
+    ],
+    "modern": "埃及明亚省 Tell el-Amarna",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "1887年出土阿马尔奈书信",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.896,
+     27.645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thebes",
+   "properties": {
+    "title": "底比斯",
+    "types": [
+     "都城"
+    ],
+    "names": [
+     {
+      "toponym": "底比斯"
+     }
+    ],
+    "modern": "埃及卢克索",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "新王国的宗教中心，阿马尔奈书信时代法老在此接见使者",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.657,
+     25.719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nineveh",
+   "properties": {
+    "title": "尼尼微",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "尼尼微"
+     }
+    ],
+    "modern": "伊拉克摩苏尔",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "女神沙乌什卡",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.153,
+     36.359
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mitanni",
+   "properties": {
+    "title": "米坦尼",
+    "types": [
+     "地区"
+    ],
+    "names": [
+     {
+      "toponym": "米坦尼"
+     }
+    ],
+    "modern": "叙利亚东北、土耳其东南一带",
+    "certainty": "approx",
+    "uncertainty_km": 200,
+    "basis": "首都至今没找到",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.5,
+     36.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ebla",
+   "properties": {
+    "title": "埃勃拉",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "埃勃拉"
+     }
+    ],
+    "modern": "叙利亚伊德利卜省 Tell Mardikh",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1968年石像铭文定名；1975年出土档案",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.798,
+     35.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mari",
+   "properties": {
+    "title": "马里",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "马里"
+     }
+    ],
+    "modern": "叙利亚代尔祖尔省 Tell Hariri",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "兹姆里—利姆的王宫与两万多块泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.887,
+     34.549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pylos",
+   "properties": {
+    "title": "皮洛斯",
+    "types": [
+     "宫殿遗址"
+    ],
+    "names": [
+     {
+      "toponym": "皮洛斯"
+     }
+    ],
+    "modern": "希腊美塞尼亚 Ano Englianos",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "线形文字B账本；2015年未被盗的武士墓",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.698,
+     37.028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rosetta",
+   "properties": {
+    "title": "罗塞塔",
+    "types": [
+     "城镇"
+    ],
+    "names": [
+     {
+      "toponym": "罗塞塔"
+     }
+    ],
+    "modern": "埃及拉希德",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "罗塞塔石碑发现地",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.416,
+     31.404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hattusa",
+   "properties": {
+    "title": "哈图沙",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "哈图沙"
+     }
+    ],
+    "modern": "土耳其乔鲁姆省 Boğazkale",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "赫梯都城，1906年开始发掘",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.615,
+     40.019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ugarit",
+   "properties": {
+    "title": "乌加里特",
+    "types": [
+     "港口城邦遗址"
+    ],
+    "names": [
+     {
+      "toponym": "乌加里特"
+     }
+    ],
+    "modern": "叙利亚拉塔基亚北 Ras Shamra",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "1929年犁地犁出；毁灭层、日食泥板",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "text"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.784,
+     35.602
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "troy",
+   "properties": {
+    "title": "特洛伊（维鲁萨？）",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "特洛伊（维鲁萨？）"
+     }
+    ],
+    "modern": "土耳其恰纳卡莱省 Hisarlık",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "维鲁萨即特洛伊是多数学者的看法",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.239,
+     39.957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lachish",
+   "properties": {
+    "title": "拉吉",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "拉吉"
+     }
+    ],
+    "modern": "以色列 Tel Lachish",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "第六层：地震还是战争",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.849,
+     31.565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tweini",
+   "properties": {
+    "title": "泰勒特温尼",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "泰勒特温尼"
+     }
+    ],
+    "modern": "叙利亚杰卜莱附近 Tell Tweini",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "毁灭层碳十四测年",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.911,
+     35.371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thera",
+   "properties": {
+    "title": "锡拉（圣托里尼）",
+    "types": [
+     "火山岛"
+    ],
+    "names": [
+     {
+      "toponym": "锡拉（圣托里尼）"
+     }
+    ],
+    "modern": "希腊圣托里尼岛",
+    "certainty": "good",
+    "uncertainty_km": 12,
+    "basis": "火山大爆发的年代之争",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4,
+     36.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gordion",
+   "properties": {
+    "title": "戈尔迪翁",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "戈尔迪翁"
+     }
+    ],
+    "modern": "土耳其安卡拉省 Yassıhüyük",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "杜松年轮：前1198—前1196连续三年大旱",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.999,
+     39.649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "galilee",
+   "properties": {
+    "title": "加利利海",
+    "types": [
+     "湖"
+    ],
+    "names": [
+     {
+      "toponym": "加利利海"
+     }
+    ],
+    "modern": "以色列",
+    "certainty": "good",
+    "uncertainty_km": 12,
+    "basis": "湖底花粉：前1250—前1100前后干旱",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "region",
+    "area": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.59,
+     32.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "avaris",
+   "properties": {
+    "title": "阿瓦利斯",
+    "types": [
+     "都城遗址"
+    ],
+    "names": [
+     {
+      "toponym": "阿瓦利斯"
+     }
+    ],
+    "modern": "埃及三角洲东部 Tell el-Dab'a",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "喜克索人的都城",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.821,
+     30.787
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ashkelon",
+   "properties": {
+    "title": "阿什克伦",
+    "types": [
+     "遗址"
+    ],
+    "names": [
+     {
+      "toponym": "阿什克伦"
+     }
+    ],
+    "modern": "以色列阿什克伦",
+    "certainty": "good",
+    "uncertainty_km": 2,
+    "basis": "2019年非利士人古DNA研究",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.546,
+     31.664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "abydos",
+   "properties": {
+    "title": "阿拜多斯",
+    "types": [
+     "王陵"
+    ],
+    "names": [
+     {
+      "toponym": "阿拜多斯"
+     }
+    ],
+    "modern": "埃及索哈杰省 Abydos",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "早王朝王陵；U-j墓、十头驴；塞提一世神庙的国王名单",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.919,
+     26.185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kadesh",
+   "properties": {
+    "title": "卡叠什",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "卡叠什"
+     }
+    ],
+    "modern": "叙利亚霍姆斯西南 Tell Nebi Mend",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "卡叠什之战",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.558,
+     34.561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "alexandria",
+   "properties": {
+    "title": "亚历山大城",
+    "types": [
+     "城市"
+    ],
+    "names": [
+     {
+      "toponym": "亚历山大城"
+     }
+    ],
+    "modern": "埃及亚历山大",
+    "certainty": "good",
+    "uncertainty_km": 5,
+    "basis": "埃拉托色尼在此推算特洛伊陷落年代（公元前3世纪）",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.918,
+     31.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "babylon",
+   "properties": {
+    "title": "巴比伦",
+    "types": [
+     "城址"
+    ],
+    "names": [
+     {
+      "toponym": "巴比伦"
+     }
+    ],
+    "modern": "伊拉克希拉北",
+    "certainty": "good",
+    "uncertainty_km": 3,
+    "basis": "汉谟拉比的都城；遗址下沉，档案在地下水位以下",
+    "links": {
+     "wikidata": null,
+     "chgis": null
+    },
+    "category": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.421,
+     32.536
+    ]
+   }
+  }
+ ]
+}
