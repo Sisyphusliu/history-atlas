@@ -2,10 +2,8 @@
 
 为历史节目配动态历史地图。目前有两个节目，各有一个页面，期号各自独立：
 
-| 节目 | 在线地图 | 已做 | 对照表 |
-|---|---|---|---|
-| 《史记》 | <https://sisyphusliu.github.io/history-atlas/> | 第1—248期，30 个场景 | [docs/coverage.md](docs/coverage.md) |
-| 《文明摇篮地中海：希罗多德不知道的一千年》 | <https://sisyphusliu.github.io/history-atlas/med.html> | 第1—13期，7 个场景 | [docs/coverage-med.md](docs/coverage-med.md) |
+- **《史记》**：[打开地图](https://sisyphusliu.github.io/history-atlas/)，第1—248期，30 个场景，[对照表](docs/coverage.md)
+- **《文明摇篮地中海：希罗多德不知道的一千年》**：[打开地图](https://sisyphusliu.github.io/history-atlas/med.html)，第1—13期，7 个场景，[对照表](docs/coverage-med.md)
 
 **地名和事件分开存**：地名库变化慢，城邑归属随事件变化快；讲一篇，只需补事件、写一个场景。
 
