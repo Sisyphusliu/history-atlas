@@ -140,11 +140,13 @@
   };
   // 陆地、海洋底色（页面配置 landSea: true 时常驻，不随“今地对照”开关）：地中海页面今地对照关掉时，
   // 只剩海岸线，陆地和海一个颜色，看不清。用同一份自托管底图只画陆地和水体，不画地名、道路、国界。
+  // 放在单独的最底层窗格（低于瓦片窗格 200），否则会盖住“详细”的 OSM 瓦片。
   if (CFG.landSea && typeof protomapsL !== "undefined") {
+    map.createPane("landSea").style.zIndex = 150;
     const probe = protomapsL.leafletLayer({ url: PM_URL, flavor: "light", lang: "zh" });
     protomapsL.leafletLayer({ url: PM_URL, paintRules: probe.paintRules.filter((r) => ["earth", "water"].includes(r.dataLayer)),
-      labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: CFG.maxDataZoom, attribution: "陆地与海洋：" + PM_ATTR })
-      .addTo(map).bringToBack();
+      labelRules: [], backgroundColor: probe.backgroundColor, maxDataZoom: CFG.maxDataZoom, pane: "landSea", attribution: "陆地与海洋：" + PM_ATTR })
+      .addTo(map);
   }
   // 现代城市：地级以上市（basemap/modern-cities.geojson，ODbL），浅黑普通字体，任何缩放都显示
   const cityData = await getJSON(CFG.cities).catch(() => null);
